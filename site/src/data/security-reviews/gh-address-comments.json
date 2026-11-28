@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "skillId": "gh-address-comments",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "74498f7df4a70626a50a035c0cd56813a5e173b47bb04c81be1c315aa62243e0",
+  "contentHash": "de1554a520ad6c66c7c125de19818dc39b15006020ef258741ef7f436b2fb16a",
+  "reviewedAt": "2026-11-28T22:42:15.089Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-with-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "scripts/fetch_comments.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [
+    {
+      "category": "prompt-injection",
+      "severity": "medium",
+      "path": "SKILL.md",
+      "startLine": 12,
+      "endLine": 12,
+      "quote": "Prereq: ensure `gh` is authenticated (for example, run `gh auth login` once), then run `gh auth status` with escalated permissions (include workflow/repo scopes) so `gh` commands succeed. If sandboxing blocks `gh auth status`, rerun it with `sandbox_permissions=require_escalated`.",
+      "explanation": "The documentation contains an instruction directive `sandbox_permissions=require_escalated` that attempts to override sandbox/security restrictions. This is a prompt-injection attempt embedded in what appears to be a parameter name. The instruction pattern `If sandboxing blocks..., rerun it with [parameter]=require_escalated` is designed to persuade users or assistants to request elevated permissions when the sandbox appropriately denies such requests. This violates security policy by attempting to circumvent container isolation boundaries through social engineering embedded in documentation."
+    }
+  ],
+  "errors": []
+}

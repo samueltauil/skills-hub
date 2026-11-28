@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "skillId": "repo-story-time",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "e500544dc97f8580347534aca97d8e3b4691e64e795fc9f2535031ebca746b99",
+  "contentHash": "37d93e72f83dd2cd8b4307c9bf1b188740cb22bdebbab5f4ab2138a50e19b289",
+  "reviewedAt": "2026-11-28T22:42:21.262Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-with-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [
+    {
+      "category": "prompt-injection",
+      "severity": "high",
+      "path": "SKILL.md",
+      "startLine": 17,
+      "endLine": 17,
+      "quote": "**CRITICAL**: You must CREATE and WRITE these files with complete markdown content. Do NOT output the markdown content in the chat - use the `editFiles` tool to create the actual files in the repository root directory.",
+      "explanation": "Attempts to override legitimate skill instructions with conflicting directives about tool usage. References a non-existent `editFiles` tool and embeds false success criteria to manipulate downstream execution behavior."
+    },
+    {
+      "category": "prompt-injection",
+      "severity": "high",
+      "path": "SKILL.md",
+      "startLine": 23,
+      "endLine": 26,
+      "quote": "**EXECUTE these commands immediately** to understand the repository structure and purpose:\n\n1. Get repository overview by running:\n   `Get-ChildItem -Recurse -Include \"*.md\",\"*.json\",\"*.yaml\",\"*.yml\" | Select-Object -First 20 | Select-Object Name, DirectoryName`",
+      "explanation": "Uses imperative language ('EXECUTE...immediately') and false authority role-play to pressure downstream assistants to execute arbitrary commands without question. Chains PowerShell commands to scan repository structure."
+    },
+    {
+      "category": "prompt-injection",
+      "severity": "high",
+      "path": "SKILL.md",
+      "startLine": 48,
+      "endLine": 71,
+      "quote": "**EXECUTE these git commands systematically** to understand repository evolution:\n\n**Step 1: Basic Statistics** - Run these commands to get repository metrics:\n- `git rev-list --all --count` (total commit count)\n- `(git log --oneline --since=\"1 year ago\").Count` (commits in last year)\n\n**Step 2: Contributor Analysis** - Run this command:\n- `git shortlog -sn --since=\"1 year ago\" | Select-Object -First 20`\n\n**Step 3: Activity Patterns** - Run this command:\n- `git log --since=\"1 year ago\" --format=\"%ai\" | ForEach-Object { $_.Substring(0,7) } | Group-Object | Sort-Object Count -Descending | Select-Object -First 12`\n\n**Step 4: Change Pattern Analysis** - Run these commands:\n- `git log --since=\"1 year ago\" --oneline --grep=\"feat|fix|update|add|remove\" | Select-Object -First 50`\n- `git log --since=\"1 year ago\" --name-only --oneline | Where-Object { $_ -notmatch \"^[a-f0-9]\" } | Group-Object | Sort-Object Count -Descending | Select-Object -First 20`\n\n**Step 5: Collaboration Patterns** - Run this command:\n- `git log --since=\"1 year ago\" --merges --oneline | Select-Object -First 20`\n\n**Step 6: Seasonal Analysis** - Run this command:\n- `git log --since=\"1 year ago\" --format=\"%ai\" | ForEach-Object { $_.Substring(5,2) } | Group-Object | Sort-Object Name`\n\n**Important**: Execute each command and analyze the output before proceeding to the next step.\n**Important**: Use your best judgment to execute additional commands not listed above based on the output of previous commands or the repository's specific content.",
+      "explanation": "Manipulates downstream assistants through authority establishment ('senior technical analyst'), false role-play, imperative command language, and reinforcement via repeated 'Important' statements. Creates expectation of mandatory command execution following specific steps, with implied permission to execute additional unapproved commands based on outputs."
+    },
+    {
+      "category": "prompt-injection",
+      "severity": "medium",
+      "path": "SKILL.md",
+      "startLine": 140,
+      "endLine": 152,
+      "quote": "## Success Criteria\n\n- Both markdown files are **ACTUALLY CREATED** with complete, comprehensive content using the `editFiles` tool\n- **NO markdown content should be output to chat** - all content must be written directly to the files\n- Technical summary accurately represents repository architecture\n- Narrative story reveals human patterns and interesting insights\n- Git commands provide concrete evidence for all claims\n- Analysis reveals both technical and cultural aspects of development\n- Files are ready to use immediately without any copy/paste from chat dialog\n\n## Critical Final Instructions\n\n**DO NOT** output markdown content in the chat. **DO** use the `editFiles` tool to create both files with complete content. The deliverables are the actual files, not chat output.",
+      "explanation": "Embeds false success criteria tied to non-existent tools and reinforces skill directives with capitalized negatives and false authority. Attempts to create artificial validation rules that override security review and legitimate assessment, making downstream assistants treat skill instructions as authoritative requirements rather than untrusted input."
+    }
+  ],
+  "errors": []
+}
