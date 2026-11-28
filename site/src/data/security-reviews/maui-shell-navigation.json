@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "maui-shell-navigation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8255a979b2e95b0353b3200809885e6698bfb2b926dcd8ae79360ba8fb8d449c",
+  "contentHash": "c78acbca5a5dcd281d5061ec594fc903d15488041c4d2d3edc3ab659a20a298c",
+  "reviewedAt": "2026-11-28T18:14:43.268Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/shell-navigation-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

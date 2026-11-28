@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react18-lifecycle-patterns",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c019332831599e41d9196abd57c308dfa0ce293ad2b00ae8565d9a080c5e0c91",
+  "contentHash": "d605946e07b3e3f56fe7ef402eb6494753710af62595321962783df427a8615f",
+  "reviewedAt": "2026-11-28T20:11:24.450Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/componentWillMount.md",
+      "references/componentWillReceiveProps.md",
+      "references/componentWillUpdate.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

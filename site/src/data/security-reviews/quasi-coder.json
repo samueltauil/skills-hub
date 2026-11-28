@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "quasi-coder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c7defc91b7a3b1105cc852a407796bc3b6de1c58b9ca8da5819d7da79e171f0e",
+  "contentHash": "03e0fb61e4afe524efcf389c02613731c84b5251bea04124f327e2ebb52a5f5c",
+  "reviewedAt": "2026-11-28T20:00:54.715Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

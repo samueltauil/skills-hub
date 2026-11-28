@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mongodb-schema-design",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "5eae3efd976afd4d95ad7bd2650965139192b3ac0a42a276bf6740bb431a5cb4",
+  "contentHash": "94c73759a52b348ecf8d340ab051156c3b7aae0676456961b7587a0f4c8cc9f6",
+  "reviewedAt": "2026-11-28T18:45:38.718Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/antipattern-excessive-lookups.md",
+      "references/antipattern-unnecessary-collections.md",
+      "references/antipattern-unnecessary-indexes.md",
+      "references/fundamental-document-model.md",
+      "references/fundamental-document-size.md",
+      "references/fundamental-embed-vs-reference.md",
+      "references/fundamental-schema-validation.md",
+      "references/pattern-approximation.md",
+      "references/pattern-archive.md",
+      "references/pattern-attribute.md",
+      "references/pattern-bucket.md",
+      "references/pattern-computed.md",
+      "references/pattern-document-versioning.md",
+      "references/pattern-extended-reference.md",
+      "references/pattern-outlier.md",
+      "references/pattern-polymorphic.md",
+      "references/pattern-schema-versioning.md",
+      "references/pattern-time-series-collections.md",
+      "references/source-query-stats.md",
+      "references/source-slow-query-logs.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

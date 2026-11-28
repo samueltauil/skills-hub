@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "skillId": "train-sentence-transformers",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2a8cbe4b674bbf8480ab96214c24076f4b4be97084502a7871bcb09b98ec33fb",
+  "contentHash": "53a0beee85b3503563581937ee939bb313c205dbdce2ef9e6f4ea195c79db291",
+  "reviewedAt": "2026-11-28T21:38:01.627Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/base_model_selection.md",
+      "references/dataset_formats.md",
+      "references/evaluators_cross_encoder.md",
+      "references/evaluators_multi_vector_encoder.md",
+      "references/evaluators_sentence_transformer.md",
+      "references/evaluators_sparse_encoder.md",
+      "references/hardware_guide.md",
+      "references/hf_jobs_execution.md",
+      "references/losses_cross_encoder.md",
+      "references/losses_multi_vector_encoder.md",
+      "references/losses_sentence_transformer.md",
+      "references/losses_sparse_encoder.md",
+      "references/model_architectures.md",
+      "references/prompts_and_instructions.md",
+      "references/training_args.md",
+      "references/troubleshooting.md",
+      "scripts/mine_hard_negatives.py",
+      "scripts/train_cross_encoder_distillation_example.py",
+      "scripts/train_cross_encoder_example.py",
+      "scripts/train_cross_encoder_listwise_example.py",
+      "scripts/train_multi_vector_encoder_example.py",
+      "scripts/train_sentence_transformer_distillation_example.py",
+      "scripts/train_sentence_transformer_example.py",
+      "scripts/train_sentence_transformer_make_multilingual_example.py",
+      "scripts/train_sentence_transformer_matryoshka_example.py",
+      "scripts/train_sentence_transformer_multi_dataset_example.py",
+      "scripts/train_sparse_encoder_example.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "scripts/train_sentence_transformer_static_embedding_example.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/train_sentence_transformer_with_lora_example.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/train_sparse_encoder_distillation_example.py",
+        "reason": "bundle-limit"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

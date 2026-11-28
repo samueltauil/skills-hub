@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "spring-observability",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ecf1d574fd9ce7c295443331b648d9fc18e140c6a0e4bd18e7aa23911077f1d5",
+  "contentHash": "16a1bafc212b31a5e696fc6de8d11ca566863aaaed93a1148bd20c77b35bbe62",
+  "reviewedAt": "2026-11-28T21:03:48.346Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/actuator.md",
+      "references/dumps-and-diagnostics.md",
+      "references/logging.md",
+      "references/metrics.md",
+      "references/tracing-observation.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "scaffold-dotnet-test-project",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "39e563250083bfcdee16ca73fa6c44c4396ac41c7afc743762837c4dbf873ccc",
+  "contentHash": "e8988d4ffc71a280aa4cc6e8888caaa4a5bb9f1cf2d2df2b1ae158ed252901fe",
+  "reviewedAt": "2026-11-28T20:32:12.559Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

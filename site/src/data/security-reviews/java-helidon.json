@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-helidon",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "9fb6152643aecde80664a2fdb416ccfa51bbf5d9a48c0007de566eb521dd1757",
+  "contentHash": "26eb88ddd64d3d9aa85c1f39e5673e4551b8b890e4caa5a2172c131c3169a818",
+  "reviewedAt": "2026-11-28T17:40:48.375Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

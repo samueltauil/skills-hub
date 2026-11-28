@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "qdrant-performance-optimization",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "686adcef634e02052f007f646314015720dcfccfe9c57764ccb7a40915b67ebd",
+  "contentHash": "363ae480a0b693f4d46831ca8c29e1dfb8e60df79f4620bc2e8f3af73f6972a7",
+  "reviewedAt": "2026-11-28T19:57:04.526Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "indexing-performance-optimization/SKILL.md",
+      "memory-usage-optimization/SKILL.md",
+      "search-speed-optimization/SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

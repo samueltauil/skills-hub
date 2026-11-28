@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "workers-profiling",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cb843ad140b78450247986d72f5878ed522440f5f16ebacf6e8b83e19699669a",
+  "contentHash": "a41c074f8ae3ee74ac95e35756d215bc459fbfa8d86dbca26b01686e9564f180",
+  "reviewedAt": "2026-11-28T22:03:21.746Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/skill-feedback.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

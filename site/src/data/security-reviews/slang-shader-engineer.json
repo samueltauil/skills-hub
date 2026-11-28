@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "slang-shader-engineer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "9764d83c6ed8a794cb9bf4a19657bfa5be4f4461e773cdef60ee3208cc5b0eca",
+  "contentHash": "ce5d0500d079cb6ede8fc77444f759d86cf55c609295f4ab31cfbcf453d2fc97",
+  "reviewedAt": "2026-11-28T20:57:10.383Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/language-reference.md",
+      "references/rules-and-patterns.md",
+      "references/slang-documentation-full.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

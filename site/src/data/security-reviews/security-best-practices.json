@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "skillId": "security-best-practices",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "64c3cee4f1cc6084e8ab5064e60eca0a205f1b753aebc23c623aea41b59a56cd",
+  "contentHash": "8e8900b2fc71d4118b8c6f9385e8a732a422b77bc63097282d8526e0e67e6e7e",
+  "reviewedAt": "2026-11-28T20:41:57.066Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/golang-general-backend-security.md",
+      "references/javascript-express-web-server-security.md",
+      "references/javascript-general-web-frontend-security.md",
+      "references/javascript-jquery-web-frontend-security.md",
+      "references/javascript-typescript-nextjs-web-server-security.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/javascript-typescript-react-web-frontend-security.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/javascript-typescript-vue-web-frontend-security.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/python-django-web-server-security.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/python-fastapi-web-server-security.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/python-flask-web-server-security.md",
+        "reason": "bundle-limit"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react18-dep-compatibility",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1925b04804bcac74d2e3d90dc9513a3886c45ee5f52a73dabc65e6c5437de309",
+  "contentHash": "a0b667b4c9f0dee4fc02b703389b55640e026b2010dfa4f195f62308883393d4",
+  "reviewedAt": "2026-11-28T20:09:37.531Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/apollo-details.md",
+      "references/router-migration.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

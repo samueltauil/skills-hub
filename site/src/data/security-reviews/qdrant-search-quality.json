@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "qdrant-search-quality",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "343a85e7c1ac602adbbab8fc8d5c343b574da73ef08e84e1edc42c0e7f909f3b",
+  "contentHash": "e611f2ca81eae56ced48351d0cbd92ac520436caba552c1c615598f2588a010c",
+  "reviewedAt": "2026-11-28T19:58:14.244Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "diagnosis/SKILL.md",
+      "search-strategies/SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microbenchmarking",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "16028fc1a1a6c42205c2bf799806d74c64e1a91ea2f72d2c45263ab02fec43e6",
+  "contentHash": "4a8eb7c12f06625945ff201b03a01e898627fc55f8bd70a146260b0a4ec5b296",
+  "reviewedAt": "2026-11-28T18:23:44.281Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/bdn-internals-and-tuning.md",
+      "references/comparison-strategies.md",
+      "references/diagnosers-and-exporters.md",
+      "references/project-setup-and-running.md",
+      "references/writing-benchmarks.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

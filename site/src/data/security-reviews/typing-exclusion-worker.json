@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "typing-exclusion-worker",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "705ea960ef0307a38dbf097e202c6660cc49db50d73b4ade187b2d2320aff395",
+  "contentHash": "89e475879b24f57d2e847c3687cf76431548ee28e097ce7306b6c829927e39d5",
+  "reviewedAt": "2026-11-28T21:43:17.115Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

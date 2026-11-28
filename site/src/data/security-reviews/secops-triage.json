@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "skillId": "secops-triage",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cc83b2739fc6ff828ce145fc276eeade49741f99cbd0cd0c2c81c0b9e347b4b4",
+  "contentHash": "1acde9eb62506b5997f6d0f984b11daee4cbd2360accf0704468e2109ca3157a",
+  "reviewedAt": "2026-11-28T20:39:01.346Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/01_keycloak_identity.md",
+      "references/02_gcp_iam_compute_and_keys.md",
+      "references/03_kubernetes_and_containers.md",
+      "references/04_endpoint_auditd_vss_and_linux_containers.md",
+      "references/05_network_dns_webrtc_and_gti.md",
+      "references/06_mssp_and_cmdb_enrichment.md",
+      "references/07_pfsense_firewall_and_wireguard.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
+      "references/08_hybrid_ad_cloud_and_cisa_aa26_237a.md",
+      "references/attribution.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

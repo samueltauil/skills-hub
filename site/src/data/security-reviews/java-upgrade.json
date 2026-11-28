@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-upgrade",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "502c9c6955ce23652ad27ac69c295da1f57900ef5b1eb907e75655a024e035c3",
+  "contentHash": "7f239d898feda736c12059d76d7785af199b8722640b8e355f18a4e84f1d5d7f",
+  "reviewedAt": "2026-11-28T17:45:05.211Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/java-11-to-17.md",
+      "references/java-17-to-21.md",
+      "references/java-21-to-25.md",
+      "references/upstream-sources.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

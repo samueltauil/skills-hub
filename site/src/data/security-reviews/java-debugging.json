@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-debugging",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "37fc5bd05334bd549718a6f4028726e9ebf1db4fb8162dca9f2ddbe293451497",
+  "contentHash": "ef98a9cc8a10cea0574bdc1ad9dcb06ea11c3b88f380bfa305e6e3018f84c67b",
+  "reviewedAt": "2026-11-28T17:38:18.940Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/stack-traces.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

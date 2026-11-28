@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mcp-builder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7cbeedebb192cfc587670793381fe798126497f7981eaa1040257e6c11c9b8c0",
+  "contentHash": "d7fc65b0b2e134ae0eabf4b7480f50a246c581309f220d1cbb87dfe90600b2f0",
+  "reviewedAt": "2026-11-28T18:16:55.366Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "reference/evaluation.md",
+      "reference/mcp_best_practices.md",
+      "reference/node_mcp_server.md",
+      "reference/node_mcp_server_v2.md",
+      "reference/python_mcp_server.md",
+      "scripts/connections.py",
+      "scripts/evaluation.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
+      "scripts/example_evaluation.xml",
+      "scripts/requirements.txt"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

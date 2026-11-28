@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "typespec-create-api-plugin",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cee44711b60b5044d806345a5bfd65180f8a29a8dbb5d9ef332126b938d20ed3",
+  "contentHash": "1d65026fd959909e7841879a04b381bcc79bf74dc89a6f008de069a32681d13d",
+  "reviewedAt": "2026-11-28T21:42:52.474Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

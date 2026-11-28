@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "stripe-best-practices",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "9eb65d2d088724970ff5800ecfc16744ecdf06cb5d2ca3980f15c36283d3c2a9",
+  "contentHash": "e7fe5b6c206bbbb7b32c0a356e002b7f36be42bf6982939d927fac8da5c2a6dd",
+  "reviewedAt": "2026-11-28T21:10:11.049Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/billing.md",
+      "references/connect.md",
+      "references/payments.md",
+      "references/security.md",
+      "references/tax.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
+      "references/treasury.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "logicapps-custom-code-net10-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "5bfe8d0537de4aaa16e77e1479f0fcd7582ae545d31515830173239c9697bb35",
+  "contentHash": "8a7d5cda27f61414d1f59e240f30841684b378046271531aae8f682c02f5507d",
+  "reviewedAt": "2026-11-28T18:04:13.461Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE",
+      "README.md",
+      "SKILL.md",
+      "references/migration.md",
+      "scripts/migrate.py",
+      "tests/test_migrate.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

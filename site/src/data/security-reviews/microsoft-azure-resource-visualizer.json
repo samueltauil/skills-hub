@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-azure-resource-visualizer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6247eaea489549a8e3a12d086219c2bb337f6f38b89e514f3b7b30749a8785e1",
+  "contentHash": "75feafdda2895cc0251db980b4c6de3fe333038df2367569bdbf0cccf4b1a5fd",
+  "reviewedAt": "2026-11-28T18:24:18.038Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/example-diagram.md",
+      "assets/template-architecture.md",
+      "references/azure-resource-graph.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

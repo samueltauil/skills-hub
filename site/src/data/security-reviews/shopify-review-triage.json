@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "shopify-review-triage",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ead93a64bcc33a1e10c80487ffc34d879ee9726637df36e97a86ba73e518032f",
+  "contentHash": "414a8060cba589c85da6e25f9d267c42f00c7223aea2a212a9a0227494a25e48",
+  "reviewedAt": "2026-11-28T20:49:51.746Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

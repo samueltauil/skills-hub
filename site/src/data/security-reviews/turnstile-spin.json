@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "skillId": "turnstile-spin",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "41e930093571f4a64efc1b0aceed61abe0c5d52686649f5599cee018ea47fd39",
+  "contentHash": "b11a3ed3a0902a521bf5befb22b0639daf3e59b3587b448dbc7b9c881a4bc799",
+  "reviewedAt": "2026-11-28T21:41:35.175Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "README.md",
+      "SKILL.md",
+      "references/astro.md",
+      "references/hugo.md",
+      "references/nextjs-app.md",
+      "references/nextjs-pages.md",
+      "references/skill-feedback.md",
+      "references/sveltekit.md",
+      "references/vanilla-html.md",
+      "scripts/auth-probe.sh",
+      "scripts/persist-skill.sh",
+      "scripts/validate.sh",
+      "scripts/widget-create.sh",
+      "tests/test_persist_skill.py",
+      "tests/validation.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

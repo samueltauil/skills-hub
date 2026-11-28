@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "oncall-irm",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1519b07c620455c7ae2dd7e95df62824fffe81109d8a8d5ec144c301764d7022",
+  "contentHash": "3133901528367d63a9de10f6ba5b6f2932768f12529a0c518fcd15c0ba1eeeff",
+  "reviewedAt": "2026-11-28T19:06:57.848Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/integrations.md",
+      "references/templates-schedules.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "writing-user-docs",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bf7c80a8938e7d3e5b37733f471fe0121d80a6e28ba53b23d7ef438b6ee3a0cf",
+  "contentHash": "2c52fccbd4d44ae4bf1b686089ba729773e6c64ffbe5c8f657171e6941c12163",
+  "reviewedAt": "2026-11-28T22:08:00.002Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

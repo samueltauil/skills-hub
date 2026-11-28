@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "power-platform-architect",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "32ec8114413a8e5a0f02f1b31dbaa1153db2e3b97facf7b8d4fa33d88e491120",
+  "contentHash": "5f3e0896ae2fc70776b20dbdbf6ca864276f8e99177d59a814b177cc0d50546a",
+  "reviewedAt": "2026-11-28T19:29:14.211Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

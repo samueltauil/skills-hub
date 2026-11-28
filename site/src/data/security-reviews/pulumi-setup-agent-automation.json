@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pulumi-setup-agent-automation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "fc963a7926af8a932424a20542d60f13f2b527fb10ad829f417b1c14277203df",
+  "contentHash": "9750021a26700417c44863f362cc50d871687dbeff44b083b4fd147ccd8a87a3",
+  "reviewedAt": "2026-11-28T19:50:02.230Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/cli-contract.md",
+      "references/configure-automation.md",
+      "references/recovery.md",
+      "references/webhook-secrets.md",
+      "use_cases.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

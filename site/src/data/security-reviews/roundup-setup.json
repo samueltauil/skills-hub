@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "roundup-setup",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "28b9c9a0b67105ffc8a04ff96e068f3d9be31cd1eac2ebbaec6b33a02c85f6d5",
+  "contentHash": "4db0a191a4fcf158db97a014ad91e04ee6198f9c99c581d7a44d30a980157758",
+  "reviewedAt": "2026-11-28T20:25:49.017Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/config-template.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "salesforce-flow-design",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "60e113d59c86bcb3a9d94766bc6892cd3f10cc592fdb2b274b9dddfb0b1903ad",
+  "contentHash": "94d5ec58fb74abf5c544efec315e77d20cd89d266012cb6668f87552baa86bbe",
+  "reviewedAt": "2026-11-28T20:30:07.399Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

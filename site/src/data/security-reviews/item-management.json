@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "item-management",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ac9a3825baedf25133287fac598a23dd7ae3250d84983d4a3f7f87607321c31b",
+  "contentHash": "f7afc4ace9912a5193c15a023621763b133310d46af1fc0c010836c67459c6bf",
+  "reviewedAt": "2026-11-28T17:36:07.594Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

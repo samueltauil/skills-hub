@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mentoring-juniors",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1265609be43d26b607d9da22345ed592c7499536dde6051cb04ae5ec24c9813e",
+  "contentHash": "53e5e4945030486747b8c5c6b2e747ae34e44cc7c8f6fe80b73adbc992241f5e",
+  "reviewedAt": "2026-11-28T18:22:23.327Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

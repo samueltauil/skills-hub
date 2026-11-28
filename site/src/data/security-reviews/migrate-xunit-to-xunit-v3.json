@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-xunit-to-xunit-v3",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7a44cc5e2d5ff052dfe4283a0c77fb43ef1018873ad9f0cbce938203d10f094d",
+  "contentHash": "5a1b803585938bf237e5624d16318b79fa31f2418da7d773b8108d4e7f697e4b",
+  "reviewedAt": "2026-11-28T18:36:09.931Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

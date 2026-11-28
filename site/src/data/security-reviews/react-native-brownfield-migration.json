@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react-native-brownfield-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ad2da1812e340f43a799b7e5e56c43f591e40cfd66d6b4dec5559e61fe5350c5",
+  "contentHash": "ca8f28897b5176ee7aea43c2214fec22d7c277ac2912903752d29dcd8386580c",
+  "reviewedAt": "2026-11-28T20:05:37.220Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/bare-android-aar-generation.md",
+      "references/bare-android-native-integration.md",
+      "references/bare-ios-native-integration.md",
+      "references/bare-ios-xcframework-generation.md",
+      "references/bare-quick-start.md",
+      "references/cli-and-config.md",
+      "references/expo-android-integration.md",
+      "references/expo-create-app.md",
+      "references/expo-ios-integration.md",
+      "references/expo-quick-start.md",
+      "references/quick-start.md",
+      "references/runtime-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

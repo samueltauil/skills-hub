@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "maui-data-binding",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a520500c5840d062a0d1bf2cd41b0b493abc18150c039902a394c1dca0f9c5fa",
+  "contentHash": "d962ebda7a6d3ed5c3130d69904579ba1a4343c06090d860a28849eb4728e94d",
+  "reviewedAt": "2026-11-28T18:13:02.434Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/data-binding-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "python-azure-iot-edge-modules",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d04c61ad4318a6a2f1de2064aeb1592b3499ebbdfb001395f1325a0c4708ac8a",
+  "contentHash": "c98ccd030bb957664e3da0b8e6996d4df29ad275a2d216e3aaee749ea13d8e01",
+  "reviewedAt": "2026-11-28T19:53:06.922Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/python-edge-module-template.md",
+      "references/python-official-best-practices.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

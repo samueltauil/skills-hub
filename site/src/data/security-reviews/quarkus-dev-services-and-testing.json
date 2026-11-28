@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "quarkus-dev-services-and-testing",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "56dd1e0e7b7220f84a537dda3979cd2292f73020fb5c95f3c786dd0390315e55",
+  "contentHash": "eb08ca53061bcc0e283b760a48464c5fe43215be61cc34e46b378248ebde699c",
+  "reviewedAt": "2026-11-28T20:00:00.144Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

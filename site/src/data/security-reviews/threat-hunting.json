@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "threat-hunting",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "386fd9aaab57b8b04f5a97e01ea8cf85468386b300807a45de4459ed837cb26b",
+  "contentHash": "a092c6dcb379ae4aaed38e6e0d967b7d77d9ab8848236d8598a7361e9a6f48e1",
+  "reviewedAt": "2026-11-28T21:33:33.465Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/hunting-guide.md",
+      "references/query-templates.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

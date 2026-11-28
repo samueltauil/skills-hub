@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "power-bi-dax-optimization",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "111d12b4e1358239a5d28b197b402a846e8afcbd78cf8f1275e15ed4b978f3b6",
+  "contentHash": "0cea25efcb0bb88b604b056b85e27efdcd1fa33800c9e0df615b7c3096f6b4df",
+  "reviewedAt": "2026-11-28T19:27:26.978Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

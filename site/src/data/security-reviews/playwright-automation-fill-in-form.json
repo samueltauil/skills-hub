@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "playwright-automation-fill-in-form",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c215b89d93d1457f8d255e23f775da388a6f74f3618505864ff4ccf8ccf4edea",
+  "contentHash": "d7d3da3781fe723f86738c1606b94328a87f9206e816598405120c87f8d7fe89",
+  "reviewedAt": "2026-11-28T19:21:24.575Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

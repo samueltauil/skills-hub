@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sponsor-finder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "350540a0db0fba2d9f2df38314bf03f05821f484c3f0d1317d5480c143796af0",
+  "contentHash": "84d2a9b1c937936a16350a05ed2491911e2fa2d3744f1eefc7ddb8806de6c86e",
+  "reviewedAt": "2026-11-28T21:01:39.110Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

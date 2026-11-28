@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "skillId": "k6-docs",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1ca5be72e041235e75b16c0ecd3a071cb0b19750264ffe333fd17794aaa35edf",
+  "contentHash": "579ab86e4c69aa2fc3898bfc4a2b4c9c93f4214e2349e2b85c4e1c1e50d83341",
+  "reviewedAt": "2026-11-28T17:49:24.911Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/agent-browser-reference.md",
+      "references/checklists/documentation.md",
+      "references/checklists/release-notes.md",
+      "references/checklists/typescript.md",
+      "references/repository-structure.md",
+      "references/subagent-prompts.md",
+      "references/templates/documentation.md",
+      "references/templates/release-notes.md",
+      "references/testing-workflow.md",
+      "references/troubleshooting.md",
+      "references/typescript-patterns.md",
+      "references/workflows/review.md",
+      "references/workflows/write.md",
+      "scripts/check_agent_browser.sh",
+      "scripts/fetch_pr.sh",
+      "scripts/find_branch.sh",
+      "scripts/format_typescript.sh",
+      "scripts/test_typescript.sh",
+      "scripts/update_team_members.sh",
+      "scripts/validate_links.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

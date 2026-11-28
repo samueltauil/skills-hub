@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "managed-airflow-migrations",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "52158df14247020344c98a133e08ba0d6b1893a859a07313193db1021dd510b9",
+  "contentHash": "f74a14aa1b33c0795b27af6949f336d30c1019055468e13ecb7802c373736299",
+  "reviewedAt": "2026-11-28T18:09:55.515Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/airflow-3.md",
+      "references/attribution.md",
+      "references/environment-inspection.md",
+      "references/local-development-environment.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "skillId": "spring-boot-4-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f1c224c783e112ffe00ac657721770ea7d3d233c860bd4b45a15e1a5330ed239",
+  "contentHash": "7abba934098414936387420b5871cf523c0291285e10d0245a750653ab9331b0",
+  "reviewedAt": "2026-11-28T21:03:10.642Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/01-prerequisites.md",
+      "references/02-starters-and-removed-features.md",
+      "references/03-jackson-3.md",
+      "references/04-core-framework.md",
+      "references/05-build-and-dependencies.md",
+      "references/06-configuration-properties.md",
+      "references/07-web-and-messaging.md",
+      "references/08-testing.md",
+      "references/09-actuator-and-observability.md",
+      "references/10-kotlin-and-java-build-config.md",
+      "references/11-checklist-pitfalls-resources.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

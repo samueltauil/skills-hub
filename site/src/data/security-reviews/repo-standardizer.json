@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "skillId": "repo-standardizer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "222104ab65e0ce29ec761a2aa586ef3021799b8718c70a9bbe80133281d8414b",
+  "contentHash": "8eb5aef37e111c29ba6c652d2e2fcb624f7dc94882915afbe476a42b0e346748",
+  "reviewedAt": "2026-11-28T20:19:10.917Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "templates/AGENTS.md",
+      "templates/CHANGELOG.md",
+      "templates/CLAUDE.md",
+      "templates/CODE_OF_CONDUCT.md",
+      "templates/CONTRIBUTING.md",
+      "templates/LABELS.md",
+      "templates/PR_TEMPLATE.md",
+      "templates/README.md",
+      "templates/README.zh.md",
+      "templates/SECURITY.md",
+      "templates/VISION.md",
+      "templates/ci-go.yml",
+      "templates/ci-node.yml",
+      "templates/ci-python.yml",
+      "templates/ci-rust.yml",
+      "templates/config.yml",
+      "templates/issue-form-bug.yml",
+      "templates/issue-form-feature.yml",
+      "templates/issue-form-question.yml",
+      "templates/labels.json"
+    ],
+    "omittedFiles": [
+      {
+        "path": "templates/CODEOWNERS",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

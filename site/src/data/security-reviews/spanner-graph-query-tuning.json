@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "spanner-graph-query-tuning",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2ec0a0688be59417f0294fece4cebf4a20ea51a1a586c0bcdccc55ea5e121627",
+  "contentHash": "31fdba0ed3a3ecc6afe5fb44245a45892f6d4e496a99ccf48e3d11f0fb5fc808",
+  "reviewedAt": "2026-11-28T20:58:50.808Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/gql-rewrite-patterns.md",
+      "references/profile-and-hints-guide.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

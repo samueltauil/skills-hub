@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "php-mcp-server-generator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bc3a7bbb5f8d82aa8c3ee44e31109da3d8dbadc3f6721aebce5bd8c1ece7e3dd",
+  "contentHash": "0570d01bcba1100571b2c74111085073bc0ed463ff60e5b39c8e96e53942a90b",
+  "reviewedAt": "2026-11-28T19:18:00.281Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pulumi-migrate-from-discovered-stack",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "db85f9be4ae0086abd273717c4e9e28b74e7b69d5b1e7cc596387b1fb96de1fa",
+  "contentHash": "6d95c80ef07aa733c6da4aae839f0fda7c8c3580ec7bb57872e96584d71bae70",
+  "reviewedAt": "2026-11-28T19:49:13.102Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "arm.md",
+      "cloudformation.md",
+      "refactor.md",
+      "scripts/build_import.py",
+      "scripts/triage.py",
+      "use_cases.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

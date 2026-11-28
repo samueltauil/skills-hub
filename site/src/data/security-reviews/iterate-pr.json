@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "iterate-pr",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bef274f2e10ea6c73d0549b06e1fabd16871bec8ef0e1c866ffbdce8fe7d7963",
+  "contentHash": "bbc5c32eff82497d6c8e87d4d22590e802644ac17b9f53a5f08e8cbe3eb3527a",
+  "reviewedAt": "2026-11-28T17:36:56.741Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "SPEC.md",
+      "agents/openai.yaml",
+      "scripts/fetch_pr_checks.py",
+      "scripts/fetch_pr_feedback.py",
+      "scripts/monitor_pr_checks.py",
+      "scripts/reply_to_thread.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

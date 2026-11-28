@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "presentation-creator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3c487136bc2ecf4dfa8ca984596d6401c2940dca1b07c667d5c0989167552958",
+  "contentHash": "c31181431fbf5566f6d26e73685dca8dccda0ebb90fdea4a0366cb870ef37fba",
+  "reviewedAt": "2026-11-28T19:36:25.088Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/chart-patterns.md",
+      "references/design-system.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

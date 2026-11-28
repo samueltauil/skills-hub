@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "skillId": "lightweight-charts-react-components",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f0cd6ad3078a208301b0549afb02f1782044821984b641ac3a27d04aead02b10",
+  "contentHash": "f92a75c2542edcacac67a056fa5110062284f9fdb00d915f8421733fa8bcf389",
+  "reviewedAt": "2026-11-28T18:00:55.256Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE",
+      "SKILL.md",
+      "references/history-and-range-selection.md",
+      "references/hover-legends-and-tooltips.md",
+      "references/market-data-and-live-updates.md",
+      "references/numeric-axes-and-chart-types.md",
+      "references/performance-comparison.md",
+      "references/price-volume-and-indicators.md",
+      "references/session-overlays-and-primitives.md",
+      "references/synchronized-charts.md",
+      "references/trade-markers-and-price-levels.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

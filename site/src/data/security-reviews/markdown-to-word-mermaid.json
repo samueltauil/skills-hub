@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "markdown-to-word-mermaid",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "42f982a0a4a33f01c1e64d9afe790e669fa0196dfaeff4bcd662473256ebe7c7",
+  "contentHash": "916ee98ac88762fe3eca606abcc8c70d6fe06b11b0f85e13b7acbd00c87e8c9f",
+  "reviewedAt": "2026-11-28T18:10:10.777Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/example.md",
+      "references/publication.md",
+      "scripts/markdown_to_word.py",
+      "scripts/requirements.txt",
+      "tests/test_markdown_to_word.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

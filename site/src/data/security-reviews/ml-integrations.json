@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "ml-integrations",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "966d8cd68418c68ecc554587672db2e820300186851b86360813ddf2b5a57ada",
+  "contentHash": "7a61e195cd30bfd4a91af44a111c2858e83e3406e9c18eb9aafaa98c6eaed9bf",
+  "reviewedAt": "2026-11-28T18:40:16.124Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/README.md",
+      "references/package-capabilities.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

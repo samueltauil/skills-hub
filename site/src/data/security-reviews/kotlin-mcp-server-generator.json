@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kotlin-mcp-server-generator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3b0336db0b7f1d217a65b27ceeeace3cdf500ed4be472747820e46e10e09eb25",
+  "contentHash": "6fc102654838ca06f072f13f40fe4e7c60c381aecb8aea77f51383a089632174",
+  "reviewedAt": "2026-11-28T17:56:55.368Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

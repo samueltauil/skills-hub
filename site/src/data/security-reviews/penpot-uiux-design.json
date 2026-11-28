@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "penpot-uiux-design",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bf8561972133a4bc36bdc4c3ef115038bc5788018d6b83bace11fcfd164d419e",
+  "contentHash": "f0a09de3eff60226101750353a19254585e1e6599452815dd2de45cf019f227a",
+  "reviewedAt": "2026-11-28T19:13:16.469Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/accessibility.md",
+      "references/component-patterns.md",
+      "references/platform-guidelines.md",
+      "references/setup-troubleshooting.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-store-publisher",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4b708238f9b215cf009dffce5dcb2042cc29b9219258a216411dc75884729c61",
+  "contentHash": "fbd1d67b4b035762a187d8b0c95c7a051a4c2ce5753ee667af427faa50eca942",
+  "reviewedAt": "2026-11-28T18:27:32.616Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/msix-checklist.md",
+      "references/partner-center-dom.md",
+      "references/submission-playbook.md",
+      "references/worked-example.md",
+      "scripts/inspect-msix.ps1",
+      "scripts/invoke-wack.ps1",
+      "scripts/package.json",
+      "scripts/partner-center-control.mjs",
+      "templates/certification-notes.md",
+      "templates/run-full-trust-rationale.md",
+      "templates/store-listing.md",
+      "templates/submission-record.json"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

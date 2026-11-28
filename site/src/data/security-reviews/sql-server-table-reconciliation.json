@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sql-server-table-reconciliation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "07bd68ed643e1369507796f5b649ec5d18d5ae27cbb148b3b469c3013a5bbd44",
+  "contentHash": "dd53bfe8d24417e91a5334a0a7f71b01bee99b1f840744780c32321c59588a45",
+  "reviewedAt": "2026-11-28T21:06:46.846Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/reconcile.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

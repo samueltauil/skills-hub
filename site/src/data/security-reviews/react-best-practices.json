@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react-best-practices",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "decf1f0595f54e4449efe31803091b50432f0432feb91977843ff24355427c03",
+  "contentHash": "4e92727a01fef99c1827208a3291b96d82986c3d5fdb26b67f05ea11c46e7886",
+  "reviewedAt": "2026-11-28T20:04:21.903Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "README.md",
+      "SKILL.md",
+      "metadata.json",
+      "rules/_sections.md",
+      "rules/_template.md",
+      "rules/advanced-effect-event-deps.md",
+      "rules/advanced-event-handler-refs.md",
+      "rules/advanced-init-once.md",
+      "rules/advanced-use-latest.md",
+      "rules/async-api-routes.md",
+      "rules/async-cheap-condition-before-await.md",
+      "rules/async-defer-await.md",
+      "rules/async-dependencies.md",
+      "rules/async-parallel.md",
+      "rules/async-suspense-boundaries.md",
+      "rules/bundle-analyzable-paths.md",
+      "rules/bundle-barrel-imports.md",
+      "rules/bundle-conditional.md",
+      "rules/bundle-defer-third-party.md",
+      "rules/bundle-dynamic-imports.md",
+      "rules/bundle-preload.md",
+      "rules/client-event-listeners.md",
+      "rules/client-localstorage-schema.md",
+      "rules/client-passive-event-listeners.md",
+      "rules/client-swr-dedup.md",
+      "rules/js-batch-dom-css.md",
+      "rules/js-cache-function-results.md",
+      "rules/js-cache-property-access.md",
+      "rules/js-cache-storage.md",
+      "rules/js-combine-iterations.md",
+      "rules/js-early-exit.md",
+      "rules/js-flatmap-filter.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "AGENTS.md",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "rules/js-hoist-regexp.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/js-index-maps.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/js-length-check-first.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/js-min-max-loop.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/js-request-idle-callback.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/js-set-map-lookups.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/js-tosorted-immutable.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-activity.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-animate-svg-wrapper.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-conditional-render.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-content-visibility.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-hoist-jsx.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-hydration-no-flicker.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-hydration-suppress-warning.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-resource-hints.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-script-defer-async.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-svg-precision.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rendering-usetransition-loading.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-defer-reads.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-dependencies.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-derived-state-no-effect.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-derived-state.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-functional-setstate.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-lazy-state-init.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-memo-with-default-value.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-memo.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-move-effect-to-event.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-no-inline-components.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-simple-expression-in-memo.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-split-combined-hooks.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-transitions.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-use-deferred-value.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/rerender-use-ref-transient-values.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-after-nonblocking.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-auth-actions.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-cache-lru.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-cache-react.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-dedup-props.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-hoist-static-io.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-no-shared-module-state.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-parallel-fetching.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-parallel-nested-fetching.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rules/server-serialization.md",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

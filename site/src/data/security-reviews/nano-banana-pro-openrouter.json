@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "nano-banana-pro-openrouter",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7144b49fe074fbc81d719d7fe10c2123cf918cee53870506af42e200f879f3d8",
+  "contentHash": "f43bdeaffcd09990fdc94a7ab14b38b3751214c57ef128546e95b8c7efdae951",
+  "reviewedAt": "2026-11-28T18:53:36.918Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/generate_image.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/SYSTEM_TEMPLATE",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "xcode-project-setup",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bedc5a91a223bcc5c18958c7c99cc47979289196a7a6364f2305a1bc551dd62d",
+  "contentHash": "e5b83b9b0e31369764107fb3fc07e47ffa98ce13ccf31167ce86f1e90754dbbc",
+  "reviewedAt": "2026-11-28T22:08:34.398Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/xcode_spm_setup/Package.swift",
+      "scripts/xcode_spm_setup/Sources/main.swift"
+    ],
+    "omittedFiles": [
+      {
+        "path": "scripts/xcode_spm_setup/Package.resolved",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

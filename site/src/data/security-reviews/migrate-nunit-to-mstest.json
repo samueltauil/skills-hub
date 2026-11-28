@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-nunit-to-mstest",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "987c9b81437fce2d06275660639dc57bb5d8052a9fe424c45a2d2b78d0e77112",
+  "contentHash": "8df7821456a4b0ace8a35997354b9e45e07aac628128200e0925cad609a6cb01",
+  "reviewedAt": "2026-11-28T18:31:36.356Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/mapping-cheatsheet.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "huggingface-best",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d1dc644baf663a7aee2b144b102672db2a720cfbe765bb5ffae1394b80850baa",
+  "contentHash": "dfa7f59e9686bf0a459d35fe304f5f15ba3d28cb148552949a44a4350f299d32",
+  "reviewedAt": "2026-11-28T22:24:09.507Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

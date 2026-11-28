@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kibana-workflows",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "df8d84cc5114b7207ba052abbfe07fb8010e80871ec84e652d6d2b0f396dd7c9",
+  "contentHash": "384a8f72c4b3d0cf75d2fc409cf9bfa4a237f22e5906b663d14c3e041b63b56b",
+  "reviewedAt": "2026-11-28T17:57:26.873Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/demo-test-loop.md",
+      "references/generation-tips.md",
+      "references/generator-path.md",
+      "references/path-performance.md",
+      "references/schema-path.md",
+      "references/workflow-patterns.md",
+      "references/workflow-yaml-reference.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mini-context-graph",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "b33c146935b0ca2a3080ed7dd55da8203f132fcd20cae3ed030e9f64327b61f3",
+  "contentHash": "cc526c04bf1397dc7efccb0e640581556df3da1db792d0969f9bc0e5a7361f22",
+  "reviewedAt": "2026-11-28T18:39:09.183Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/ingestion.md",
+      "references/lint.md",
+      "references/ontology.md",
+      "references/retrieval.md",
+      "scripts/config.py",
+      "scripts/contextgraph.py",
+      "scripts/template_agent_workflow.py",
+      "scripts/tools/__init__.py",
+      "scripts/tools/documents_store.py",
+      "scripts/tools/graph_store.py",
+      "scripts/tools/index_store.py",
+      "scripts/tools/ontology_store.py",
+      "scripts/tools/retrieval_engine.py",
+      "scripts/tools/wiki_store.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "managed-airflow-dag-troubleshooting",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4a404557d50b6519136a7b96b120abe1cfade1678df81cd86146b3ff7aa5ba19",
+  "contentHash": "82906e775fb3cac802f0339cffa5a6268db81be7f15726fc0d999a7412409cc8",
+  "reviewedAt": "2026-11-28T18:07:38.644Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

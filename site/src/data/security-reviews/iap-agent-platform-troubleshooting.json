@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "skillId": "iap-agent-platform-troubleshooting",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6a49e213cf7b6518589d9ee6f9b5bd6f0f9c2417c7498a948ee98d2e41d52801",
+  "contentHash": "5292089f0017d814d6bc2e09c914850c8a600449588b95b0d91b10b3f8ffb19d",
+  "reviewedAt": "2026-11-28T17:28:55.428Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/agent-registry.md",
+      "references/attribution.md",
+      "references/audit-logs.md",
+      "references/cel-attributes.md",
+      "references/gateway-setup.md",
+      "references/policy-model.md",
+      "references/prerequisites.md",
+      "references/remediation-access-policies.md",
+      "references/remediation-gateway.md",
+      "references/remediation-registry.md",
+      "references/remediation-setup.md",
+      "references/topology-agent-gateway.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

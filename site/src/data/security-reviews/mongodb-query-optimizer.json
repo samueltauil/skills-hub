@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mongodb-query-optimizer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8357ba6aa1ab4faa00d22c5471ebdbea56b586d176669d5ffa7f6c04d1e1920e",
+  "contentHash": "345d619ad7969d8a425e9a918df7a3d42667abd4dabdac5e881a65990e1c788e",
+  "reviewedAt": "2026-11-28T18:44:32.498Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/aggregation-optimization.md",
+      "references/antipattern-examples.md",
+      "references/core-indexing-principles.md",
+      "references/update-query-examples.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

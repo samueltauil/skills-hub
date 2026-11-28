@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "rhino3d-scripts",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7f21b220377be42570502d5964c1c074a923a85b3472179ab766f7b83a66dd6f",
+  "contentHash": "06e88cd1f8e605dc38b0f2f7817f108fc6a20e1a2d6267b95a64b96e07122515",
+  "reviewedAt": "2026-11-28T20:24:37.417Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/macros-and-loading.md",
+      "references/rhinocommon-map.md",
+      "references/rhinoscriptsyntax-cheatsheet.md",
+      "references/vbscript-quirks.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

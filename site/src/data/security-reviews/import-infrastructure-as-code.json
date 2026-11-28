@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "import-infrastructure-as-code",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "af729a508380a8f29ffdfa3280fa2b5a37939db07052e2868b8642157149c968",
+  "contentHash": "68bee08e34133e86d8c53258b76e34c68d84be414bb3fb798560dac59426b295",
+  "reviewedAt": "2026-11-28T17:31:29.418Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

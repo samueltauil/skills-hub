@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "vercel-cli-with-tokens",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d6ac3949d96da4e6866bbe80d5b241aff1a6e00311a2ffdca701cfbb58b920d3",
+  "contentHash": "e7c2bd843bb86fa0fc42bfaa4f40caaf3f4554ea6ae23863e21e7087176ea02e",
+  "reviewedAt": "2026-11-28T21:53:17.833Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

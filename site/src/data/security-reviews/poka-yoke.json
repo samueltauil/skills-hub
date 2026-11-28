@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "poka-yoke",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0907442d5380e51006606a1d53859ef6ea2d865de73f51e3868226af02550729",
+  "contentHash": "5be7807802aaa0760f52f1ea3f5f221c24f27b428f7345461cc8580bacd6f0d3",
+  "reviewedAt": "2026-11-28T19:24:20.983Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/hazard-catalog.md",
+      "references/lang-python.md",
+      "references/lang-rust-go.md",
+      "references/lang-typescript.md",
+      "scripts/detect_hazards.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

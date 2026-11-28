@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "skillId": "ui-ux-pro-max",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ea428b60505132648fe94f8402ca5e350c0347373562f8bf08dcb348bfd564df",
+  "contentHash": "948c86ebd85953909b26e5b146e68cb677dba38e18abc81ae7ec5d69eb9b1fb0",
+  "reviewedAt": "2026-11-28T21:46:02.213Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "data/app-interface.csv",
+      "data/catalog-summary.json"
+    ],
+    "omittedFiles": [
+      {
+        "path": "data/google-font-licenses.json",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "data/google-fonts.csv",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "data/phosphor-icons-upstream.json",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "data/products.csv",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "data/react-performance.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/angular.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/astro.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/avalonia.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/flutter.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/html-tailwind.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/javafx.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/jetpack-compose.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/laravel.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/nextjs.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/nuxt-ui.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/nuxtjs.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/pyside6-qss.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/react-native.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/react.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/shadcn.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/svelte.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/swiftui.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/threejs.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/uno.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/uwp.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/vue.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/winui.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/stacks/wpf.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/styles.csv",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "data/typography.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "data/ui-reasoning.csv",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "data/ux-guidelines.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/pro-rules.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/quick-reference.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/core.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/design_system.py",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/preview.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/reasoning_contract.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/search.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/google-catalog.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/google-existing.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/google-metadata.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/icons-curated.csv",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/phosphor-core.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/phosphor-package.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/relevance-baseline.json",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/tests/fixtures/relevance-cases.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/fixtures/relevance-thresholds.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_ambient_motion.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_catalog_refresh.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_catalog_summary_line_endings.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_core.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_core_data_quality.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_data_contracts.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_design_system_mode.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_design_system_preview.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_design_system_stack.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_design_system_tokens.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_form_error_handling.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_ime_composition.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_map_guidance.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_map_product_types.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_native_desktop_stack_freshness.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_relevance_evaluator.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_rtl_support.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_skill_script_paths.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_style_taxonomy.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_text_layout_resilience.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/tests/test_web_stack_freshness.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/validate_data.py",
+        "reason": "bundle-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "data/charts.csv",
+      "data/colors.csv",
+      "data/data-provenance.json",
+      "data/icons.csv",
+      "data/landing.csv",
+      "data/motion.csv",
+      "scripts/tests/fixtures/catalogs/google-api.json",
+      "scripts/tests/fixtures/catalogs/google-overrides.json"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

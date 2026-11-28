@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "maui-safe-area",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "67e5df011b77c0ad1d9a94b72afea4691161c0626a3870e9c38e14e417914012",
+  "contentHash": "e2759431257a8ae604938f23bf72cff5368fbd84130a4f27e448d149aea94154",
+  "reviewedAt": "2026-11-28T18:13:44.334Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/safe-area-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

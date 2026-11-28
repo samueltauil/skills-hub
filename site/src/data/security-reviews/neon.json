@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "neon",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ce8a59e8aad921709fd492df8f28cd438fd360d43f23e7b9f670366392908aa9",
+  "contentHash": "af715da39b58a8f8c1beff0b35bbf55d6cad99468b6ee31f72e8e96482d70c1c",
+  "reviewedAt": "2026-11-28T18:53:54.660Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/auth.md",
+      "references/claimable-neon.md",
+      "references/function-triggers.md",
+      "references/logs-loki.md",
+      "references/parse-env.md",
+      "references/sdk.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "web-design-reviewer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "93ac857adbbf686ace7b78ffb681565bf3f2d2b4444a0e21939d518e5a7c531e",
+  "contentHash": "2a5ab52e61fed315ca9b82f9acae520f14dad236418a6926ed3904532bb17561",
+  "reviewedAt": "2026-11-28T21:58:07.143Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/framework-fixes.md",
+      "references/visual-checklist.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

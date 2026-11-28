@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "playwright-interactive",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "77e81571da17d0512d51e119fcc044a712ae24a8342cc8061fec02cd28284abf",
+  "contentHash": "39d0eca2efb9b885c03b6d95d99aac8bce3041b70701956bf9d2950619a31bb0",
+  "reviewedAt": "2026-11-28T19:23:31.937Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "SKILL.md",
+      "agents/openai.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

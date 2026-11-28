@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pulumi-component",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3d7ff1787cf786cb246deded708853775070cd8adfb105c816c4fbf1d3d07f15",
+  "contentHash": "1bd2290d8434934e0d027e5425ee30f9ea05df992cdb09fa89885288dd26d252",
+  "reviewedAt": "2026-11-28T19:46:05.710Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "use_cases.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

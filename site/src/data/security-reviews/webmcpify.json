@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "skillId": "webmcpify",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "567b9f3a8a2e5728c7f52d585b7502ae8cc404c54aa937127b18fdeed9ec97f5",
+  "contentHash": "a87328dfc9c3a473c266c52a05c139107f652d6f1ee04e3b0eab55432ae8ff74",
+  "reviewedAt": "2026-11-28T22:01:55.090Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/discovery.md",
+      "references/heal.md",
+      "references/integrate.md",
+      "references/inventory.md",
+      "references/native-compatibility.md",
+      "references/reverify.md",
+      "references/runtime.md",
+      "references/security.md",
+      "references/verify.md",
+      "references/workbench.md",
+      "scripts/workbench.mjs",
+      "templates/mutation-journal.js",
+      "templates/mutation-journal.ts",
+      "templates/webmcp-compat.js",
+      "templates/webmcp-jsx.d.ts",
+      "templates/webmcp-workbench.js",
+      "templates/webmcp.d.ts",
+      "templates/webmcp.spec.ts"
+    ],
+    "omittedFiles": [
+      {
+        "path": "templates/webmcpify.js",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "templates/webmcpify.ts",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "tests/workbench-cli.test.mjs",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "tests/workbench.test.mjs",
+        "reason": "bundle-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "templates/well-known-webmcp.json",
+      "tests/README.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

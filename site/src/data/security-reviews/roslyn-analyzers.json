@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "roslyn-analyzers",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "663f36c32147ad3c077cf6e90f01c2227adee4d954022692ef33548f0c99de2d",
+  "contentHash": "5bacdc6b145c1bfd072a7c0cd49c8daf704b4ef1f9fb79201a34258eb7211dbd",
+  "reviewedAt": "2026-11-28T20:25:10.238Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/CSharpCodeFixVerifier.cs",
+      "references/SourceWriter.cs"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

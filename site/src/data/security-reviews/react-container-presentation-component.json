@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react-container-presentation-component",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "e84b89c2ebdab85664f07a3b3284ae6d9d94e59801d069d18062206ca7a6df76",
+  "contentHash": "6dbd5f14a7e5da5f507876019a1dea9c797119ff1b654b0565975ec081434064",
+  "reviewedAt": "2026-11-28T20:03:31.897Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/component-architecture.md",
+      "references/typescript-and-scss-rules.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

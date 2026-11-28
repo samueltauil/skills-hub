@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "performance-rca",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8deb8240367bf20b7f74b31ecd8be5fddf5bd2cfc78e6989c10f6cbe20116146",
+  "contentHash": "a19b4d8d9fdeafb364aecf180e1b40dc05898fecfaccb446d32e760af83b7de9",
+  "reviewedAt": "2026-11-28T19:13:39.151Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/advanced-analysis.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

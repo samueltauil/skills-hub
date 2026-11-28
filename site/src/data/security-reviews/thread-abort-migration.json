@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "thread-abort-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "9da51fd8bb24ab15ce22557efec0a659949da087bc13cfd405e0ad5631d0eaef",
+  "contentHash": "4405a5b9b6dcc56eb7c92a2b14fff13dcd54f4b9d22ffbce65782df5142a40ad",
+  "reviewedAt": "2026-11-28T21:33:01.289Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

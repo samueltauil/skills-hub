@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "skillId": "quality-playbook",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2d84517a3d5ed75e120e68e7bcf689582806717e3835e13af9bb49a49eee443f",
+  "contentHash": "281b0e7b388a91c38ad388332c2f84a27e4d70a1900d1394f0d4cb4fd3feaebe",
+  "reviewedAt": "2026-11-28T20:05:56.486Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "agents/calibration_orchestrator.md",
+      "agents/quality-playbook-claude.agent.md",
+      "agents/quality-playbook.agent.md",
+      "phase_prompts/README.md",
+      "phase_prompts/iteration.md",
+      "phase_prompts/phase1.md",
+      "phase_prompts/phase2.md",
+      "phase_prompts/phase3.md",
+      "phase_prompts/phase4.md",
+      "phase_prompts/phase5.md",
+      "phase_prompts/phase6.md",
+      "phase_prompts/single_pass.md",
+      "references/challenge_gate.md",
+      "references/code-only-mode.md",
+      "references/constitution.md",
+      "references/defensive_patterns.md",
+      "references/exploration_patterns.md",
+      "references/functional_tests.md",
+      "references/iteration.md",
+      "references/orchestrator_protocol.md",
+      "references/requirements_pipeline.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "SKILL.md",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "quality_gate.py",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "references/review_protocols.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/run_state_schema.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/spec_audit.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/verification.md",
+        "reason": "bundle-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "references/requirements_refinement.md",
+      "references/requirements_review.md",
+      "references/schema_mapping.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

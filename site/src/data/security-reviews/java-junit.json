@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-junit",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4136772b8d1060cba7c72d356790b1b205553bc8f6893a7e813713b7ccf8100c",
+  "contentHash": "36e39ad958d1633f67040f6082f098697acb268fd3d4571d10c372ea38278100",
+  "reviewedAt": "2026-11-28T17:41:55.844Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/assertj-and-mockito.md",
+      "references/build-setup.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

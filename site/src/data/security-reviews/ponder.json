@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "ponder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "48384eb24c9c9e584c9cf1687998b5bb98bd5cd818386ac169b62000473d88a7",
+  "contentHash": "9b647378c4f42a181b2e5fa86da6ba9470df9e065cdfe4686c81d028cf59d093",
+  "reviewedAt": "2026-11-28T19:26:03.040Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/harness-notes.md",
+      "references/perspectives.md",
+      "references/protocol.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "web-artifacts-builder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "596b0a581fa550e51c729a081776f0dc451f58b73db0d7776e04c21267a48aae",
+  "contentHash": "e4256ab48d8408fc3a5280fc5af2e2cc9a2383770fbe168d8efb1059a12afd54",
+  "reviewedAt": "2026-11-28T21:56:55.966Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "scripts/bundle-artifact.sh",
+      "scripts/init-artifact.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "slack-gif-creator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0ea02ba014736a3d2c991342fdc7daf074a30ae167e68116a427d2aae7db0ff7",
+  "contentHash": "979b8209bb7ab5c4d1641514ea1e5b081eb49943c879270570e1d0c4d31e8f79",
+  "reviewedAt": "2026-11-28T20:55:53.051Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "core/easing.py",
+      "core/frame_composer.py",
+      "core/gif_builder.py",
+      "core/validators.py",
+      "requirements.txt"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

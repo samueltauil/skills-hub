@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "qdrant-scaling",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c697d9c5352338e8bc99bd441f085b115300c8aa1f10c0e5890ca108bfd04495",
+  "contentHash": "6f9a111de091fcb7100d223239295084aee072f14da7b00e3e416c98e51253d4",
+  "reviewedAt": "2026-11-28T19:57:20.544Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "minimize-latency/SKILL.md",
+      "scaling-data-volume/SKILL.md",
+      "scaling-data-volume/horizontal-scaling/SKILL.md",
+      "scaling-data-volume/sliding-time-window/SKILL.md",
+      "scaling-data-volume/tenant-scaling/SKILL.md",
+      "scaling-data-volume/vertical-scaling/SKILL.md",
+      "scaling-qps/SKILL.md",
+      "scaling-query-volume/SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

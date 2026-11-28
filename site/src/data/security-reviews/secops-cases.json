@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "secops-cases",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3805113f7d719a6055aeb88eec0f24895c3cbeba91b0d5a2532e29caea487f58",
+  "contentHash": "a6f703f83f1c49529fb0f914b1303ef3aa9a8fc4bd49e32ac26f7dc7f6972803",
+  "reviewedAt": "2026-11-28T20:35:41.061Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

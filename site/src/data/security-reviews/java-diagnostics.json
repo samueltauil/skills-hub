@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-diagnostics",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8e96a5f9fda272387ca534d2fba061a2b60d492b20a4426674219587720fb7f1",
+  "contentHash": "aa48758f8f2bbcb223565c659609f20dbe7d8102611a5730f55b427bea534c08",
+  "reviewedAt": "2026-11-28T17:39:20.755Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/async-profiler.md",
+      "references/containers.md",
+      "references/gc.md",
+      "references/heap.md",
+      "references/jcmd-basics.md",
+      "references/jfr.md",
+      "references/native-memory.md",
+      "references/thread-dumps.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "spanner-graph-schema-best-practices",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "600cb31e78f9e0060a4197830a32545a6fbc9d08b039f3b90e6701241ee902fb",
+  "contentHash": "e53949ab4ad99f3142f65fffcb037841e00d3cd71c7f5517de61e186495d99a8",
+  "reviewedAt": "2026-11-28T21:00:25.746Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/edge-traversal-and-indexing.md",
+      "references/topology-and-edge-folding.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

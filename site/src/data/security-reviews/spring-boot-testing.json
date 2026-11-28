@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "skillId": "spring-boot-testing",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ff80f46e78dd03c5818dcdc33faf662e4fa2aa1281938c608d812d883655048c",
+  "contentHash": "52ef20772f0fc52eabda9b1e7a262fe446e37f6a21a0a3b3ccbf81a2c5f15e34",
+  "reviewedAt": "2026-11-28T21:04:02.226Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/assertj-basics.md",
+      "references/assertj-collections.md",
+      "references/context-caching.md",
+      "references/datajpatest.md",
+      "references/failsafe-integration-tests.md",
+      "references/instancio.md",
+      "references/mockitobean.md",
+      "references/mockmvc-classic.md",
+      "references/mockmvc-tester.md",
+      "references/restclienttest.md",
+      "references/resttestclient.md",
+      "references/sb4-migration.md",
+      "references/test-slices-overview.md",
+      "references/testcontainers-jdbc.md",
+      "references/webmvctest.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

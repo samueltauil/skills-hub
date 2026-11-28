@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "skillId": "k6",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "eaaaa4822eb0eefb362f4cb32f739ca764df11275c91a29800ed3be4dafc8769",
+  "contentHash": "076e57e97f33dffc7ef6054be01c5c1225ee4b54aed500bf33a2712f757db64f",
+  "reviewedAt": "2026-11-28T17:48:13.534Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SETUP.md",
+      "SKILL.md",
+      "browser-best-practices.md",
+      "docs-guidance.md",
+      "examples/browser.js",
+      "examples/cloud.js",
+      "examples/crypto-encoding.js",
+      "examples/executors.js",
+      "examples/ext-crawler.js",
+      "examples/ext-dns.js",
+      "examples/ext-exec.js",
+      "examples/ext-faker.js",
+      "examples/ext-redis.js",
+      "examples/ext-sql.js",
+      "examples/ext-tcp.js",
+      "examples/ext-tls.js",
+      "examples/functional.js",
+      "examples/grpc.js",
+      "examples/html.js",
+      "examples/http.js",
+      "examples/metrics.js",
+      "examples/websocket.js"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

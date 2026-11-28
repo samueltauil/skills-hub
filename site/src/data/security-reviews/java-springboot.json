@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-springboot",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2e8d4ab288fbceb92858b3fe9cd4cdb762ceb52298346c1566f348f04ac9b295",
+  "contentHash": "49ceb387c8a5e59259645bc6f6d2e0431ccd0d793611c786573541daa12d8d86",
+  "reviewedAt": "2026-11-28T17:43:50.364Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/aot-and-startup.md",
+      "references/configuration.md",
+      "references/data.md",
+      "references/messaging-caching.md",
+      "references/rest-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

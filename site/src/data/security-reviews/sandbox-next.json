@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sandbox-next",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "945957762d820e76e71ac0645aba693410cef6d25131d54fc95d39f508eff82a",
+  "contentHash": "f993fafab6b737b326b726560c29d85ee0c1b2768ae59cb3d90ecde43c43574d",
+  "reviewedAt": "2026-11-28T20:29:53.173Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/api-quick-ref.md",
+      "references/examples.md",
+      "references/skill-feedback.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

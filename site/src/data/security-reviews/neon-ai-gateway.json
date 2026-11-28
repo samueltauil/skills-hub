@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "neon-ai-gateway",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "08323157e48325a0ae452081658e135a15f76b0ecc061f00206ac7323d9595ca",
+  "contentHash": "78af9db15614068f6bd5bff9e0ec232c98d5cf696be4656c1fc0a635117f79d1",
+  "reviewedAt": "2026-11-28T18:53:42.928Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

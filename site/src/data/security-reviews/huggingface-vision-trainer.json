@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "skillId": "huggingface-vision-trainer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a0c6dc66f5949222cc381390771bd3aee494f9e03d50521e4d0ac4858798b922",
+  "contentHash": "6aa487b0e0252d7bad356ccad2210afbaf928ab72e441558b4ec1d582a3d184e",
+  "reviewedAt": "2026-11-28T17:25:33.985Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/finetune_sam2_trainer.md",
+      "references/hub_saving.md",
+      "references/image_classification_training_notebook.md",
+      "references/object_detection_training_notebook.md",
+      "references/reliability_principles.md",
+      "references/timm_trainer.md",
+      "scripts/dataset_inspector.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
+      "scripts/estimate_cost.py",
+      "scripts/image_classification_training.py",
+      "scripts/object_detection_training.py",
+      "scripts/sam_segmentation_training.py"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

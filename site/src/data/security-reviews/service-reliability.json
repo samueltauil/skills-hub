@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "service-reliability",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cc21495aac7af0a67566400bb8bb7192d8df70ea36fd894785bd23600fa72ca6",
+  "contentHash": "c0d25c901ce730d9cd5842e667b0f87504c9090885670deb0f9dc5c9c715776c",
+  "reviewedAt": "2026-11-28T20:48:08.506Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/burn-rate-rules.md",
+      "references/documentation.md",
+      "references/slo-api-schemas.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

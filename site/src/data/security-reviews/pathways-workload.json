@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pathways-workload",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "aaed91ddd15ec61e7169f1eb64474d63e6f8b418a18069e066c1638f4975b977",
+  "contentHash": "76678cfc192e4664e95434b88131d754dece90279ac1b2ef863e86b08497bd11",
+  "reviewedAt": "2026-11-28T19:13:58.295Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/container-playbooks.md",
+      "references/special-scenarios.md",
+      "scripts/debug_workload.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-dotnet10-to-dotnet11",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3fbbcffb19abe02ba6a03ea6c48f1231aaed73ff23ca5d916522ae78d744bf35",
+  "contentHash": "aabc365b5b9a4240b889e1e0c606774bd4dd9f52ea93ebf7d27b4cedee028603",
+  "reviewedAt": "2026-11-28T18:27:40.361Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/aspnetcore-dotnet10to11.md",
+      "references/core-libraries-dotnet10to11.md",
+      "references/cryptography-dotnet10to11.md",
+      "references/csharp-compiler-dotnet10to11.md",
+      "references/efcore-dotnet10to11.md",
+      "references/runtime-jit-dotnet10to11.md",
+      "references/sdk-msbuild-dotnet10to11.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

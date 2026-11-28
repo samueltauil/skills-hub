@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "namecheap",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d3746ade241af9d738970232f96430eadb9a7e5a0414f738e590932ff108b643",
+  "contentHash": "6481ae2166dd97405012dbc4e4d66417e61978ad63b486406fd1055d11556414",
+  "reviewedAt": "2026-11-28T18:53:22.442Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "namecheap.py",
+      "references/namecheap-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "internal-comms",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6e2f4da0d606556722dbfe2a42aec525bb92ceb5e9fe8df8a389209c3ff56cc9",
+  "contentHash": "67875553c32b1d6f3bdc400f7e39a83ca258a333c9644bb5fb6257d223f5e5b1",
+  "reviewedAt": "2026-11-28T17:35:45.517Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "examples/3p-updates.md",
+      "examples/company-newsletter.md",
+      "examples/faq-answers.md",
+      "examples/general-comms.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

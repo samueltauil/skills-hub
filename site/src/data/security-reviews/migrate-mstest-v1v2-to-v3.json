@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-mstest-v1v2-to-v3",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "470283c92b338e5056b0951578be8acd1ef7dd2b075dabcdbb23820b279fc80c",
+  "contentHash": "d4ceba5da82413a4118f63eeee4f45c5d7d0739c6783f700756acd122ec93d3b",
+  "reviewedAt": "2026-11-28T18:30:04.602Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

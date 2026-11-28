@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mongodb-search-and-ai",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3670df646891fc8525949cc01a762dfd33e94d5ca256841ef9b91f668f232fcd",
+  "contentHash": "8360eaa82d258e5b7623282e5df3382e85f2b9ffb8ca5912657d70750e999196",
+  "reviewedAt": "2026-11-28T18:46:37.345Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/automated-embedding.md",
+      "references/hybrid-search.md",
+      "references/lexical-search-indexing.md",
+      "references/lexical-search-querying.md",
+      "references/quick-start.md",
+      "references/vector-search.md",
+      "scripts/quickstart_complete.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

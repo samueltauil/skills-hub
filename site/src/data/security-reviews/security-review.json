@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "security-review",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8ac0687f0465d2847da0ab8379bf668f6117eb6da6ef1a8b9cdc0815d0947667",
+  "contentHash": "15de00b5405afbb01f94fd6f3ed24bea7f62c048f121ee19a5387b6ce3b516d5",
+  "reviewedAt": "2026-11-28T20:41:45.391Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/language-patterns.md",
+      "references/report-format.md",
+      "references/secret-patterns.md",
+      "references/vuln-categories.md",
+      "references/vulnerable-packages.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-dotnet8-to-dotnet9",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cd095f59fa1ce3e1dabc1031bd1d63ee4c40fa0ff7202ffcab1415c870b586d5",
+  "contentHash": "761daf6df1645c4631c3ad81a4c9291b265ed8c158d97620e15bfcf878d9508e",
+  "reviewedAt": "2026-11-28T18:28:50.819Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/aspnet-core-dotnet8to9.md",
+      "references/containers-interop-dotnet8to9.md",
+      "references/core-libraries-dotnet8to9.md",
+      "references/cryptography-dotnet8to9.md",
+      "references/csharp-compiler-dotnet8to9.md",
+      "references/deployment-runtime-dotnet8to9.md",
+      "references/efcore-dotnet8to9.md",
+      "references/sdk-msbuild-dotnet8to9.md",
+      "references/serialization-networking-dotnet8to9.md",
+      "references/winforms-wpf-dotnet8to9.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

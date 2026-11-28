@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "winui3-migration-guide",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4d43c38a746a6f9cde75aff8e199411eda57e3730d13e0057f4ecfdde659e219",
+  "contentHash": "e5fcf592a8c87f8464427b14a8ffa82dd23e8abba5569ec3efdddf1d5f475158",
+  "reviewedAt": "2026-11-28T22:00:48.466Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

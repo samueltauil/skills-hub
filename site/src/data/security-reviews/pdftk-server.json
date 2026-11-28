@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pdftk-server",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "eb60c3cc0d2c7cebdef61dacf4a717772b72ef74c9bca1f091eca3e580e57e04",
+  "contentHash": "7621688793641b01a0856adde3d217b8a9069c81de2ad4b945aa75b6229f518e",
+  "reviewedAt": "2026-11-28T19:12:52.363Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/download.md",
+      "references/pdftk-cli-examples.md",
+      "references/pdftk-man-page.md",
+      "references/pdftk-server-license.md",
+      "references/third-party-materials.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

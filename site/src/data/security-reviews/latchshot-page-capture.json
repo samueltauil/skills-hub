@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "latchshot-page-capture",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ddeaf5a7cd5b36e7105d0cc850831e165a8bdf8347739a9af912e903ed9d9e9c",
+  "contentHash": "9ee7a83b56d003bf0855582f3565fa03e9944c818dd9d43f4babc57de3b8b652",
+  "reviewedAt": "2026-11-28T17:57:56.819Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/latchshot.mjs"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

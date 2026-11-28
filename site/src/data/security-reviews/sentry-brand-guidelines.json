@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sentry-brand-guidelines",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f6543e3f3381b906b53886de326fc8009eefe089882dad4a84d46fa5bcd68dd3",
+  "contentHash": "190d51d60b9eeabeb7a04c4a7592ec20beaaacdf0e170281849be153c2c08e9d",
+  "reviewedAt": "2026-11-28T20:44:25.066Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

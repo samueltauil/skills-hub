@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "setup-my-iq",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "5dd2ea9c4563f8f586bbfa1b08830db88e39c3189a00efb2643028de06f8b84b",
+  "contentHash": "b9c63e6144010d125c28a8e72ef916ff09bccbdb59b8997a40d721a188bcde37",
+  "reviewedAt": "2026-11-28T20:50:10.482Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/templates/AGENTS.md",
+      "assets/templates/communication-style.md",
+      "assets/templates/identity.md",
+      "assets/templates/preferences-and-constraints.md",
+      "assets/templates/role-and-responsibilities.md",
+      "assets/templates/team.md",
+      "assets/templates/tools-systems-and-config.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

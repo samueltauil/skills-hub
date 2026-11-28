@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "skillId": "litert-google-tensor",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "007dac42981f1aeb42681f61940eec4dc6052219f55a40d2616e38ba2b903577",
+  "contentHash": "e8ecbc5e81017451049379c2eef7e6d4b19c15fb1b5731a516c7d0c663a002f5",
+  "reviewedAt": "2026-11-28T18:04:53.520Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/templates/INTEGRATION.md",
+      "assets/templates/INTEGRATION_quick_test.md",
+      "assets/templates/TensorModelLoader.kt",
+      "assets/templates/UPDATE.md",
+      "assets/templates/ai_pack/build.gradle.kts",
+      "assets/templates/google_tensor_runtime/build.gradle.kts",
+      "assets/templates/google_tensor_runtime/src/main/AndroidManifest.xml",
+      "assets/templates/runtime_strings/build.gradle.kts",
+      "assets/templates/runtime_strings/src/main/res/values/strings.xml",
+      "assets/versions.json",
+      "references/app-integration.md",
+      "references/benchmark-flags.md",
+      "references/compile-flags.md",
+      "references/contributing.md",
+      "references/troubleshooting.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "scripts/benchmark_on_device.py",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/compile_model.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/install_and_verify.py",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/package_ai_pack.py",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": [
+      "scripts/check_compiled.py"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "loki-label-analyzer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0c100d423648787d7943c7536cffeaa69248f3bf823608dbc1ed5766c3e821b7",
+  "contentHash": "e7de61d120e0608f4a461e93ad172d7f9ef956302724626bf8f15b8b78b5e464",
+  "reviewedAt": "2026-11-28T18:04:17.635Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/cost-impact.md",
+      "references/disclaimer.md",
+      "references/log-line-optimization.md",
+      "references/protected-labels.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

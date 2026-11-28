@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "multi-stage-dockerfile",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d2dcb2f32453cc208a0002789b93d1a788b72193e51243caebdaf3023821896f",
+  "contentHash": "ccf710ef42aa6488ba591262a5e7278bc44567d2c287148c1b6f895156fa83c6",
+  "reviewedAt": "2026-11-28T18:50:46.093Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

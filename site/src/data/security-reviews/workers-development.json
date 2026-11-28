@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "workers-development",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1788ecc1d0f2badf232a112e5d1a0fc5214afeea42275190441832751e94cf92",
+  "contentHash": "2e538e48cf15bba6196252ac2919058395553c35e2202e54d3321b5dc40414ee",
+  "reviewedAt": "2026-11-28T22:03:21.713Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/skill-feedback.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

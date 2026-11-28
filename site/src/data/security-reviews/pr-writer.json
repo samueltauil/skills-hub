@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pr-writer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ff844449c627d419a2142b845b102add890cada21b950f36dcd62bfc3d31103b",
+  "contentHash": "91d33767c8838f2d759e2db90259ff74e7f660e514261828e65027f5628ea99d",
+  "reviewedAt": "2026-11-28T19:34:04.957Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "EVAL.md",
+      "SKILL.md",
+      "SPEC.md",
+      "evals/axis.config.json",
+      "evals/scenarios/concise-docs-pr.json"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

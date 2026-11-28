@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "postgresql-optimization",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2f8002c26d91ab3a710de0e32a635a197144c6aa54a424c631ab6b0ec6e6a184",
+  "contentHash": "e3e30e6e836ee4dc56da517a14663b4ec0378a96c19c870e2bc57189c4d2ef16",
+  "reviewedAt": "2026-11-28T19:25:54.255Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [],
+    "omittedFiles": [
+      {
+        "path": "SKILL.md",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pester-should-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2f3576494a8ea0e34d34486930b2b835c43a1e517eacb5e000c8b33acfeb0f68",
+  "contentHash": "cf7ee70512b35e9681eb29aff6b05ee208588b360b337863cb1191b446d04100",
+  "reviewedAt": "2026-11-28T19:15:52.367Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/assertion-map.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

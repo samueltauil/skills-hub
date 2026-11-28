@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "skillId": "vercel-optimize",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ec8e86b269b5f77f16769168e5a9887f120abadd8eeff3c74a64cf21e9fe48b4",
+  "contentHash": "cea5e615edfe3607c54b4c2c1167eb9e247e062491652ba0a37417086eddcfcf",
+  "reviewedAt": "2026-11-28T21:55:30.632Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "AGENTS.md",
+      "CONTRIBUTING.md",
+      "README.md",
+      "SKILL.md",
+      "lib/auth-route.mjs",
+      "lib/budget-summary.mjs",
+      "lib/citations.mjs",
+      "lib/cost-coverage.mjs",
+      "lib/dedup-recs.mjs",
+      "lib/deep-dive.mjs",
+      "lib/display-labels.mjs",
+      "lib/extract-claims.mjs",
+      "lib/framework-support.mjs",
+      "lib/gates/build-minutes-fanout.mjs",
+      "lib/gates/cold-start.mjs",
+      "lib/gates/contract.mjs",
+      "lib/gates/cwv-poor.mjs",
+      "lib/gates/external-api-slow.mjs",
+      "lib/gates/uncached-route.mjs"
+    ],
+    "omittedFiles": [
+      {
+        "path": "lib/gates/usage-spike-triage.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/grade-recommendation.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/impact-label.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/impact-magnitude.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/investigation-brief.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/observation-safety.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/project-facts.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/queries.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/reconcile-candidates.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/render-report.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/repo-root.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/route-normalize.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/bot-protection-certainty.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/cache-tag-invalidation-certainty.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/count-correct.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/function-duration-invocations.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/index.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/middleware-conflict.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/missing-citation.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/pre-release.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/rate-limit.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/rendering-mode-mislabel.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/undeclared-dep.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/vercel-directive-strip.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/sanitizers/window-units.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/cache-components-suspense-dedupe.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/edge-heavy-import.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/force-dynamic.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/headers-in-page.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/index.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/large-static-asset.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/max-age-without-s-maxage.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/middleware-broad-matcher.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/missing-cache-headers.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/prisma-include-tree.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/region-pin-in-config.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/source-maps-production.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/sveltekit-prerender-missing.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/turbo-force-bypass.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/unoptimized-image.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/scanners/use-cache-date-stamp.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/support-topics.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/throttle.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/util.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/vercel.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/verify-claim.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "lib/workspace-resolver.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "metadata.json",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/candidates.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/data-collection.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/docs-library.json",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/doctrine.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/observability-plus.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/README.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/ai-application.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/api-service.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/content-site.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/ecommerce.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/marketing.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/saas.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/playbooks/sveltekit.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/recommendations.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/scanner-patterns.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/scoring.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/README.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/astro-edge-middleware-scope.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/astro-output-mode-and-isr.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/auth-preserving-parallelization.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/bot-protection-product-guardrails.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/build-minutes-monorepo-fanout.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/cache-components-static-shell-boundaries.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/cache-components-suspense-dedupe-pitfall.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/cdn-cache-auth-safety.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/cold-start-initialization-bundle.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/core-web-vitals-client-bottlenecks.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/database-egress-pooling-region.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/dynamic-rendering-traps.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/external-api-critical-path-platform.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/external-api-critical-path.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/fast-data-transfer-payloads.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/fluid-compute-caveats.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/function-duration-io-and-after.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/function-invocation-reduction.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/function-region-misconfiguration-ttfb.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/image-optimization-cost-control.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/isr-revalidation-static-generation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/middleware-proxy-edge-cost.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/next-fetch-revalidate-floor.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/next-font-cls-self-hosting.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/next-heavy-ui-lazy-load-boundaries.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/next-image-lcp-preload-sizes.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/next-route-handler-get-cache-defaults.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/next-script-third-party-strategy.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/nextjs-version-cache-semantics.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/not-found-catchall-request-waste.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/nuxt-route-rules-cache-isr.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/observability-events-cost-attribution.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/post-response-work-waituntil.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/route-error-durable-offload.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/route-error-runtime-limits.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/runtime-cache-reusable-data.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/sveltekit-isr-prerender-safety.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/sveltekit-split-cold-start-tradeoff.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/usage-spike-triage.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/use-cache-date-stamp-isr-write-amplifier.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/use-cache-remote-shared-origin-data.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/support-topics/workflow-resumable-stream-routes.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/verification.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/voice.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/budget-summary.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/build-docs.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/check-citations.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/check-docs-fresh.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/collect-signals.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/collect-sub-agent-outputs.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/deep-dive.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/gate-investigations.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/merge-signals.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/prepare-investigation-brief.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/reconcile-candidates.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/render-report.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/scan-codebase.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/verify-and-regen.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/verify-finding.mjs",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "lib/gates/hard-gates.mjs",
+      "lib/gates/index.mjs",
+      "lib/gates/isr-overrevalidation.mjs",
+      "lib/gates/middleware-heavy.mjs",
+      "lib/gates/observability-events-attribution.mjs",
+      "lib/gates/platform-bot-protection.mjs",
+      "lib/gates/platform-fluid-compute.mjs",
+      "lib/gates/region-misconfig.mjs",
+      "lib/gates/route-errors.mjs",
+      "lib/gates/scanner-driven.mjs",
+      "lib/gates/select-candidates.mjs",
+      "lib/gates/slow-route.mjs",
+      "lib/gates/types.d.ts"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

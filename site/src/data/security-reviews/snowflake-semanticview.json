@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "snowflake-semanticview",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "885d126c06b3725f177d573907723d765588b817b0a532596dfc2548051b0b97",
+  "contentHash": "3449d766da69b4cc85c6c61919502ec01ea2d8ec81cf1339367a07567a279381",
+  "reviewedAt": "2026-11-28T20:57:54.894Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "phoenix-cli",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "5dbe4193fb5d6532e60f19bbb0136756821367d7e21de3af11c4de7ee8e05f36",
+  "contentHash": "5e071ebacbd82e84c860f4472729bdab3cab056a080132a3597c5a6b5f02a84f",
+  "reviewedAt": "2026-11-28T19:16:56.978Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/axial-coding.md",
+      "references/open-coding.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

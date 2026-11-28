@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "msbuild-antipatterns",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "87730e4855b9f17197fde482520e902f9263dd5d05f4b6078bea46d3c8037fa7",
+  "contentHash": "6a659be509417ef56e81d9405f03b33e8690e55a491d316b0cbc7fe5a4a3a5b5",
+  "reviewedAt": "2026-11-28T18:47:29.077Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/additional-antipatterns.md",
+      "references/incremental-build-inputs-outputs.md",
+      "references/private-assets.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

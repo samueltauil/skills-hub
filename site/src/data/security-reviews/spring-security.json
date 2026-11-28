@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "spring-security",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f9f85e047f1a9eedb39e3d92926bd13302d84b33dfaf045472e319d4abfa35b9",
+  "contentHash": "eae92816dfcad4dfc395cec0ed3f6496e17d2c9f8ab8f331f1135507a2400b8e",
+  "reviewedAt": "2026-11-28T21:03:55.109Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/actuator-protection.md",
+      "references/csrf-cors-sessions-headers.md",
+      "references/method-security.md",
+      "references/oauth2-resource-server-jwt.md",
+      "references/oidc-login-oauth2-client.md",
+      "references/password-encoding.md",
+      "references/review-checklist.md",
+      "references/testing-security.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

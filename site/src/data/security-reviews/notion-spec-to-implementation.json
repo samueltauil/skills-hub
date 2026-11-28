@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "skillId": "notion-spec-to-implementation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f81dc809271d665ffd4fe588b1c87c06d41d54d8b97be637facfd31e91e0d203",
+  "contentHash": "959cea17f095abf25c39716bc920f13939fdc8e5211d1a17958a4411b10ef22e",
+  "reviewedAt": "2026-11-28T19:02:49.172Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "evaluations/README.md",
+      "evaluations/basic-spec-implementation.json",
+      "evaluations/spec-to-tasks.json",
+      "examples/api-feature.md",
+      "examples/database-migration.md",
+      "examples/ui-component.md",
+      "reference/milestone-summary-template.md",
+      "reference/progress-tracking.md",
+      "reference/progress-update-template.md",
+      "reference/quick-implementation-plan.md",
+      "reference/spec-parsing.md",
+      "reference/standard-implementation-plan.md",
+      "reference/task-creation-template.md",
+      "reference/task-creation.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}
