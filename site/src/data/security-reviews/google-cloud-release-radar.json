@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "google-cloud-release-radar",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "82d2920faffe9cef169c8088281d805b645a9914300d815bf98f192c09a10f7b",
+  "revision": "8d19405187fc0eb76cccb09c17662acfc204a457",
+  "bundleHash": "68466334d152b588a6fef9a4dbb6de81cd04f24efc0a8e7a3c6e8a0c918a81fe",
   "contentHash": "595ab9c6c5264ba5f55e32825fd318631e165e28c2ebdc6cd2eb09fd5c73fcf0",
-  "reviewedAt": "2026-11-28T16:47:17.497Z",
+  "reviewedAt": "2026-11-29T05:21:48.227Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -24,6 +24,16 @@
     ],
     "unreviewedFiles": []
   },
-  "findings": [],
+  "findings": [
+    {
+      "category": "credential-exposure",
+      "severity": "high",
+      "path": "scripts/release_radar.py",
+      "startLine": 831,
+      "endLine": 835,
+      "quote": "  parser.add_argument(\n      \"--notify-webhook\",\n      default=os.environ.get(\"GCHAT_WEBHOOK_URL\"),\n      help=\"Optional Google Chat incoming webhook URL\",\n  )",
+      "explanation": "The script accepts a Google Chat webhook URL that contains sensitive credentials (API key and token parameters). The code reads this from the GCHAT_WEBHOOK_URL environment variable at line 833. If users store their webhook URL with embedded credentials in this environment variable, those credentials are automatically loaded and used in the application. This creates credential exposure risk because: (1) The webhook URL containing auth tokens is passed directly to urllib.request.urlopen() at line 1047, (2) Environment variables may be logged or exposed in process listings, (3) The documented example in SKILL.md explicitly shows the credential format as 'key={key}&token={token}', confirming these are authentication tokens. The risk is exacerbated because the webhook functionality is optional and users may not expect their credentials to be loaded from environment variables by default."
+    }
+  ],
   "errors": []
 }

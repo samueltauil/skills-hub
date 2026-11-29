@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "xcode-project-setup",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "bedc5a91a223bcc5c18958c7c99cc47979289196a7a6364f2305a1bc551dd62d",
+  "revision": "8d19405187fc0eb76cccb09c17662acfc204a457",
+  "bundleHash": "3f63dd6d308b47f0d01cc0a1cb6f65f53d97398dd32f2aee7ebed74a54d5e8bc",
   "contentHash": "e5b83b9b0e31369764107fb3fc07e47ffa98ce13ccf31167ce86f1e90754dbbc",
-  "reviewedAt": "2026-11-28T22:08:34.398Z",
+  "reviewedAt": "2026-11-29T05:21:37.284Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
