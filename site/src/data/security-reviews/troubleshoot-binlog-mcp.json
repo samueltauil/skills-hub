@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "troubleshoot-binlog-mcp",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ead345a57878763483c9bceaa04e6bdadc903c71b12b3a4767378ab48c13676c",
+  "contentHash": "de07cb2c8a9f15c86007a07709c87dea34380bc7432663ac310f37d52cdadedc",
+  "reviewedAt": "2026-11-28T21:40:11.881Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

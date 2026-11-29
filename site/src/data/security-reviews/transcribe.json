@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "transcribe",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "ad10240f249bdde7c23d47e74232dc100115739dd34c32ec7db1b81703270d1b",
+  "contentHash": "d77df6d034c7ae9f2331eb84b7b3b25f2b50704d370a8babdce326876b4d33ed",
+  "reviewedAt": "2026-11-28T21:37:08.122Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/api.md",
+      "scripts/transcribe_diarize.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

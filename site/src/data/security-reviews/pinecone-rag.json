@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pinecone-rag",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f99b5081b7e75b36ae49e8d88cf8ee99de033f1b38dcf1d7a471d7fab2e0a982",
+  "contentHash": "0d3c1c3b5cd6b15605a7c9bbf06001f983f81517d7c8f2451a106f27db43a8db",
+  "reviewedAt": "2026-11-28T19:18:08.747Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

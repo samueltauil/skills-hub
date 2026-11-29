@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "skillId": "ui-styling",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a6b7c16a9827dbab084a0f43bee53b9d4d33c89d6180fd113b23dbf11b4ea309",
+  "contentHash": "703dd79ee2a5f1ded321918f18ece0b8ae6fa9d36536c70daf6a56c1b33c8952",
+  "reviewedAt": "2026-11-28T21:44:25.038Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "canvas-fonts/ArsenalSC-OFL.txt",
+      "canvas-fonts/BigShoulders-OFL.txt",
+      "canvas-fonts/Boldonse-OFL.txt",
+      "canvas-fonts/BricolageGrotesque-OFL.txt"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/shadcn-theming.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/tailwind-customization.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/tailwind-responsive.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/tailwind-utilities.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/requirements.txt",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/shadcn_add.py",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/tailwind_config_gen.py",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/tests/coverage-ui.json",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/tests/requirements.txt",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/tests/test_shadcn_add.py",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/tests/test_tailwind_config_gen.py",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "canvas-fonts/CrimsonPro-OFL.txt",
+      "canvas-fonts/DMMono-OFL.txt",
+      "canvas-fonts/EricaOne-OFL.txt",
+      "canvas-fonts/GeistMono-OFL.txt",
+      "canvas-fonts/Gloock-OFL.txt",
+      "canvas-fonts/IBMPlexMono-OFL.txt",
+      "canvas-fonts/InstrumentSans-OFL.txt",
+      "canvas-fonts/Italiana-OFL.txt",
+      "canvas-fonts/JetBrainsMono-OFL.txt",
+      "canvas-fonts/Jura-OFL.txt",
+      "canvas-fonts/LibreBaskerville-OFL.txt",
+      "canvas-fonts/Lora-OFL.txt",
+      "canvas-fonts/NationalPark-OFL.txt",
+      "canvas-fonts/NothingYouCouldDo-OFL.txt",
+      "canvas-fonts/Outfit-OFL.txt",
+      "canvas-fonts/PixelifySans-OFL.txt",
+      "canvas-fonts/PoiretOne-OFL.txt",
+      "canvas-fonts/RedHatMono-OFL.txt",
+      "canvas-fonts/Silkscreen-OFL.txt",
+      "canvas-fonts/SmoochSans-OFL.txt",
+      "canvas-fonts/Tektur-OFL.txt",
+      "canvas-fonts/WorkSans-OFL.txt",
+      "canvas-fonts/YoungSerif-OFL.txt",
+      "references/canvas-design-system.md",
+      "references/shadcn-accessibility.md",
+      "references/shadcn-components.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

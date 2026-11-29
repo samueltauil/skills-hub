@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "skillId": "skill-writer",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "50f1f7a691d3cf0d71b5be0a51b205a334f749b03f62894a88cf13a7bff09f18",
+  "contentHash": "29b35fd29610ac1e62b6eb08b9f67208129a44cf91b1975c8955527de51870c1",
+  "reviewedAt": "2026-11-29T04:56:37.085Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "EVAL.md",
+      "SKILL.md",
+      "SOURCES.md",
+      "SPEC.md",
+      "evals/axis.config.json",
+      "evals/scenarios/iteration-from-bad-output.json",
+      "evals/scenarios/reference-backed-integration.json",
+      "evals/scenarios/small-inline-workflow.json",
+      "references/authoring-path.md",
+      "references/claude-argument-substitutions.md",
+      "references/claude-dynamic-context.md",
+      "references/claude-frontmatter-invocation.md",
+      "references/claude-hook-backed.md",
+      "references/claude-subagent-fork.md",
+      "references/description-optimization.md",
+      "references/design-principles.md",
+      "references/example-documentation-skill.md",
+      "references/example-hook-backed-skill.md",
+      "references/example-router-skill.md",
+      "references/example-subagent-fork-skill.md",
+      "references/example-workflow-process-skill.md",
+      "references/execution-shapes.md",
+      "references/iteration-evidence.md",
+      "references/iteration-path.md",
+      "references/layout-argument-driven-skill.md",
+      "references/layout-asset-template-skill.md",
+      "references/layout-inline-skill.md",
+      "references/layout-reference-backed-skill.md",
+      "references/layout-script-backed-workflow.md",
+      "references/mode-selection.md",
+      "references/output-contracts.md",
+      "references/reference-architecture.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/registration-validation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/skill-evals.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/source-adaptation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/source-discovery.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/spec-template.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/structure-troubleshooting.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/synthesis-path.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/workflow-orchestrator-workers.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/workflow-parallel.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/workflow-plan-validate-execute.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/workflow-prompt-chaining.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/workflow-routing.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/workflow-validation-loops.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/quick_validate.py",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

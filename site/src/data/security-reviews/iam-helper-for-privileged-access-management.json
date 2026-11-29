@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "iam-helper-for-privileged-access-management",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8f7105767e2945b0bdb6f65aa46f5eaaf0595d3a11875d58c33396230ebd19da",
+  "contentHash": "d87d62679da4fbf597978c9edd61fa01eca08ea8e0f98d5cd0e8ca250d6ff02d",
+  "reviewedAt": "2026-11-28T17:27:40.461Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/entitlement_template.yaml",
+      "references/approver.md",
+      "references/attribution.md",
+      "references/requester.md",
+      "scripts/list_entitlements_hierarchy.sh",
+      "scripts/search_eligible_entitlements.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

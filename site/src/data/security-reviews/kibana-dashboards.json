@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kibana-dashboards",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "19a7369f036738056d9f86e09466dd3d41f74311b2620aab3a9bf86f8c4a6045",
+  "contentHash": "486f6570ed896dc973fdf4d8150b10f629bd6987a7b716178e512329fca54c2a",
+  "reviewedAt": "2026-11-29T04:42:16.122Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/dashboard-data-view.json",
+      "assets/dashboard-esql.json",
+      "references/chart-design.md",
+      "references/lens-api-reference.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
+      "references/chart-types-reference.md",
+      "references/color-palettes.md",
+      "references/dashboard-api-reference.md",
+      "references/dashboard-design.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

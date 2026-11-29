@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "skillId": "batch-files",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "ba3919c8aae5e4e95ebd812d473f16968a826bac96317df9701d02393dde6ecb",
+  "contentHash": "5d720357375496c283eede4a734aaced8a4cb2493763b1421265db105440bf6f",
+  "reviewedAt": "2026-11-29T04:14:18.165Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/executable.txt",
+      "assets/library.txt",
+      "assets/task.txt",
+      "references/cygwin.md",
+      "references/msys2.md",
+      "references/tools-and-resources.md",
+      "references/windows-subsystem-on-linux.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/batch-files-and-functions.md",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "references/windows-commands.md",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

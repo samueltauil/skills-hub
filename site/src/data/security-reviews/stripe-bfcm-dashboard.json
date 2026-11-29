@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "stripe-bfcm-dashboard",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c08d605c2c08d8ced6bf278b879c2853d0d6649ea5c17bb8755d8ea3d074746d",
+  "contentHash": "06e8429a66ff63a0a4922616b66694bffa89ca16b49ce99a75677a12ff61d6b1",
+  "reviewedAt": "2026-11-28T21:12:31.029Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/dashboard-design.md",
+      "references/dashboard-output.md",
+      "references/queries.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

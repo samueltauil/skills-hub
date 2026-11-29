@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "performance-review-writer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "81076339d081af1b0679dbe29e2df22a3a67f5005c3428175b56e26bde80bde5",
+  "contentHash": "86bd19a378cbd623abc0459fc717beb1faffc570dbfc8ee1123ebd756cec505c",
+  "reviewedAt": "2026-11-28T19:14:59.846Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

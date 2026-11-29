@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "em-dash",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "3f31bf1c5da7435e86612f8356242694ed57f2c3c610dff9321d0efabb6bec96",
+  "contentHash": "12fdf4e2fe4db38204b3f826d6f6703731d361030ab49bb2bcc4bdda73bff822",
+  "reviewedAt": "2026-11-29T04:30:18.937Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [],
+    "omittedFiles": [
+      {
+        "path": "SKILL.md",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

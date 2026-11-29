@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "linkedin-post-formatter",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c5a74e01592722b39df81d81137225a787d2c1d20bddc6d1cd23f6296a6e8a49",
+  "contentHash": "7ccc574dcdcb06b5a39668fa0cb76efe8e26c264ea16cfd4b8831d87ff18bb7b",
+  "reviewedAt": "2026-11-28T18:00:44.505Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/unicode-charmap.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

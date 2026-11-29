@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "openapi-to-application-java-spring-boot",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7bd626163ba10590571b79b023fc328001196d4ff77763957e9ba34e90815224",
+  "contentHash": "71770fa3ebb88c50466dd342d2d2e27a1a78a669f49fbc092b71ac8679230979",
+  "reviewedAt": "2026-11-28T19:09:36.182Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

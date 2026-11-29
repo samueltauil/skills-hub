@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "meeting-minutes",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "01b0936065005ed5f49daba698b7f8672254d7dd9f8b4dd692af6717bf380b6d",
+  "contentHash": "f3e96d368762a8622fc08aa66162035ab3fb85ab3b287ad8fe23ee733b526f26",
+  "reviewedAt": "2026-11-28T18:21:32.487Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

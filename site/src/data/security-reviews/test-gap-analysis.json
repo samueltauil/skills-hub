@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "test-gap-analysis",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "27d474dfc72a31f2a908a44cba855295915f263c7920aac0436d814f5bf46d89",
+  "contentHash": "e3651df091bf5772cde67316d9d22611d5bde34cfd668292cce893a4cf250e18",
+  "reviewedAt": "2026-11-28T21:28:25.912Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/mutation-catalog.md",
+      "references/per-test-read-only.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

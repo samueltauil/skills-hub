@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "make-blog-post",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1ea1128918a2a58a4875805f47c3f21f365ac5a6868cf0e34178f13b87e08ace",
+  "contentHash": "20f7c108baf8ad7c91bc0d67f4c0a17ac3f126de817a2e53d15faf1418197cf7",
+  "reviewedAt": "2026-11-28T18:07:03.683Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/voice-profile-template.md",
+      "references/blog-platforms.md",
+      "references/delivery.md",
+      "references/seo.md",
+      "references/voice-profile.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react18-batching-patterns",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cb21883c9607346aa752db656ca84722662e339e785ebb4fd678b9fe0252d3de",
+  "contentHash": "21e928647581af7f1450cc82dd5611be35ad3e3304c0303b06744287133785a5",
+  "reviewedAt": "2026-11-28T20:08:45.640Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/batching-categories.md",
+      "references/flushSync-guide.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

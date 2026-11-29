@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "skillId": "markdown-to-html",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "33639a852acadf7ab99b024afac4f059bed06d440734dca5b11758b066a676c6",
+  "contentHash": "2f502ee3622363602a8fb18da003d99fc402382f0fe204fe52cea1ca19d6e095",
+  "reviewedAt": "2026-11-28T18:10:37.120Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/basic-markdown-to-html.md",
+      "references/basic-markdown.md",
+      "references/code-blocks-to-html.md",
+      "references/code-blocks.md",
+      "references/collapsed-sections-to-html.md",
+      "references/collapsed-sections.md",
+      "references/gomarkdown.md",
+      "references/hugo.md",
+      "references/jekyll.md",
+      "references/marked.md",
+      "references/pandoc.md",
+      "references/tables-to-html.md",
+      "references/tables.md",
+      "references/writing-mathematical-expressions-to-html.md",
+      "references/writing-mathematical-expressions.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

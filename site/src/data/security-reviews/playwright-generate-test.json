@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "playwright-generate-test",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8c92053c41a4e04a3fdcc3b3e8b87f7de74b245db43a0a2efa529292534db1b9",
+  "contentHash": "226ee8d9f953454067f342b4ab16f8cf6c62db41994f5ef628f0d90a3ffaa1f8",
+  "reviewedAt": "2026-11-28T19:22:31.536Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

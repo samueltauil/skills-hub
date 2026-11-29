@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "skillId": "google-cloud-solution-architecture",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "e121deeb7e2312ae2da1fd27c4097a35fcecec81b9f6f000f4d1f86b5608f3c1",
+  "contentHash": "58564e534904919cf7e866671d44d4735fe9760beb78af68d0b5a346f70f5dae",
+  "reviewedAt": "2026-11-29T04:38:57.681Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/output-template.md",
+      "references/attribution.md",
+      "references/best-practices-guides.md",
+      "references/decision-making-guides.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/architecture-guides.md",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

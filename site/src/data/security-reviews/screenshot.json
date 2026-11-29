@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "screenshot",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "73990ba1fd33c772f7c7d1601bc783bf0ca5181c27cdaeff4bf3aacdfc6796ad",
+  "contentHash": "9e90427d0d746ed54b2351a3640ac88fdd8b7df8f47b19302e223ef8f301e507",
+  "reviewedAt": "2026-11-28T20:35:33.424Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "scripts/ensure_macos_permissions.sh",
+      "scripts/macos_display_info.swift",
+      "scripts/macos_permissions.swift",
+      "scripts/macos_window_info.swift",
+      "scripts/take_screenshot.ps1",
+      "scripts/take_screenshot.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

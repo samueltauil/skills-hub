@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-skill-creator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1f74fb0e047f64173553bb43a44920f378126d7001d04fdca4744ffe433fe29c",
+  "contentHash": "6c8578cf3e1b330925b1f3505798317b359ab0cf8f72d24fefc810c6faf0bc72",
+  "reviewedAt": "2026-11-28T18:26:27.595Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/skill-templates.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

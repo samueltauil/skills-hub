@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "skillId": "workload-manager-basics",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "92f70526ee0d3a0afb3852bec43a0ec3226ecaa08c4faaefe650a9da89680c88",
+  "contentHash": "be546d561cb9ab650438a2a7c26c18032a39d932122cf2f3a3a68fa6e676bc0b",
+  "reviewedAt": "2026-11-28T22:04:30.663Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/client-library-usage.md",
+      "references/core-concepts.md",
+      "references/general-best-practices.md",
+      "references/iam-security.md",
+      "references/public-cli-status.md",
+      "references/public-mcp-status.md",
+      "references/rest-usage.md",
+      "references/setup-prerequisites.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

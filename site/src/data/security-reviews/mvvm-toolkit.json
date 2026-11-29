@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "mvvm-toolkit",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f002767a0bf9267888095e7a901508da8161dc3e8ad470be9a702883ad354258",
+  "contentHash": "49ad5851ca26a12ce459f7decb7c9d868134529b1a46892099e12caac8f9f171",
+  "reviewedAt": "2026-11-28T18:51:03.713Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/end-to-end-walkthrough.md",
+      "references/relaycommand-cookbook.md",
+      "references/source-generators.md",
+      "references/troubleshooting.md",
+      "references/validation.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

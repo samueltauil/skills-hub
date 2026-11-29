@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pyroscope",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "b93eacde15920ffd7af6c460670901cd8a62678bcfda28a95fcf9925c8f4336d",
+  "contentHash": "068987f750e417a89ed1dde7a2c470e7b790860fb78e44a91ce47abb18883c85",
+  "reviewedAt": "2026-11-28T19:51:23.761Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/ebpf-and-query.md",
+      "references/sdks.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "skillId": "azure-architecture-autopilot",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "2337f0e73a742e4fbcd5685619d6074d8a4d2acf7c016a0b0c3faff662a1aa82",
+  "contentHash": "f6bd87115c36a5068b50167e0ccc90f7b821f76e1aef45a6e759620af7009d75",
+  "reviewedAt": "2026-11-29T04:07:47.928Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/ai-data.md",
+      "references/architecture-guidance-sources.md",
+      "references/azure-common-patterns.md",
+      "references/azure-dynamic-sources.md",
+      "references/bicep-generator.md",
+      "references/bicep-reviewer.md",
+      "references/phase0-scanner.md",
+      "references/phase1-advisor.md",
+      "references/phase4-deployer.md",
+      "references/service-gotchas.md",
+      "scripts/cli.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "scripts/generator.py",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/icons.py",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

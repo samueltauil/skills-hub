@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "neon-functions",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c3c8badfadd72da44977f3628abe93c726f6edfc1de2d8e920030e469aca3ae7",
+  "contentHash": "73a00762b2535fe483be0c964efb2487e080bcc4a417d580305285faa8fe389d",
+  "reviewedAt": "2026-11-28T18:57:27.702Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/ai-sdk.md",
+      "references/function-triggers.md",
+      "references/mastra-studio.md",
+      "references/mcp.md",
+      "references/native-binaries.md",
+      "references/production-hardening.md",
+      "references/sentry.md",
+      "references/sse.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

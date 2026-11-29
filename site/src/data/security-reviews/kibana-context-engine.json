@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kibana-context-engine",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7f4572aba82b292c7aaebc0d9ab2b299c353f2a2840465621e57d3d1246b6f86",
+  "contentHash": "1cc102a0f8dc1f93b284bfa0b7852b6c17adad153309a1eed951035261031944",
+  "reviewedAt": "2026-11-28T17:54:48.516Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "optimizing-ef-core-queries",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "b094ebe96f891c046cdc148b14b648ae7a9e06651e610e5484edecec6bcf02f0",
+  "contentHash": "68b3694e342fbc2b0c403bdda9e3be1b8a3f90d3802b4441e0be04ab54f0d61a",
+  "reviewedAt": "2026-11-28T19:10:28.867Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

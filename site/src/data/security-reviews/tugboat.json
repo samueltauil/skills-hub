@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "tugboat",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "35f681452af4fcefe7c65c8fe4c20201aa490e0d11bd2cd0a63d99d1a16d3d1e",
+  "contentHash": "a40b93a3b1850b8485d0e1178d945116488eee5bf88a975aaca46b3f545bb4be",
+  "reviewedAt": "2026-11-28T21:40:33.502Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pulumi-cdk-to-pulumi",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d33834f61b1634d348d99f99d28ac55482b0df35745fb15745407cd01f64ef2d",
+  "contentHash": "65768692fec3b59c1407619ce913d3a68266f8b6f8f97a339c397d154c789e74",
+  "reviewedAt": "2026-11-28T19:45:38.693Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "cdk-convert.md",
+      "cdk-importer.md",
+      "cloudformation-id-lookup.md",
+      "use_cases.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

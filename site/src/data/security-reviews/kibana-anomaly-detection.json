@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kibana-anomaly-detection",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "976e951fed17d662b841ed8d0c54f9c890f0e22be9418245bde1074b497cd7d8",
+  "contentHash": "a7d45a8e67a211be092866c1b95f2b01a706bc1950379cff30fca6b8f4a047ab",
+  "reviewedAt": "2026-11-28T17:54:52.372Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/README.md",
+      "references/agent-builder-companion.md",
+      "references/anomaly-detection-functions.md",
+      "references/investigation-queries.md",
+      "references/job-creation-recipes.md",
+      "references/observability-anomaly-expert.md",
+      "references/protocols/investigation.md",
+      "references/score-reference.md",
+      "references/security-anomaly-expert.md",
+      "references/troubleshooting-reference.md",
+      "references/worked-example.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

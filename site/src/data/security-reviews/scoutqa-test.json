@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "scoutqa-test",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7e8fdce7afb8f54457b5b36ed904eeab56329bd05dc761cda0ee7507659e50dc",
+  "contentHash": "adfe003aa259971e880b08e9a06cefb4cf758840a989ab78ef0c1908d3238f52",
+  "reviewedAt": "2026-11-28T20:34:37.140Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

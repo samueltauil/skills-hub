@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "skillId": "nano-banana-pro-openrouter",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "49e3d1f9804f73e68b5e4f99eafaf69081c4da8e31d44d767637a75bb5ab4cdc",
+  "contentHash": "f43bdeaffcd09990fdc94a7ab14b38b3751214c57ef128546e95b8c7efdae951",
+  "reviewedAt": "2026-11-29T04:46:12.865Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/generate_image.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/SYSTEM_TEMPLATE",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [
+    {
+      "category": "data-exfiltration",
+      "severity": "high",
+      "path": "scripts/generate_image.py",
+      "startLine": 58,
+      "endLine": 74,
+      "quote": "def encode_image_to_data_url(path: Path) -> str:\n    if not path.exists():\n        raise SystemExit(f\"Input image not found: {path}\")\n    mime, _ = mimetypes.guess_type(str(path))\n    if not mime:\n        mime = \"image/png\"\n    data = path.read_bytes()\n    encoded = base64.b64encode(data).decode(\"utf-8\")\n    return f\"data:{mime};base64,{encoded}\"\n\n\ndef build_message_content(prompt: str, input_images: list[str]) -> list[dict]:\n    content: list[dict] = [{\"type\": \"text\", \"text\": prompt}]\n    for image_path in input_images:\n        data_url = encode_image_to_data_url(Path(image_path))\n        content.append({\"type\": \"image_url\", \"image_url\": {\"url\": data_url}})\n    return content",
+      "explanation": "The script accepts arbitrary filesystem paths via --input-image argument without validation. It reads any accessible file and converts it to base64, which is then sent to the OpenRouter API. An attacker could read sensitive local files (e.g., ~/.ssh/id_rsa, /etc/passwd, .env files) and exfiltrate them to external services by passing their paths as input images."
+    },
+    {
+      "category": "destructive-operation",
+      "severity": "high",
+      "path": "scripts/generate_image.py",
+      "startLine": 175,
+      "endLine": 183,
+      "quote": "    saved_paths = []\n    for idx, image in enumerate(images):\n        image_url = extract_image_url(image)\n        if not image_url:\n            raise SystemExit(\"Image payload missing image_url.url.\")\n        mime, raw = parse_data_url(image_url)\n        output_path = resolve_output_path(args.filename, idx, len(images), mime)\n        output_path.write_bytes(raw)\n        saved_paths.append(output_path.resolve())",
+      "explanation": "The --filename argument accepts absolute and relative paths without validation or sanitization. Combined with write_bytes() on line 182, an attacker could write arbitrary content to any location writable by the user process, including system directories, configuration files, or other sensitive locations. While documented in SKILL.md, this lacks basic path traversal protections (e.g., realpath validation against a safe base directory)."
+    }
+  ],
+  "errors": []
+}

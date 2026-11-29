@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "skillId": "google-cloud-solution-n-tier-serverless-web-app",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "f00b24cb0541b92058aefce53353e8f5607e8c5303abb736848675bedda2df32",
+  "contentHash": "82b41e006e91ff2fb5627c8bbe46b1dd6f37a11ddb624caf3a9e050a8ba32088",
+  "reviewedAt": "2026-11-29T04:41:09.339Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/output-template.md",
+      "references/attribution.md",
+      "references/non-negotiable-architectural-rules.md",
+      "references/related-guidance.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/main.tf",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "stripe-docs",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2c9f626835d7329468fd6732e905d6d56fe4746f0085e9c96f33d026358164c3",
+  "contentHash": "be9e1fd2bf33aba297e279fe0afb5fe425501b767113568580a5a07dcd401b92",
+  "reviewedAt": "2026-11-28T21:11:59.776Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

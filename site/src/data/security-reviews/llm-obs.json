@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "llm-obs",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c2ab33db8589830b1a8a0d68aa528f6f979cda167de2ef27a3d6e153b0fea2fb",
+  "contentHash": "3e04ac19de3eeb5046a0fb4b8dbbc81c8a21acaf859c680a953c3037fbe34ec7",
+  "reviewedAt": "2026-11-28T18:02:30.469Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/esql-recipes.md",
+      "references/genai-fields.md",
+      "references/integrations.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

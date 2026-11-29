@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "suggest-awesome-github-copilot-agents",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1cb8a4332eab103d998a3c199c7389cdd0f309670058ce547034717fc73a73ad",
+  "contentHash": "3ac3bf8c4b4195c1bdb10f53fd048657357aa783c15865a7df58b43d7b39f3a6",
+  "reviewedAt": "2026-11-28T21:14:59.140Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "skillId": "docker-project-foundations",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "f2c44e230376cd7c17cf028d8b5d830949338f006bd1002d3e089cc163fd18ea",
+  "contentHash": "d8c8a35e9e5eea16d2c428b44e86fccf6610b3dd3456bb544bb5487b2bebe8cc",
+  "reviewedAt": "2026-11-29T04:28:17.287Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/compose-dev.yaml",
+      "checks/verification.md",
+      "evals/docker-project-foundations.md",
+      "references/project-structure.md",
+      "scripts/verify-setup.sh",
+      "skill.yaml"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/Dockerfile.simple",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/dockerignore-example",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

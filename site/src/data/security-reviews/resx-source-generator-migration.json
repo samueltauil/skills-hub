@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "resx-source-generator-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "9a789dd47b09bf5be5c59e7d160c66583a2a0c84f27f37273c4ca87926972fa9",
+  "contentHash": "dde07bafb48c2e765b89f04905ce0f0bb78ea0a9bd14af9a2cfe16a72b23d517",
+  "reviewedAt": "2026-11-28T20:21:52.244Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "ssma-console",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "013cc5d2b1bdf50abc3ed14708dec3d63294b64416fc1548164dd1f98b86a86a",
+  "contentHash": "f7fe43767df930840c32af821e8d2649d9c3aae97fc78666e58c056233de9620",
+  "reviewedAt": "2026-11-28T21:09:12.327Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "skillId": "notion-knowledge-capture",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "57c2e34270420831ed9c183eecbc759e2267f889593ef36e46228db06ddc55d1",
+  "contentHash": "c46d6f45d0e0528148e293722b18cc50d7eceab692d6a426fe5abba49a1ecaca",
+  "reviewedAt": "2026-11-28T19:01:27.123Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "evaluations/README.md",
+      "evaluations/conversation-to-wiki.json",
+      "evaluations/decision-record.json",
+      "examples/conversation-to-faq.md",
+      "examples/decision-capture.md",
+      "examples/how-to-guide.md",
+      "reference/database-best-practices.md",
+      "reference/decision-log-database.md",
+      "reference/documentation-database.md",
+      "reference/faq-database.md",
+      "reference/how-to-guide-database.md",
+      "reference/learning-database.md",
+      "reference/team-wiki-database.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

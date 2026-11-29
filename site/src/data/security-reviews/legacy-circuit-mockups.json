@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "skillId": "legacy-circuit-mockups",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6a1c750b3514dc11c04e70bfb92aaea454edf426dd750cac54796c8f57a11c12",
+  "contentHash": "3502fe93e78508cb901d776c7f15883ba77797cc98e07af4a148b4f50d2522fb",
+  "reviewedAt": "2026-11-28T18:00:00.081Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/555.md",
+      "references/6502.md",
+      "references/assembly-compiler.md",
+      "references/basic-electronic-components.md",
+      "references/breadboard.md",
+      "references/common-breadboard-components.md",
+      "references/connecting-electronic-components.md",
+      "references/emulator-28256-eeprom.md",
+      "references/emulator-6502.md",
+      "references/minipro.md",
+      "references/t48eeprom-programmer.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/28256-eeprom.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/6522.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/6C62256.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/7400-series.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/emulator-6522.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/emulator-6C62256.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/emulator-lcd.md",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "references/lcd.md",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": [
+      "references/assembly-language.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

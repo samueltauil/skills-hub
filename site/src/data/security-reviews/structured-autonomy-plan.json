@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "structured-autonomy-plan",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "600cd33ef13a578f16504e01620f62b7e8f4351c68c9199b2e187fb02a039173",
+  "contentHash": "280a9615b69865391f14cbc41e59ce3d79132ca8c044e35f985bb79513c47f91",
+  "reviewedAt": "2026-11-28T21:14:50.615Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

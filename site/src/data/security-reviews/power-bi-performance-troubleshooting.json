@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "power-bi-performance-troubleshooting",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f1e6ed57d9a8f3d11ca3a57cf69a163f4bf1aa80aa90fc2c21549721ffe963c3",
+  "contentHash": "4a4dfbe95a564f371715e32c688ab5a1e436bf6b6b785e4a821b5d9907b07236",
+  "reviewedAt": "2026-11-28T19:28:39.444Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

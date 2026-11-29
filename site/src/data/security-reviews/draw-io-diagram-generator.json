@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "skillId": "draw-io-diagram-generator",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "144c3ab3498b23206d0c669f0eb643889766e0373629c92db509ac05032aeea5",
+  "contentHash": "c589001c5da1dbd5e59e62cd3876c74b5677a1bc849eef6f442175df02ac7323",
+  "reviewedAt": "2026-11-29T04:29:50.130Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/drawio-xml-schema.md",
+      "references/shape-libraries.md",
+      "references/style-reference.md",
+      "scripts/README.md",
+      "scripts/add-shape.py",
+      "scripts/validate-drawio.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/templates/architecture.drawio",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/templates/er-diagram.drawio",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/templates/flowchart.drawio",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/templates/sequence.drawio",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/templates/uml-class.drawio",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

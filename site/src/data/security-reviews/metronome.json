@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "metronome",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "dcafff5f7bfe0968e91631d22f63d6d67a64d8e2036f7950146447980fd8e8bf",
+  "contentHash": "3e25f04b83f1e05c599742aea778105458372bcc6a21ea8616f285c7b87c654e",
+  "reviewedAt": "2026-11-28T18:22:08.721Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

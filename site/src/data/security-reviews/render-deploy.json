@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "skillId": "render-deploy",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "39aa8658f7162b9e7b178e2683d8c965d4079a7c0dd0d29477caefda14a0cc1a",
+  "contentHash": "b96a8658e409be7c1badc9e99b9dfbed1703833efb8dfadbf79655d957486e3b",
+  "reviewedAt": "2026-11-28T20:19:15.774Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/docker.yaml",
+      "assets/go-api.yaml",
+      "assets/nextjs-postgres.yaml",
+      "assets/node-express.yaml",
+      "assets/python-django.yaml",
+      "assets/static-site.yaml",
+      "references/blueprint-spec.md",
+      "references/codebase-analysis.md",
+      "references/configuration-guide.md",
+      "references/deployment-details.md",
+      "references/direct-creation.md",
+      "references/error-patterns.md",
+      "references/post-deploy-checks.md",
+      "references/runtimes.md",
+      "references/service-types.md",
+      "references/troubleshooting-basics.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

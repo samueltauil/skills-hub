@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "k6-manage",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7347184d6c8057cfcaf2c4dd3140a08f7ae64afc11e95560b55407cdb83f4276",
+  "contentHash": "d7e3c9a82c328bacc9ae7785c5b0314a49e2f641d41f763671f9d0eb3336f75b",
+  "reviewedAt": "2026-11-28T17:49:36.698Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/metrics.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

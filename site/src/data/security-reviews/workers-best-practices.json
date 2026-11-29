@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "workers-best-practices",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a38f7793d053cfce934cd090b210e03656ff6230f4be3bbb81a6048baddf431f",
+  "contentHash": "ac8aa325432c2e2c7be918920ccf36c668b45bb8d372e0be87e1fbea673d3d73",
+  "reviewedAt": "2026-11-28T22:03:05.563Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/configuration.md",
+      "references/platform-apis.md",
+      "references/runtime-patterns.md",
+      "references/skill-feedback.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

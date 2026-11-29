@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "md-to-docx",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "fcefb95ed752be10e56999168096e1ed5c5202f9364bf56176c643fe966665d3",
+  "contentHash": "d03a39e4c0a103cbf312ec6f0e64bfa4f5473b56a419820507363541656fd01e",
+  "reviewedAt": "2026-11-28T18:21:03.296Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/md-to-docx.mjs",
+      "scripts/package.json"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react19-concurrent-patterns",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2be9f4555bb2cd6333368760a9e592c8bc3b8c5e6cd96a2b59251d42b4accf38",
+  "contentHash": "17724b933239a052d61c7899184388715a475ddf596be018589159e0ec52a71b",
+  "reviewedAt": "2026-11-28T20:12:36.684Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/react19-actions.md",
+      "references/react19-suspense.md",
+      "references/react19-use.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

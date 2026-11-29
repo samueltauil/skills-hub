@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "skillId": "jupyter-notebook",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8f11d46abe167a5d912a8c20687f73a79f39200f0d5dd0cb216153dc22d571ed",
+  "contentHash": "fdb2bd960c732fa30a86becc9a7609d1f59483d5da26ffeadbf5fe31e16db309",
+  "reviewedAt": "2026-11-28T17:46:24.561Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "assets/experiment-template.ipynb",
+      "assets/tutorial-template.ipynb",
+      "references/experiment-patterns.md",
+      "references/notebook-structure.md",
+      "references/quality-checklist.md",
+      "references/tutorial-patterns.md",
+      "scripts/new_notebook.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

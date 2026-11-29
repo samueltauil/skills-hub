@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pdf",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8439137eae2ef55e36f2a27a987910c21223e582b1482c5a23a9821968efe374",
+  "contentHash": "df326b22317816ed83f4ec377e4d905447741968bfdbbc07672528c115715fda",
+  "reviewedAt": "2026-11-28T19:13:30.325Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "FORMS.md",
+      "LICENSE.txt",
+      "REFERENCE.md",
+      "SKILL.md",
+      "scripts/check_bounding_boxes.py",
+      "scripts/check_fillable_fields.py",
+      "scripts/convert_pdf_to_images.py",
+      "scripts/create_validation_image.py",
+      "scripts/extract_form_field_info.py",
+      "scripts/extract_form_structure.py",
+      "scripts/fill_fillable_fields.py",
+      "scripts/fill_pdf_form_with_annotations.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

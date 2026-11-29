@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "integrate-context-matic",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "537025dd4efb9fbf49d730a47267c5b6d3960f09c48c8402255dfecc9d4e13bc",
+  "contentHash": "be521eca417cd38b0602d4d2d662e58b3c77b3315ad8333f956bb6e2453ef257",
+  "reviewedAt": "2026-11-28T17:33:58.115Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

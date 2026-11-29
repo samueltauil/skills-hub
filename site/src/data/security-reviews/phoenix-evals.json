@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "skillId": "phoenix-evals",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "ed86acc642bb2d008f4885d1c5570804cd409c6b446c268985209e9f5c381196",
+  "contentHash": "c2ca8097f9ca02dcf7ea7b2a631358f049e9e156800254fc44af0aa26eac1fcd",
+  "reviewedAt": "2026-11-29T04:48:38.785Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/axial-coding.md",
+      "references/common-mistakes-python.md",
+      "references/error-analysis-multi-turn.md",
+      "references/error-analysis.md",
+      "references/evaluate-dataframe-python.md",
+      "references/evaluators-code-python.md",
+      "references/evaluators-code-typescript.md",
+      "references/evaluators-custom-templates.md",
+      "references/evaluators-llm-python.md",
+      "references/evaluators-llm-typescript.md",
+      "references/evaluators-overview.md",
+      "references/evaluators-pre-built.md",
+      "references/evaluators-rag.md",
+      "references/experiments-datasets-python.md",
+      "references/experiments-datasets-typescript.md",
+      "references/experiments-overview.md",
+      "references/experiments-running-python.md",
+      "references/experiments-running-typescript.md",
+      "references/experiments-synthetic-python.md",
+      "references/experiments-synthetic-typescript.md",
+      "references/fundamentals-anti-patterns.md",
+      "references/fundamentals-model-selection.md",
+      "references/fundamentals.md",
+      "references/observe-sampling-python.md",
+      "references/observe-sampling-typescript.md",
+      "references/observe-tracing-setup.md",
+      "references/production-continuous.md",
+      "references/production-guardrails.md",
+      "references/production-overview.md",
+      "references/setup-python.md",
+      "references/setup-typescript.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/validation-evaluators-python.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/validation-evaluators-typescript.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/validation.md",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

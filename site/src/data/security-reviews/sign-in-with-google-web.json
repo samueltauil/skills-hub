@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sign-in-with-google-web",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2ca5322a6ff9c814b3c12b4a04370ee9330f62597bae5528d5219fb4f48bd833",
+  "contentHash": "26da25721c9ced103da6422cdc5ad4dfbb377d1ecb3c55b68b67d98ef0fef84f",
+  "reviewedAt": "2026-11-28T20:50:51.797Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/bff_fastapi_verification.md",
+      "references/in_memory_spa_nonce.md",
+      "references/intermediate_iframe.md",
+      "references/offline_pwa_encryption.md",
+      "references/tmb_login_uri_redirect.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

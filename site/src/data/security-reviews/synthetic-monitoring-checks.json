@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "synthetic-monitoring-checks",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6224d822eeb9b25fcf517b07a4d619d2fa5e25a72d669ac24f437e83a8c71922",
+  "contentHash": "fccb988b487db8b3bc0b655d5b180aaa3b252a077a2d1de871feee0ee45f9a1e",
+  "reviewedAt": "2026-11-28T21:20:18.434Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/api-and-terraform.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

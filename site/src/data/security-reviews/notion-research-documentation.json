@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "skillId": "notion-research-documentation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "d204f4fb81d6a5cfe0338c776220e9ba2ea3ff142794b901425e49c3bbceb3c2",
+  "contentHash": "51e9266dabf2804a6d8ffdaed2014463a3bc22fc21556d18bc493ea5f0986bbd",
+  "reviewedAt": "2026-11-28T19:02:41.576Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "evaluations/README.md",
+      "evaluations/basic-research.json",
+      "evaluations/research-to-database.json",
+      "examples/competitor-analysis.md",
+      "examples/market-research.md",
+      "examples/technical-investigation.md",
+      "examples/trip-planning.md",
+      "reference/advanced-search.md",
+      "reference/citations.md",
+      "reference/comparison-format.md",
+      "reference/comparison-template.md",
+      "reference/comprehensive-report-format.md",
+      "reference/comprehensive-report-template.md",
+      "reference/format-selection-guide.md",
+      "reference/quick-brief-format.md",
+      "reference/quick-brief-template.md",
+      "reference/research-summary-format.md",
+      "reference/research-summary-template.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

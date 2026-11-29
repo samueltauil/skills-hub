@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sre-triage",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6a7b11c466c77638f74dace28029cbaba23dce7530ab500cd39fb324c9de84e6",
+  "contentHash": "7010756e6d22c4de0fe4b611f79c2757ae4578df71d1cbe032fcba16b528a12a",
+  "reviewedAt": "2026-11-28T21:07:20.040Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/apm-signals.md",
+      "references/log-investigation.md",
+      "references/slo-and-alerts.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

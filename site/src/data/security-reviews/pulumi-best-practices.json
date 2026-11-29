@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pulumi-best-practices",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1fcbb7d828536d73aafd54b3819600c9a87dfc99dd2de7f7e170cee8e72e8ebb",
+  "contentHash": "a4b167832540466e74b579c1fc6a60c36f050a8b8fd205506626ae2924c5315c",
+  "reviewedAt": "2026-11-28T19:45:55.761Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "use_cases.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

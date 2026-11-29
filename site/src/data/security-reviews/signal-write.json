@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "signal-write",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4439ee4fafca6d2ceb1b3dd820b3abdb5593be4e899184f839c17f26b432397f",
+  "contentHash": "676fae2b3e911678c9aa15d2213803a8b53ecbdc0de54e296d086f99cb4c51a3",
+  "reviewedAt": "2026-11-28T20:51:26.739Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

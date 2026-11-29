@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "dbt-sf-to-bq-translator",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "d432494b25f189288d9c2ddf910b70695f66cda42a506fd4b3012b2b20bbfe53",
+  "contentHash": "c14343444b1f689917046df070353b3672071237d11dccdd872c624b4a4b64db",
+  "reviewedAt": "2026-11-29T04:24:58.928Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/dbt_migration_patterns.md",
+      "scripts/bulk_translate_via_gcloud.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "scripts/dbt_translator.py",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

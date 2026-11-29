@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "servicehealth-incident-correlation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "cca2413b24c5be6bd4135c81ce256792f094ee760f03408a675e914c2f0073eb",
+  "contentHash": "86af2610119f917a09be65b624ff96abdeb3001e03132ea3e85452835ead5cc4",
+  "reviewedAt": "2026-11-28T20:47:51.812Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/coverage.md",
+      "references/errors.md",
+      "references/report-examples.md",
+      "references/rest-fallback.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

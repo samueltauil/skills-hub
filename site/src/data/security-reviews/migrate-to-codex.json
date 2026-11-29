@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-to-codex",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6da287bd5bc6f73ba0fe8a90a86cdbc8f2f4ee9e4ba7e5a0351c5cec6cf60570",
+  "contentHash": "ce6b0d778dada9f6656a96c0c04d5d405db80ff74b9bef79882a17a3c5f55e08",
+  "reviewedAt": "2026-11-28T18:34:36.466Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/differences.md",
+      "scripts/cli.py",
+      "scripts/migrate-to-codex.py",
+      "scripts/migrate/__init__.py",
+      "scripts/migrate/agents.py",
+      "scripts/migrate/codex_config.py",
+      "scripts/migrate/common.py",
+      "scripts/migrate/hooks.py",
+      "scripts/migrate/instructions.py",
+      "scripts/migrate/mcps.py",
+      "scripts/migrate/plugins.py",
+      "scripts/migrate/settings.py",
+      "scripts/migrate/skills.py",
+      "scripts/utils/__init__.py",
+      "scripts/utils/scan.py",
+      "scripts/utils/util.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

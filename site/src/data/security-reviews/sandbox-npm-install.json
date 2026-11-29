@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sandbox-npm-install",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "706408be8e0db1b0eda39e0f3ceaaf4651148c9bd3c39d56e4988b19e30361cd",
+  "contentHash": "8b8f78a99652645cf43f59359deb3d0cfe95388621f9e2f01249261af38af840",
+  "reviewedAt": "2026-11-28T20:30:32.895Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/install.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "neon-realtime",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7754ec818131ab88eec95a445a1cfd959655a6c6dafaf902ec69c3a4596c8d04",
+  "contentHash": "58abdcf837e152ed0509cab70335254358df0f26efe70202d0843521d12dd7c9",
+  "reviewedAt": "2026-11-28T18:58:43.805Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/mutations.md",
+      "references/queries.md",
+      "references/reactivity.md",
+      "references/ssr.md",
+      "references/subscribing.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "skillId": "skill-creator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a2ed2307db7cae8bc560d8fc48bbb7ee34ad66c78f17036fbfda00ea33f31a63",
+  "contentHash": "e2ac883f4aecbb10ec9df84146c6d92d0fcba5105d835bd6ac87b04d6eb38780",
+  "reviewedAt": "2026-11-28T20:54:06.007Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/analyzer.md",
+      "agents/comparator.md",
+      "agents/grader.md",
+      "assets/eval_review.html",
+      "eval-viewer/generate_review.py",
+      "eval-viewer/viewer.html",
+      "references/schemas.md",
+      "scripts/__init__.py",
+      "scripts/aggregate_benchmark.py",
+      "scripts/generate_report.py",
+      "scripts/run_loop.py",
+      "scripts/utils.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
+      "scripts/improve_description.py",
+      "scripts/package_skill.py",
+      "scripts/quick_validate.py",
+      "scripts/run_eval.py"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

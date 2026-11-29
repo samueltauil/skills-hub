@@ -1,0 +1,847 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-foundry",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0488368df2495c4fb3ef7edb10c23f4a2cdc19239e93094cf00a1f28fc6ca540",
+  "contentHash": "0705d884237e5dd372b67f962423634feba1e4c51fc1f86040474f95ff828f37",
+  "reviewedAt": "2026-11-28T18:27:11.817Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "finetuning/SKILL.md",
+      "finetuning/references/agentic-rft.md",
+      "finetuning/references/dataset-formats.md",
+      "finetuning/references/deployment.md",
+      "finetuning/references/evaluation.md",
+      "finetuning/references/grader-design.md",
+      "finetuning/references/hyperparameters.md",
+      "finetuning/references/large-file-uploads.md",
+      "finetuning/references/platform-gotchas.md",
+      "finetuning/references/reward-hacking.md",
+      "finetuning/references/training-curves.md",
+      "finetuning/references/training-types.md",
+      "finetuning/references/vision-fine-tuning.md",
+      "finetuning/scripts/calibrate_grader.py",
+      "finetuning/scripts/check_training.py",
+      "finetuning/scripts/cleanup.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "finetuning/workflows/full-pipeline.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "finetuning/workflows/iterative-training.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "finetuning/workflows/quickstart.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/agent-optimizer/agent-optimizer.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/agent-optimizer/references/azd-setup.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/agent-optimizer/references/eval-yaml.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/agent-optimizer/references/optimize-workflow.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/agent-optimizer/references/python-patterns.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/agent-optimizer/references/scaffold.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/azd-guidance/azd-guidance.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/azd-guidance/references/azd-ai-cli.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/cicd/cicd.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/create-hosted.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/create-managed-harness.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/create-prompt.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/create-voice.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/quick-start-hosted.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/enable-incoming-a2a.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/foundry-model.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/foundry-tool-catalog.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/guardrails/guardrail-api-create.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/guardrails/guardrail-attach.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/guardrails/guardrail-manage.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/langchain-langgraph-hosting.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/local-run.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/managed-harness-agent.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/re-host.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/sdk-operations.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/skills/managed-harness-agent-skill-attach.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/skills/skill-attach.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/skills/skill-manage.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/skills/skill-toolbox-attach.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/agent-tools.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-a2a.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-azure-ai-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-code-interpreter.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-fabric-iq.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-file-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-github-copilot-toolset.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-mcp.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-openapi.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-toolbox.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-web-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/managed-harness-agent/tool-work-iq.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/agent-tools.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-a2a.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-azure-ai-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-bing-grounding.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-code-interpreter.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-fabric-iq.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-file-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-function-calling.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-mcp.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-memory.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-openapi.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-web-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/tools/prompt-agent/tool-work-iq.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/use-toolbox-in-hosted-agent.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/common.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/gpt-live-voice-smoke-test.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/gpt-live-voice-yaml.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/hosted-voice-bridge.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/hosted-voice-yaml.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/prompt-and-hosted-voice-settings.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/prompt-and-hosted-voice-smoke-test.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/prompt-voice-yaml.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/references/voice-agent/subtypes.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/check-copilot-app-entry.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/check-copilot-app-entry.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/resolve-project-id.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/resolve-project-id.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/smoke-test-gpt-live.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/smoke-test-gpt-live.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/smoke-test-voice.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/smoke-test-voice.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/smoke_test_gpt_live.py",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/smoke_test_voice.py",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/verify-environment.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/verify-environment.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/wait-local-ready.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/create/scripts/wait-local-ready.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/deploy/deploy.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/deploy/references/container-deploy.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/deploy/references/voice-deploy.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/eval-datasets.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/dataset-comparison.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/dataset-curation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/dataset-organization.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/dataset-versioning.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/eval-lineage.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/eval-regression.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/eval-trending.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/generate-seed-dataset.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/eval-datasets/references/trace-to-dataset.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/insights/insights.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/insights/references/tool-contract.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/invocations-ws/invocations-ws.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/invocations-ws/references/invocations-ws-protocol.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/invoke/invoke.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/invoke/references/file-operations.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/invoke/references/invocations-protocol.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/invoke/references/session-management.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/observe.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/analyze-results.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/cicd-monitoring.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/compare-iterate.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/continuous-eval.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/deploy-and-setup.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/evaluate-step.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/evaluation-suite-generation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/observe/references/optimize-deploy.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/routine/references/azure-yaml.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/routine/references/cli-crud.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/routine/routine.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/mcp-protocol.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/test-endpoint.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-a2a.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-azure-ai-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-browser-automation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-code-interpreter.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-fabric-iq.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-file-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-agent-identity.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-custom-oauth-azure-starter.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-custom-oauth.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-key-auth.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-managed-oauth.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-noauth.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-mcp-user-entra-token.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-openapi.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-tool-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-web-search.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/tool-work-iq.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/references/toolbox-azd.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/scripts/get-catalog-inputs.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/scripts/get-catalog-inputs.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/toolbox/toolbox.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/agent-tracing-setup.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/agent-tracing-verification.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/analyze-failures.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/analyze-latency.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/conversation-detail.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/eval-correlation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/kql-templates.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/references/search-traces.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/trace/trace.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/troubleshoot/troubleshoot.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/validate/references/default-rules.yaml",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/validate/references/report-schema.json",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/validate/references/report-template.md.tpl",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "foundry-agent/validate/references/rules-schema.json",
+        "reason": "file-limit"
+      },
+      {
+        "path": "foundry-agent/validate/validate.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/SKILL.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/TEST_PROMPTS.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/capacity/SKILL.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/capacity/scripts/discover_and_rank.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/capacity/scripts/discover_and_rank.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/capacity/scripts/query_capacity.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/capacity/scripts/query_capacity.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/customize/EXAMPLES.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/customize/SKILL.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/customize/references/customize-guides.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/customize/references/customize-workflow.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/preset/EXAMPLES.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/preset/SKILL.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/preset/references/preset-workflow.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/preset/references/workflow.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/scripts/generate_deployment_url.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "models/deploy-model/scripts/generate_deployment_url.sh",
+        "reason": "file-limit"
+      },
+      {
+        "path": "project/connections.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "project/create/create-foundry-project.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/quota.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/references/capacity-planning.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/references/error-resolution.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/references/optimization.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/references/ptu-guide.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/references/troubleshooting.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "quota/references/workflows.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "rbac/rbac.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/agent-metadata-contract.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/auth-best-practices.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/standard-agent-setup.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/create/create-foundry-resource.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/create/references/patterns.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/create/references/troubleshooting.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/create/references/workflows.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/private-network.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/custom-template-adaptation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/deploy.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/end-to-end-test.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/intake.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/post-deployment-validation.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/scaffold.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/template-index.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "resource/private-network/references/vpn-dns-setup.bicep",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "resource/private-network/references/vpn-dns-setup.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/check-and-setup-dependencies.ps1",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/check-and-setup-dependencies.sh",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "finetuning/scripts/common.py",
+      "finetuning/scripts/convert_dataset.py",
+      "finetuning/scripts/deploy_model.py",
+      "finetuning/scripts/evaluate_model.py",
+      "finetuning/scripts/generate_distillation_data.py",
+      "finetuning/scripts/monitor_training.py",
+      "finetuning/scripts/score_dataset.py",
+      "finetuning/scripts/submit_training.py",
+      "finetuning/scripts/validate/__init__.py",
+      "finetuning/scripts/validate/data_stats.py",
+      "finetuning/scripts/validate/validate_dpo.py",
+      "finetuning/scripts/validate/validate_rft.py",
+      "finetuning/scripts/validate/validate_sft.py",
+      "finetuning/workflows/dataset-creation.md",
+      "finetuning/workflows/diagnose-poor-results.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

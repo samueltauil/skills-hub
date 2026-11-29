@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "speak-summary",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "8f6301b66d5cd68645d367c0ee4a096164574eb7aea026c8b0634fa63145cff0",
+  "contentHash": "1187c299d3b8825299d11ab041c34cfb52aed81199e4a2326c02089119624a60",
+  "reviewedAt": "2026-11-28T21:00:15.992Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/tts.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

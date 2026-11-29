@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sentry-prompt-optimizer",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "42aeb31146a32233bd3e52c148fc89635ec39929d28c977984cb604c0af1d806",
+  "contentHash": "f336b40917c2b53a4b123ac88a181368892a660a67fd435075e3ccf6bf380801",
+  "reviewedAt": "2026-11-28T20:47:23.336Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "SOURCES.md",
+      "SPEC.md",
+      "references/core-patterns.md",
+      "references/meta-optimization-loop.md",
+      "references/model-family-notes.md",
+      "references/transformed-examples.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

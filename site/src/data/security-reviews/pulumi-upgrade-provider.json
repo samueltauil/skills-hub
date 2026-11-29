@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pulumi-upgrade-provider",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "fb0e38f809d412984a9ea6e28e0f54b1376afff7246c33bfcc503ca656cd2ce1",
+  "contentHash": "5259376d2182d5cca20e54d3a6cd354d86bc29e67d3d221db8649c24bd83ee20",
+  "reviewedAt": "2026-11-28T19:51:42.188Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/upgrade-provider-errors.md",
+      "use_cases.yaml"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

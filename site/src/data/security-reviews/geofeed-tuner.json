@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "skillId": "geofeed-tuner",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "ba6292f54b78e8320b396bf98123234e1e032248cfaff4c30ba15e8c68e2e568",
+  "contentHash": "fc52dae09b220ef9b2e73168bfe814b07eddfa32adc03e822b5c981afaf5c0fa",
+  "reviewedAt": "2026-11-29T04:36:42.903Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/example/01-user-input-rfc8805-feed.csv"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/iso3166-2.json",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/templates/index.html",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": [
+      "assets/iso3166-1.json",
+      "assets/small-territories.json",
+      "references/rfc8805.txt",
+      "references/snippets-python3.md"
+    ]
+  },
+  "findings": [
+    {
+      "category": "unsafe-execution",
+      "severity": "high",
+      "path": "SKILL.md",
+      "startLine": 680,
+      "endLine": 685,
+      "quote": "Replace `{{.Comments}}` with the serialized JSON object from `./run/data/comments.json`. The JSON is embedded directly as a JavaScript object literal (not inside a string), so no extra escaping is needed:\n\n```python\ncomments_json = json.dumps(comments)\ntemplate = template.replace(\"{{.Comments}}\", comments_json)\n```",
+      "explanation": "User-supplied CSV comment lines are stored unescaped in comments.json (lines 354-360) then embedded directly into JavaScript code in the HTML template without escaping. A malicious CSV file with JavaScript payloads in comment rows (e.g., '# <script>alert(1)</script>' or '# alert(\"XSS\")') would be parsed as valid JSON and injected into the browser's JavaScript execution context when the HTML report is opened. This enables arbitrary JavaScript execution, data exfiltration, local file access, or malicious actions on behalf of the user viewing the report. The instructions explicitly prohibit escaping, claiming it is unnecessary because the data is embedded as a 'JavaScript object literal', but comments are user-controlled strings not part of the JSON structure itself."
+    }
+  ],
+  "errors": []
+}

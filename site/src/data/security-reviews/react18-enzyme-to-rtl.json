@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react18-enzyme-to-rtl",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bb2b9086c2e85754f122213da4b093773a95ee5f0c33196dca2ef8eff9e6e7e0",
+  "contentHash": "399af91ae75e3116d26df24267ac582b6a9383e53bee905adbb7f9397bbe05d6",
+  "reviewedAt": "2026-11-28T20:10:49.944Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/async-patterns.md",
+      "references/enzyme-api-map.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kibana-alerting-rules",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "3e03fc091f56887e32a5171e7a8497c0f4ff2626f107984be016c3b1969fc77f",
+  "contentHash": "a60944da1a21c95d46a9b7a4775689365328bd6b5e1abd6bbb809847c7995f3b",
+  "reviewedAt": "2026-11-28T17:54:39.649Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/classic-actions-connectors-terraform.md",
+      "references/classic-rule-types.md",
+      "references/classic-rules.md",
+      "references/universal-action-policies.md",
+      "references/universal-matching-grouping-throttle.md",
+      "references/universal-rules.md",
+      "references/universal-workflow-destinations.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

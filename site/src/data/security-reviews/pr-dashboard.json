@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "pr-dashboard",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1b87d1f35f3034ef44bc8fdf9be35c2ed5f910f3216f602fc57c86de867584e4",
+  "contentHash": "a1a3bd2ff4c7237bc70896310e051d02694641512eca57192e8365e1def036f6",
+  "reviewedAt": "2026-11-28T19:32:40.913Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/dashboard.html",
+      "scripts/lib/utils.mjs",
+      "scripts/pr-dashboard-cli.mjs"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

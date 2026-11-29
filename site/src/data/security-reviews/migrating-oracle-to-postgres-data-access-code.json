@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrating-oracle-to-postgres-data-access-code",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f01fb527d660b1599d1fa0058a6f3516f137659e7094198c12a090cca5c34b24",
+  "contentHash": "a268d4624d8b135c2d7ab04024f29a0dde54fd438d936b1ff5c823f617ff7fc6",
+  "reviewedAt": "2026-11-28T18:36:41.663Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

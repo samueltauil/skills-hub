@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "memory-merger",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6bee05f2bdaeffbd16c7c75a2b15bac59956e00b819311c2392bf97424c09bda",
+  "contentHash": "3368800aadb1859459916a53c79aa50d3eb560b434ad3a816d3b90583179b427",
+  "reviewedAt": "2026-11-28T18:21:27.683Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

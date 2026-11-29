@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "skillId": "test-analysis-extensions",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "fdd58bd371eed6a960989bdbf41ca5649a194db07225c9886ebc630be512b56c",
+  "contentHash": "c557f65c39237cf9f9b15c9bbb6ab702589e222375aab4bc6e185af0a680a4bb",
+  "reviewedAt": "2026-11-28T21:28:10.699Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "extensions/cpp.md",
+      "extensions/dotnet.md",
+      "extensions/go.md",
+      "extensions/java.md",
+      "extensions/kotlin.md",
+      "extensions/powershell.md",
+      "extensions/python.md",
+      "extensions/ruby.md",
+      "extensions/rust.md",
+      "extensions/swift.md",
+      "extensions/typescript.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

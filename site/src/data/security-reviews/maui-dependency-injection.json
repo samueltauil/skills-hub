@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "maui-dependency-injection",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "bf3bf9dc3bdf9829d255f0e9c05b80ac7aa712e0b6b4feda969b84533f531618",
+  "contentHash": "2e5f7589c0e0977373011051125bc9e65088b9f5bad6db43e3e29c16a4ec85e9",
+  "reviewedAt": "2026-11-28T18:13:36.258Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/dependency-injection-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

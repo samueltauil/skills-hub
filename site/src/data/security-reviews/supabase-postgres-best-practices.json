@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "skillId": "supabase-postgres-best-practices",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "a5d615b35ac223fcd9c784edef67beeae52a3f34bc5384317af691ec358138ed",
+  "contentHash": "7370789f7414e7660ad565c7b13b6ab43e757a51dc48eae6992562c2010247b9",
+  "reviewedAt": "2026-11-29T04:56:35.516Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "CHANGELOG.md",
+      "SKILL.md",
+      "references/_contributing.md",
+      "references/_sections.md",
+      "references/_template.md",
+      "references/advanced-full-text-search.md",
+      "references/advanced-jsonb-indexing.md",
+      "references/conn-idle-timeout.md",
+      "references/conn-limits.md",
+      "references/conn-pooling.md",
+      "references/conn-prepared-statements.md",
+      "references/data-batch-inserts.md",
+      "references/data-n-plus-one.md",
+      "references/data-pagination.md",
+      "references/data-upsert.md",
+      "references/lock-advisory.md",
+      "references/lock-deadlock-prevention.md",
+      "references/lock-short-transactions.md",
+      "references/lock-skip-locked.md",
+      "references/monitor-explain-analyze.md",
+      "references/monitor-pg-stat-statements.md",
+      "references/monitor-vacuum-analyze.md",
+      "references/query-composite-indexes.md",
+      "references/query-covering-indexes.md",
+      "references/query-index-types.md",
+      "references/query-missing-indexes.md",
+      "references/query-partial-indexes.md",
+      "references/schema-constraints.md",
+      "references/schema-data-types.md",
+      "references/schema-foreign-key-indexes.md",
+      "references/schema-lowercase-identifiers.md",
+      "references/schema-partitioning.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/schema-primary-keys.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/security-privileges.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/security-rls-basics.md",
+        "reason": "file-limit"
+      },
+      {
+        "path": "references/security-rls-performance.md",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

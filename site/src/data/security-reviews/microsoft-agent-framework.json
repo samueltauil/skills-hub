@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-agent-framework",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0285787d9fb37488fefb05c4d154bf555dc2b7f6c1e93046dccf31a30264f2df",
+  "contentHash": "2a034de57e5efcf70c20f27685d6556cb7c1f8185229697b3d70f1e2d5b9f67a",
+  "reviewedAt": "2026-11-28T18:23:44.478Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/dotnet.md",
+      "references/python.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

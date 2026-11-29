@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-docs",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "127cc83d7d9a2b22956fefd07ae8bdf6eb138b92b8d96c2e1381da7b92b59f8d",
+  "contentHash": "01b76bdb0e703fae0b7ae94b610f49874d7e61e69ec14690fc4a5d05a432a148",
+  "reviewedAt": "2026-11-28T18:26:08.573Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

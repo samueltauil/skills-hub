@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrating-oracle-to-postgres-stored-procedures",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "95aaaf44b78564f7dc1d965f7b36d99abc630fa3e6d672e7dbf6804d0103eb01",
+  "contentHash": "62a740ce2610f2df49a9ae82a8d94970dbcb052f98326feef62c2290015f0bab",
+  "reviewedAt": "2026-11-28T18:37:06.123Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

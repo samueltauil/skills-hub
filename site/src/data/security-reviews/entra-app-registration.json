@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "skillId": "entra-app-registration",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "4a93a9df14f75884697c4d59db7f365d44de625d0f944ea9623b039c5df8a9c0",
+  "contentHash": "087e790cb192e61323fd8816d4c6906d6823edd06f25c7af6018c8ac41faaf40",
+  "reviewedAt": "2026-11-29T04:32:14.758Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/api-permissions.md",
+      "references/auth-best-practices.md",
+      "references/cli-commands.md",
+      "references/console-app-example.md",
+      "references/first-app-registration.md",
+      "references/oauth-flows.md",
+      "references/sdk/azure-identity-dotnet.md",
+      "references/sdk/azure-identity-java.md",
+      "references/sdk/azure-identity-py.md",
+      "references/sdk/azure-identity-rust.md",
+      "references/sdk/azure-identity-ts.md",
+      "references/sdk/azure-keyvault-py.md",
+      "references/sdk/azure-keyvault-secrets-ts.md",
+      "references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
+      "references/troubleshooting.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/BICEP-EXAMPLE.bicep",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

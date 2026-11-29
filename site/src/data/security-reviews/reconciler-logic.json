@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "reconciler-logic",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "204e352c59899b18bbced61fd523afeeb1a87b125a7129da2790ecb1637e4a3e",
+  "contentHash": "b33fc3add3d8d2f49aa0b3733186756a2e5d0f8cfe96c577953ccc0ca3fa4366",
+  "reviewedAt": "2026-11-28T20:14:51.998Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/informer-configuration.md",
+      "references/reconciler-patterns.md",
+      "references/registration.md",
+      "references/unmanaged-kinds.md",
+      "references/watchers.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

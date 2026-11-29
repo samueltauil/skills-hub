@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react-19-plugin-migration",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1a501560a9eac7d1696589bbc187268f35cdd6e1435feeb666507855072c359e",
+  "contentHash": "45863780cbcb79a377eb1682fbda9c0ee122b5f1eff26381bc1e5144249f0036",
+  "reviewedAt": "2026-11-28T20:02:01.749Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/known-issues.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

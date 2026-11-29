@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "resemble-detect",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1d709833b1c0c4e98432640dcb31d06afe0a2b634732c32d439375c7ef8382b2",
+  "contentHash": "5a6d026d70332d0dfccb36e87176131c21d8876fa86f48f127ae54dbff0bc0e9",
+  "reviewedAt": "2026-11-28T20:19:53.642Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE",
+      "SKILL.md",
+      "references/api-reference.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "napkin",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "fb1acd984f7bf395399d5f8c4919f0f3ec6023a66aba5b02e156295f0eab88c6",
+  "contentHash": "8b56d6d1acd932b53fef6b87317d4e36ca78f82af59c16d6067013d636fe434e",
+  "reviewedAt": "2026-11-28T18:54:24.423Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/napkin.html"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

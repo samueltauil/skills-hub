@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "transformers-js",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "282c083475b95ceba815868208b8e1bfe5a209e718b9cfa82911f765fd8ab03a",
+  "contentHash": "36d4a76fd2016557bbe63c682a201858aabd05014c110d26672262915a296996",
+  "reviewedAt": "2026-11-28T21:38:20.828Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/CACHE.md",
+      "references/CONFIGURATION.md",
+      "references/EXAMPLES.md",
+      "references/MODEL_ARCHITECTURES.md",
+      "references/MODEL_REGISTRY.md",
+      "references/PIPELINE_OPTIONS.md",
+      "references/TEXT_GENERATION.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

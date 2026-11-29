@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "test-smell-detection",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f8a2eef88fca2a64b669d64abd216c8615cae951e6746724193b528e87a1f322",
+  "contentHash": "1929e5e7ab88b757193cd73c93b732fe9753871a92876ff327aacf654a43eea7",
+  "reviewedAt": "2026-11-28T21:30:00.303Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/test-smell-catalog.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react-navigation",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a3d7886358ee389c139d258b840d214e67b4f22c233605f0b9029ad20132c7db",
+  "contentHash": "2ba61a6d532d1f96af942632d62b4e588fb9bac7b300a4d3b1bfd3ca67155569",
+  "reviewedAt": "2026-11-28T20:08:49.930Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/bottom-tabs.md",
+      "references/drawers.md",
+      "references/form-sheet.md",
+      "references/header.md",
+      "references/material-top-tabs.md",
+      "references/native-bottom-tabs.md",
+      "references/safe-areas.md",
+      "references/stacks.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

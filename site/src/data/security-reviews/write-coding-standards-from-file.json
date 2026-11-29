@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "write-coding-standards-from-file",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "94ce67de61a22d38df093a073d72072449e5d3ebc5324cacd3f913662fb7e268",
+  "contentHash": "8a43b79b9a31aa01e186cf6c5ac9f2fb686708b5426f39827f5111d41c78c026",
+  "reviewedAt": "2026-11-28T22:05:36.529Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

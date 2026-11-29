@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "skillId": "managed-airflow-recommendations",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "e8fa44cb255c8908cd88b3a4c1d4aa32ec091d5de960b8f7d7e81b572ae8322d",
+  "contentHash": "4bd72099c833a0e4bce5cb4423ea9fa454671dbdc7e045f70737075b2f4707a0",
+  "reviewedAt": "2026-11-28T18:09:32.447Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/gcloud_reference.md",
+      "scripts/dag_parsing_stats.py",
+      "scripts/environment_health.py",
+      "scripts/lib/flagutils.py",
+      "scripts/lib/monitoring.py",
+      "scripts/workload_cpu_usage.py",
+      "scripts/workload_disk_usage.py",
+      "scripts/workload_memory_usage.py",
+      "scripts/workload_restarts.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "iam-helper-for-policy-management",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "57d6fdd1eb9e53ea7646aafebc4ce68251c69896426becf1ab5c6af48e5491fd",
+  "contentHash": "872b01874392796ff14a2265bf9e9ba5e74da2044f1393ab61285e5d1af1c6cf",
+  "reviewedAt": "2026-11-28T17:25:31.631Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/v1-allow-policies.md",
+      "references/v2-deny-policies.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

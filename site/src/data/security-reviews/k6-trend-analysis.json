@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "k6-trend-analysis",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4675e3bab2ee1955ac40b55f6604fa25c25b757d6b2b92792302a89b56fdcb28",
+  "contentHash": "f492e6676ad2505f815cdabd95a1c4d11408719d38df23068bf16aaaba9c5f70",
+  "reviewedAt": "2026-11-28T17:51:30.680Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

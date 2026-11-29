@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "kibana-agent-builder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "2c2ae136fb4585e172637d3f0de5f2d135a5dea55df92251b42f8766d5384d28",
+  "contentHash": "19c2e003f60dd6a151af0caa2ce4a5e69e3879912848743a5247cc4912b0e683",
+  "reviewedAt": "2026-11-28T17:51:51.478Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/architecture-guide.md",
+      "references/use-cases.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

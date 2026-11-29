@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "test-anti-patterns",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "e82966980e86cd29e751a11fb918d8f377d1962e656386d9486f783ef24e4b5a",
+  "contentHash": "22bc182e4a59e15be01e48daf94421b86b73493c332a6511eae94c1ea767599d",
+  "reviewedAt": "2026-11-28T21:27:37.144Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

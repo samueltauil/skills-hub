@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "iam-helper-for-policy-simulator",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "aa3c5c783d9838a907b5037f64b4f26b4f90c76993e5b45b4b2a6573ce31c97d",
+  "contentHash": "025e63f75f943cb3a3ef3b91fde73574ccd8efdcd92b0581586c8d4c197a3e8f",
+  "reviewedAt": "2026-11-28T17:26:49.889Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "scripts/analyze_simulation.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "maui-theming",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4d127eec1e19aa492fb3e3a1855d34479a0927bebb944c845f5b1b4ac8212380",
+  "contentHash": "6920bb5f7d0319b6db1de5c124ceed7800666350e5009c9d2c01fea20169fa18",
+  "reviewedAt": "2026-11-28T18:15:48.018Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/theming-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

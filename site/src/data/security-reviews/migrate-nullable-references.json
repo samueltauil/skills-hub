@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-nullable-references",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "b3f67ee12062cc2437f4a418edfe186b326c141111444ac4b932573700ea5766",
+  "contentHash": "f8132b96db4cc875fb4c96e8f8f765fd06033ce616616be696b7cf58c8ad6e98",
+  "reviewedAt": "2026-11-28T18:30:43.080Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/aspnet-core.md",
+      "references/breaking-changes.md",
+      "references/ef-core.md",
+      "references/nullable-attributes.md",
+      "scripts/Get-NullableReadiness.ps1"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

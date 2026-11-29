@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "migrate-xunit-to-mstest",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "b7c746ed71c084be57d7fe56d818905d40a762825611c913af8a20e289b30106",
+  "contentHash": "f57707b74da7974054a10d3bae62b6a3936cad1ba028a92bd4d0dc98443d8f60",
+  "reviewedAt": "2026-11-28T18:34:49.842Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/mapping-cheatsheet.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

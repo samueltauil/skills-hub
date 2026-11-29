@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "skillId": "skill-distribution-audit",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f937948e6cf861a0a3c3a5f8ba238492a3568430c7006b7e3af5a3e08d86c52a",
+  "contentHash": "b57b55f18c232aff97ce6e94e8404f72a131ffc3a2a495babb7a02887548b117",
+  "reviewedAt": "2026-11-28T20:53:08.490Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/copilot-validation/followup.txt",
+      "assets/copilot-validation/inputs/after-capture.json",
+      "assets/copilot-validation/inputs/after-discovery-stderr.txt",
+      "assets/copilot-validation/inputs/after-discovery.json",
+      "references/worked-example.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/copilot-validation/inputs/after-source-index.json",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "assets/copilot-validation/inputs/before-source-index.json",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "assets/copilot-validation/provenance.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "assets/copilot-validation/session-evidence.json",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "scripts/compare-discovery.mjs",
+        "reason": "file-limit"
+      },
+      {
+        "path": "scripts/compare-discovery.test.mjs",
+        "reason": "file-limit"
+      }
+    ],
+    "unreviewedFiles": [
+      "assets/copilot-validation/inputs/after-marketplace.json",
+      "assets/copilot-validation/inputs/before-capture.json",
+      "assets/copilot-validation/inputs/before-discovery-stderr.txt",
+      "assets/copilot-validation/inputs/before-discovery.json",
+      "assets/copilot-validation/inputs/before-marketplace.json",
+      "assets/copilot-validation/inputs/consumer-package.json",
+      "assets/copilot-validation/inputs/consumer-policy-source.json",
+      "assets/copilot-validation/inputs/release-context.json",
+      "assets/copilot-validation/inputs/release-policy-source.json",
+      "assets/copilot-validation/outputs/after-discovery-comparison.exitcode.txt",
+      "assets/copilot-validation/outputs/after-discovery-comparison.json",
+      "assets/copilot-validation/outputs/after-manifest-comparison.exitcode.txt",
+      "assets/copilot-validation/outputs/after-manifest-comparison.json",
+      "assets/copilot-validation/outputs/annotate-findings.mjs",
+      "assets/copilot-validation/outputs/audit-report.md",
+      "assets/copilot-validation/outputs/before-discovery-comparison.exitcode.txt",
+      "assets/copilot-validation/outputs/before-discovery-comparison.json",
+      "assets/copilot-validation/outputs/before-manifest-comparison.exitcode.txt",
+      "assets/copilot-validation/outputs/before-manifest-comparison.json",
+      "assets/copilot-validation/outputs/derive-audit-inputs.mjs",
+      "assets/copilot-validation/outputs/derived-counts-and-ambiguities.json",
+      "assets/copilot-validation/outputs/discovery-finding-paths.json",
+      "assets/copilot-validation/outputs/run-comparisons.mjs",
+      "assets/copilot-validation/prompt.txt",
+      "assets/copilot-validation/reproduce.mjs",
+      "references/copilot-real-data-validation.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

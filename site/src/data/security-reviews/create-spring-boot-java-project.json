@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "skillId": "create-spring-boot-java-project",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "89c4ad1d202dd4448ef98ca1e404dc01b901b97456f8a62f6496cc2ff4aaf461",
+  "contentHash": "baa345b78042343a5485a0b312cefb81cd503c2ddc1e0903f56021faa4cdef29",
+  "reviewedAt": "2026-11-29T04:21:13.783Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "assets/Dockerfile",
+      "references/PROVENANCE.md",
+      "references/configuration.md",
+      "references/database.md",
+      "references/docker.md",
+      "references/logging.md",
+      "references/security.md",
+      "references/spring-boot-4.md",
+      "references/versions.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/Dockerfile-gradle",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/Dockerfile-native",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/Dockerfile-native-gradle",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

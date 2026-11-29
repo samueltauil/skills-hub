@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "skillId": "threat-model-analyst",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "7186c6526687aed63b9a22778cbddc5e2f469d34566c1b63d858b01dc5283a8e",
+  "contentHash": "badb315bdf7d51ba6e571db8925a180766fecd69548cae18b2d227fafb88445f",
+  "reviewedAt": "2026-11-28T21:34:27.398Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/analysis-principles.md",
+      "references/diagram-conventions.md",
+      "references/incremental-orchestrator.md",
+      "references/orchestrator.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "references/skeletons/skeleton-threatmodel.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/tmt-element-taxonomy.md",
+        "reason": "bundle-limit"
+      },
+      {
+        "path": "references/verification-checklist.md",
+        "reason": "file-too-large"
+      }
+    ],
+    "unreviewedFiles": [
+      "references/output-formats.md",
+      "references/skeletons/skeleton-architecture.md",
+      "references/skeletons/skeleton-assessment.md",
+      "references/skeletons/skeleton-dfd.md",
+      "references/skeletons/skeleton-findings.md",
+      "references/skeletons/skeleton-incremental-html.md",
+      "references/skeletons/skeleton-inventory.md",
+      "references/skeletons/skeleton-stride-analysis.md",
+      "references/skeletons/skeleton-summary-dfd.md"
+    ]
+  },
+  "findings": [],
+  "errors": []
+}

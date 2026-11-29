@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "opentelemetry",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "27dcca4a36781bcfb28cfb43b7541795f15e32171dfb203a1fa744d1ebc0bc7a",
+  "contentHash": "798f594aa774cbacb14501df0c53e1a97c1ca860bd4b01d665d77a9f4c50023d",
+  "reviewedAt": "2026-11-28T19:10:13.079Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/collector-config.md",
+      "references/instrumentation.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

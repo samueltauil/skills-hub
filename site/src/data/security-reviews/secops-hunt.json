@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "secops-hunt",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f47b43ab7559021ecda0ea678f6b645dedfda3c0691addccfdb5d6415db70bdf",
+  "contentHash": "d749ba1fdc3a84cbd01d722e116267a34a302c3f3a539cc3fb1cb061a0b78c8e",
+  "reviewedAt": "2026-11-28T20:37:53.581Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/01_nation_state_apt_espionage.md",
+      "references/02_ransomware_and_ecrime_operations.md",
+      "references/03_edge_appliances_and_zero_day_exploitation.md",
+      "references/04_red_team_assessments_lotl_and_soc_ir.md",
+      "references/05_ot_ics_and_ai_workload_security.md",
+      "references/attribution.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

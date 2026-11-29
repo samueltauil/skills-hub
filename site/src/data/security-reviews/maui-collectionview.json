@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "maui-collectionview",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "516041f8522d510d9925d0621152266fa7fddc168a1c42e130069ea03f172b30",
+  "contentHash": "d1b6bf131cebda01ba9fb884c9d1b4a2a1cf70207b6bc53c3163a5b71ba0d010",
+  "reviewedAt": "2026-11-28T18:12:12.825Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/collectionview-api.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

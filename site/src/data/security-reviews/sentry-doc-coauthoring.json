@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sentry-doc-coauthoring",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "be9411d4fd5012e4f5b78de3470b2a09c237532349e79ca5cd1485e34598ff52",
+  "contentHash": "496614d177c46b29373a0b3ade1e1011642aba5cdfa389b50c68e9610ff9512a",
+  "reviewedAt": "2026-11-28T20:45:14.790Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

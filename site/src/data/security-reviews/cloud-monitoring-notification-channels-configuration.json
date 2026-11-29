@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "skillId": "cloud-monitoring-notification-channels-configuration",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "6b83bdd0bd8739d6ed974fc1b11aaaa2fc91b72591b61faea598b2c6ce80c72b",
+  "contentHash": "7e54c28a86b10c845683664804520912b2bd5d3821d46b0c4eb8eed983be8e5a",
+  "reviewedAt": "2026-11-29T04:18:49.531Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/email.md",
+      "references/pagerduty.md",
+      "references/pubsub.md",
+      "references/slack.md",
+      "references/sms.md",
+      "references/webhook.md",
+      "scripts/verify_pubsub_topic.sh"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/secret.tfvars",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

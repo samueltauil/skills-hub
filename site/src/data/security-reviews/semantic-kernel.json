@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "semantic-kernel",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f03ef2c5c8442c468090d5776cd9f6d685194e88afc24bda4bcf445aeadc7681",
+  "contentHash": "d24fd19f7203c462dc51344410b1f8f965fbc8916dd8e76a525706240609e58c",
+  "reviewedAt": "2026-11-28T20:44:22.615Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/dotnet.md",
+      "references/python.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

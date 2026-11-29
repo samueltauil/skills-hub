@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "technology-selection",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1abd36e14f7ca7b6de4ca078c6f384aab8d6d25209b62f04261d0c0033886c82",
+  "contentHash": "8c4079737a204fde8b3249ba75a8b7871c04a7de91f386052eb7f7f7748b6dfa",
+  "reviewedAt": "2026-11-28T21:22:29.576Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/agentic.md",
+      "references/classic-ml.md",
+      "references/copilot.md",
+      "references/llm.md",
+      "references/ollama.md",
+      "references/onnx.md",
+      "references/rag.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

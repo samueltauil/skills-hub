@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "skillId": "upgrading-react-native",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "1605ce6ca105c471ca348233487a256cb2756429e324819f5bd0d0b7e86bf9c4",
+  "contentHash": "809db779d97f595bb7f05ab79292e1935ad069fe10bf54e7e5f62e8ae27ecf04",
+  "reviewedAt": "2026-11-28T21:48:46.014Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/expo-sdk-upgrade.md",
+      "references/monorepo-singlerepo-targeting.md",
+      "references/react.md",
+      "references/upgrade-helper-core.md",
+      "references/upgrade-verification.md",
+      "references/upgrading-dependencies.md",
+      "references/upgrading-react-native.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

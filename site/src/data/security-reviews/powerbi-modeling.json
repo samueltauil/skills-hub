@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "powerbi-modeling",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a12256d832bf2919da76b8f1f96e5b340964050b05ee060efd73b3dd6213c348",
+  "contentHash": "bb35d38b59abd8756fbbfd2f4958ade4523a0d50c08d705f0f0d55d370c3a026",
+  "reviewedAt": "2026-11-28T19:31:12.334Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/MEASURES-DAX.md",
+      "references/PERFORMANCE.md",
+      "references/RELATIONSHIPS.md",
+      "references/RLS.md",
+      "references/STAR-SCHEMA.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

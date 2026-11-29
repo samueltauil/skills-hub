@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "react18-legacy-context",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "e1e0b1ab1f87688069eb4206db1f40cb6ebfb1cfe20a02fa3239e87921b6c2bd",
+  "contentHash": "14d67e2a20642c13b7e38ea3f3a62a95b13eb3eef7b8bbe63171d16870df9cdf",
+  "reviewedAt": "2026-11-28T20:11:13.188Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/context-file-template.md",
+      "references/multi-context.md",
+      "references/single-context.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "skillId": "speech",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0ac069b2d1c9e3a59c9a37b8389554d3a2430d93e14756ecc777cce551d16bac",
+  "contentHash": "ae483465695744ba2219a81347927b3ab306678091cb47a30da924727d320f07",
+  "reviewedAt": "2026-11-28T21:01:26.200Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/accessibility.md",
+      "references/audio-api.md",
+      "references/cli.md",
+      "references/codex-network.md",
+      "references/ivr.md",
+      "references/narration.md",
+      "references/prompting.md",
+      "references/sample-prompts.md",
+      "references/voice-directions.md",
+      "references/voiceover.md",
+      "scripts/text_to_speech.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

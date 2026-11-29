@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "skillId": "scout-issue",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "d0f331b3e93a8de9292a04d4d6a88a5d205bce59129aac310cdb0b17f1375c3e",
+  "contentHash": "b5256cc2fe59f981757697be4124d67938933caafbdb387044db4b978fd1e1ad",
+  "reviewedAt": "2026-11-29T04:53:21.525Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE",
+      "SKILL.md",
+      "examples/copilot-run.md",
+      "examples/deep-investigation.md",
+      "examples/first-contribution.md",
+      "examples/no-good-matches.md",
+      "examples/portfolio-contribution.md",
+      "examples/skill-matching.md",
+      "examples/weekend-project.md",
+      "references/interview.md",
+      "references/investigation-templates.md",
+      "references/quick-reference.md",
+      "references/recovery.md",
+      "references/scoring-rubric.md",
+      "references/tool-patterns.md",
+      "references/workflow.md",
+      "scripts/validate-skill.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

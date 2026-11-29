@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "incident-postmortem",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "f51f9f64e02e47fb2516e3c49b64fa3dc6de611488b85a4a59efcc06e0315a4f",
+  "contentHash": "b19a4aab0aa62009cb8099401c9a4d807da8e11a36acfb519d179cf34dea646f",
+  "reviewedAt": "2026-11-28T17:32:10.212Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/fishbone-example.md",
+      "references/postmortem-template.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

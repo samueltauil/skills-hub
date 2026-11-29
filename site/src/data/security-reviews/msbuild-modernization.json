@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "msbuild-modernization",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "c21edd6a9efb0e875751bf81b163a7c6c8ef589824af454d071062d6d2fa11df",
+  "contentHash": "5df7dfbf10218cae43f71c9a71d999505db6eb07271a54f21e4593c75ed46839",
+  "reviewedAt": "2026-11-28T18:48:21.623Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

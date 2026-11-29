@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "skillId": "docx",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "1dd71169b673b4f953f87f5c601d05aae59a36c2d3c276e26136fc86b82b2f24",
+  "contentHash": "09470ad58c66d1c1f54b4a2f5e1d0c3ac275780e7cdeb7db0bd950cc27447a15",
+  "reviewedAt": "2026-11-29T04:29:55.654Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/accept_changes.py",
+      "scripts/comment.py",
+      "scripts/merge_runs.py",
+      "scripts/office/helpers/__init__.py",
+      "scripts/office/soffice.py"
+    ],
+    "omittedFiles": [
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+        "reason": "file-too-large"
+      },
+      {
+        "path": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/mce/mc.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-2010.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-2012.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-2018.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": [
+      "LICENSE.txt",
+      "scripts/__init__.py",
+      "scripts/office/helpers/pptx_chart.py",
+      "scripts/office/helpers/pptx_slide.py",
+      "scripts/office/helpers/pptx_theme.py",
+      "scripts/office/validate.py",
+      "scripts/office/validators/__init__.py",
+      "scripts/office/validators/base.py",
+      "scripts/office/validators/docx.py",
+      "scripts/office/validators/pptx.py",
+      "scripts/office/validators/redlining.py",
+      "scripts/templates/comments.xml",
+      "scripts/templates/commentsExtended.xml",
+      "scripts/templates/commentsExtensible.xml",
+      "scripts/templates/commentsIds.xml",
+      "scripts/templates/people.xml"
+    ]
+  },
+  "findings": [
+    {
+      "category": "unsafe-execution",
+      "severity": "high",
+      "path": "scripts/office/soffice.py",
+      "startLine": 146,
+      "endLine": 158,
+      "quote": "def _ensure_shim() -> Path:\n    if _SHIM_SO.exists():\n        return _SHIM_SO\n\n    src = Path(tempfile.gettempdir()) / \"lo_socket_shim.c\"\n    src.write_text(_SHIM_SOURCE, encoding=\"utf-8\")\n    subprocess.run(\n        [\"gcc\", \"-shared\", \"-fPIC\", \"-o\", str(_SHIM_SO), str(src), \"-ldl\"],\n        check=True,\n        capture_output=True,\n    )\n    src.unlink()\n    return _SHIM_SO",
+      "explanation": "TOCTOU race condition: The code checks if a precompiled shared object exists (line 147), then conditionally writes C source to a predictable world-writable temp file and compiles it. An attacker with access to /tmp could replace the source file, compiled .so, or pre-create these files with malicious content between the existence check and their use. The compiled .so is later loaded via LD_PRELOAD (line 38), allowing arbitrary code execution in the soffice process context. The vulnerability exists because tempfile.gettempdir() produces world-writable paths with predictable names (lo_socket_shim.c and lo_socket_shim.so) without atomic creation or permission restrictions."
+    }
+  ],
+  "errors": []
+}

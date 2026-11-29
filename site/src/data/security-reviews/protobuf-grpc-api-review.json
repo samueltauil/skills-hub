@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "protobuf-grpc-api-review",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "43c496810fb036d93e770e83ae8680ab346945ba4e0f2338da922e297cc9d255",
+  "contentHash": "0d21d8b53e0212578c15afd827219cf6d5fd0ab2235e08c1979e0c04771855b6",
+  "reviewedAt": "2026-11-28T19:42:13.173Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/grpc-contract-review.md",
+      "references/protobuf-compatibility.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

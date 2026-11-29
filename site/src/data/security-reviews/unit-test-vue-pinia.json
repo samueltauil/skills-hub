@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "unit-test-vue-pinia",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "858de941c5490c4f3b0a41ebdcac0f6066c62a0c43121e635498779ed890643f",
+  "contentHash": "c9eb037128dbb6fd5b5115932a484d727ca3054cf911eca8035de84f4b2cd0ea",
+  "reviewedAt": "2026-11-28T21:45:37.552Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/pinia-patterns.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

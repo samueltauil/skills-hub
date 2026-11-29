@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "security-model",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4175ba90ab897f2262da641ef28efc603563259edd5d606a51cb5c8fc8e3cd23",
+  "contentHash": "f772cbe370b0386f35cc6b449f7c6fc67bbad07384d64614ad6cc65f5838237c",
+  "reviewedAt": "2026-11-28T20:41:46.597Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "SOURCES.md",
+      "SPEC.md",
+      "agents/openai.yaml",
+      "references/consuming-policy.md",
+      "scripts/resolve_security_model.py",
+      "scripts/selftest_resolve_security_model.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

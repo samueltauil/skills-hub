@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "skillId": "google-cloud-solution-guided-gke-ai-migration",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "2394f96d248d1d25d538cafddccef1b942f0348091ff32fa22f15c2f9107c196",
+  "contentHash": "3b88a1a68ba7965879a988e5aadca56c76eaf3b92b2fac3f7559f592b7c4684c",
+  "reviewedAt": "2026-11-29T04:39:00.949Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md"
+    ],
+    "omittedFiles": [
+      {
+        "path": "assets/ccc-profile.yaml.tmpl",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/gke-inference-gateway.yaml.tmpl",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/model-staging-job.yaml.tmpl",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/storage-config.yaml.tmpl",
+        "reason": "unsupported-content"
+      },
+      {
+        "path": "assets/vllm-deployment.yaml.tmpl",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

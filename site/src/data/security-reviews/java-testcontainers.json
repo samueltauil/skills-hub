@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-testcontainers",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "0b461986b3f686382ce216b868b9122e64634fc892f3883c2b536f39923f540f",
+  "contentHash": "1675fbf499244c51fe435f5f70c5209e7dbab5d37b4f4d59d6e8397e15f13045",
+  "reviewedAt": "2026-11-28T17:44:18.397Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/containers-and-waiting.md",
+      "references/environment-ci-troubleshooting.md",
+      "references/lifecycle-and-reuse.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

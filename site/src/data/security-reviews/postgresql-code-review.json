@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "postgresql-code-review",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "010db7d0f1d7ba379c67b0beebb606813e4c10b585cd16d7ccb9e367c89e24c0",
+  "contentHash": "093bdc58b084ec7f55ec6ad243c309d47b71e809753541fbd9dbdbd3b3f6637d",
+  "reviewedAt": "2026-11-28T19:26:10.506Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

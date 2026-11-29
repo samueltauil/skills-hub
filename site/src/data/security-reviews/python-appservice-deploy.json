@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "skillId": "python-appservice-deploy",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "695b770e8d08507870a1e9504c0c42dfaf953f137866de72b725092040a60e9a",
+  "contentHash": "f7f1b41e1cb799d262304d0e107d4bee7444141ada8694e602eb3a1ec22ad150",
+  "reviewedAt": "2026-11-28T19:53:19.756Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/create-app.md",
+      "references/deploy-azcli.md",
+      "references/deploy-azd.md",
+      "references/detect.md",
+      "references/errors.md",
+      "references/post-deploy-message.md",
+      "references/startup-commands.md",
+      "references/transient-retry.md",
+      "scripts/generate-app-name.ps1",
+      "scripts/generate-app-name.sh",
+      "scripts/retry-az-create.ps1",
+      "scripts/retry-az-create.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

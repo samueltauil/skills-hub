@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "openai-docs",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "536ee8100e9361f80c332ddb793208b971365a6b31bc05ba3fbe17ba1844f6c1",
+  "contentHash": "c6dfc81a280cae386d5afee88aa98b29e88c195a88b6282205e9fc20972a11e2",
+  "reviewedAt": "2026-11-28T19:08:06.608Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "agents/openai.yaml",
+      "references/latest-model.md",
+      "references/prompting-guide.md",
+      "references/upgrade-guide.md",
+      "scripts/fetch-codex-manual.mjs",
+      "scripts/resolve-latest-model-info.js"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

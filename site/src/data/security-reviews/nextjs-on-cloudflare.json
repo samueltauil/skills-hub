@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "nextjs-on-cloudflare",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a3a34cdca18197ae61a8ba50d86a594481c2fa06f0981856f894e2e09aef244b",
+  "contentHash": "449a9a7d7ef0da33953e07faf18891eabd87d0fe261feae25baefffc2914bf57",
+  "reviewedAt": "2026-11-28T18:59:47.879Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/skill-feedback.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

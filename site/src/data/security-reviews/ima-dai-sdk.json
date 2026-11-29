@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "skillId": "ima-dai-sdk",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6acc3d187998b713dcbdcec0c1fbdda12e6f5db79a5e8ea2c329bc8e289893c6",
+  "contentHash": "3fca3c4ee22b0c35df3669df0344a41982d43e3aa60401d8f2f1b7d01d1552e2",
+  "reviewedAt": "2026-11-28T17:28:32.363Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/android-ImaServerSideAdInsertionMediaSource-guide.md",
+      "references/cast-StreamManager-guide.md",
+      "references/ios-IMAStreamRequest-guide.md",
+      "references/roku-StreamManager-guide.md",
+      "references/web-StreamManager-guide.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

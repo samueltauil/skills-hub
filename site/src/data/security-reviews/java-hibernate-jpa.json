@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "skillId": "java-hibernate-jpa",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "af73bb6fd1dd9178798ae3f03aef1f930b667ad10519ba319a28f3f9bd731e2d",
+  "contentHash": "3ac1e10b5e6c3868982b5045655ecf486d2a01499862380881d8f0ccea8b8e66",
+  "reviewedAt": "2026-11-28T17:41:17.246Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/associations-and-cascade.md",
+      "references/fetching-and-n-plus-one.md",
+      "references/identifiers-and-entity-design.md",
+      "references/locking-transactions-caching.md",
+      "references/queries-pagination-batching.md",
+      "references/tooling-and-versions.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

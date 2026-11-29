@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "provisioning",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "4439697a966651dfe512a906d2e14413656eb8a74af370bf2b91a7dcffadc054",
+  "contentHash": "0e6dac378d7ce5f6f1dfcc3d70b0eafd7bae92e2b2607808d052bf5ce6b25ba3",
+  "reviewedAt": "2026-11-28T19:43:07.008Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/api-reference.md",
+      "references/credentials-and-context.md",
+      "references/hosted-deployments.md",
+      "references/traffic-filters.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "skillId": "qdrant-monitoring",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "6fa7fee72870384de8e05fee5dfe8c8f583c8170c959062f902d52d5c75e250e",
+  "contentHash": "af85f82e5ec9b7fae26e0d1752976effe4c7bc2e75decf251e621c3364304323",
+  "reviewedAt": "2026-11-28T19:56:27.840Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "debugging/SKILL.md",
+      "setup/SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

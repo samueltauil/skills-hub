@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "publish-to-pages",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "962168d2af69a20b3b2c2c291c49c00d41f15151d216d233bbc9a4e87ddbe62e",
+  "contentHash": "35ae87864143c146e0765406d507541efc97f107933d628008a91ea6d2f73896",
+  "reviewedAt": "2026-11-28T19:44:00.879Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "scripts/convert-pdf.py",
+      "scripts/convert-pptx.py",
+      "scripts/publish.sh"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

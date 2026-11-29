@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "sred-work-summary",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "a2d6d667b8584f7a74d88691a95411c2d840df06a83b98adf27f5f2c9d94c865",
+  "contentHash": "d377991ebbf6bcd656796abee45896fa3ccf66e6c68c5c4ee25bae21d8e610cd",
+  "reviewedAt": "2026-11-28T21:08:47.547Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

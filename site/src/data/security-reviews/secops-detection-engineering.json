@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "skillId": "secops-detection-engineering",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "77eb2d1ae55b51966c30249ed03357128c173622bc2415f0a0cfa85628956e51",
+  "contentHash": "e995069ce6d5664a0bd96ca01993ba9486356012f1586996b16d972f6202c7ed",
+  "reviewedAt": "2026-11-28T20:36:33.203Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/attribution.md",
+      "references/yaral_compiler_and_udm_guardrails.md",
+      "scripts/validate_yaral_rule.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

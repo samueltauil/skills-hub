@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skillId": "skill-scanner",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "87471f565df1e8f32fce6ccd97aa022df832ab2e49b190fe124a2f61ffeccac8",
+  "contentHash": "fc6234fc70227216927ee59647f924802caf4c8041c39f57b8ea9403ebdc93f9",
+  "reviewedAt": "2026-11-28T20:54:03.454Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/dangerous-code-patterns.md",
+      "references/permission-analysis.md",
+      "references/prompt-injection-patterns.md",
+      "scripts/scan_skill.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

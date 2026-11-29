@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "skillId": "technical-job-search",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "fd3d48674af74055b39e2651c494f39cd90b3cb6e43feb032be20a7d87ac4767",
+  "contentHash": "5d1225544268042c0122944d9457bcf2e87d043e55c6eb8e42b1eeaa1d42251d",
+  "reviewedAt": "2026-11-28T21:22:37.014Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

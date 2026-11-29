@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "skillId": "promql",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "55cc22c9550c6d7be59b31c5ca6d239fcbdeab8da52b1bc6510464464ef1af81",
+  "contentHash": "c7be2d248e2e31513edd93a55c506de98ee7f5f1aa8223526eb3dbfe6a07b475",
+  "reviewedAt": "2026-11-28T19:41:18.058Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/patterns.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

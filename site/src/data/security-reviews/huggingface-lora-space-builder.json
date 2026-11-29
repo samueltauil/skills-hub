@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "skillId": "huggingface-lora-space-builder",
+  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
+  "bundleHash": "895edfa54d9377fec2e7e35322c706840ec630d29e3c7a800603b83caf55cd78",
+  "contentHash": "fb203b41ec616ae9f17547a0fbc9fbc96a4ad5cd7be7fb7c34202a2247f2be5b",
+  "reviewedAt": "2026-11-28T17:22:59.793Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/adapting-to-the-lora.md",
+      "references/base-models/krea-2.md",
+      "references/base-models/ltx.md",
+      "references/base-models/qwen-image.md",
+      "references/creative-mode.md",
+      "references/tasks.md",
+      "references/zerogpu-and-publishing.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

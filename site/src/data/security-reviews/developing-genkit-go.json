@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "skillId": "developing-genkit-go",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "a134a1530c402e9472c1f67379927a913c113f0b6c4f0dd5d197a131126d8922",
+  "contentHash": "af4227f073ca96d676fe3b1b7784922b501a2cea08b2b35a2b91570e84a2531b",
+  "reviewedAt": "2026-11-29T04:26:50.604Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "complete-no-findings",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "SKILL.md",
+      "references/a2ui.md",
+      "references/agents-artifacts.md",
+      "references/agents-background.md",
+      "references/agents-branching.md",
+      "references/agents-custom.md",
+      "references/agents-deployment.md",
+      "references/agents-human-in-the-loop.md",
+      "references/agents-multi-agent.md",
+      "references/agents-sessions.md",
+      "references/agents-state.md",
+      "references/agents.md",
+      "references/flows-and-http.md",
+      "references/generation.md",
+      "references/getting-started.md",
+      "references/middleware.md",
+      "references/observability.md",
+      "references/prompts.md",
+      "references/providers.md",
+      "references/tools.md"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}

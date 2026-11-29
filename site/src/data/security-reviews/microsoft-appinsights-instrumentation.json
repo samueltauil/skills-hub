@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "skillId": "microsoft-appinsights-instrumentation",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "74fffd3fb62e6d855e30b1ba027930222fadfeb2abd15c0902cbb52f5da38fbe",
+  "contentHash": "381519c04efe899894be897d0a25277f24fae7ea9537a9545ded8459d12d7e9d",
+  "reviewedAt": "2026-11-29T04:44:41.165Z",
+  "model": "copilot/gpt-5.1-codex-mini",
+  "rubricVersion": "1.0.0",
+  "fixture": null,
+  "status": "incomplete",
+  "coverage": {
+    "scope": "catalog-files-only",
+    "reviewedFiles": [
+      "LICENSE.txt",
+      "SKILL.md",
+      "references/aspnetcore.md",
+      "references/auto.md",
+      "references/container-apps.md",
+      "references/nodejs.md",
+      "references/python.md",
+      "references/sdk/azure-monitor-opentelemetry-exporter-java.md",
+      "references/sdk/azure-monitor-opentelemetry-exporter-py.md",
+      "references/sdk/azure-monitor-opentelemetry-py.md",
+      "references/sdk/azure-monitor-opentelemetry-ts.md",
+      "scripts/appinsights.ps1"
+    ],
+    "omittedFiles": [
+      {
+        "path": "examples/appinsights.bicep",
+        "reason": "unsupported-content"
+      }
+    ],
+    "unreviewedFiles": []
+  },
+  "findings": [],
+  "errors": []
+}
