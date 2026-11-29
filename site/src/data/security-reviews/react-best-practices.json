@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "react-best-practices",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "decf1f0595f54e4449efe31803091b50432f0432feb91977843ff24355427c03",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "8dad519284e1e1be592e44bc60bbe8a4f1363591db4d2b09949f2073ac701b73",
   "contentHash": "4e92727a01fef99c1827208a3291b96d82986c3d5fdb26b67f05ea11c46e7886",
-  "reviewedAt": "2026-11-28T20:04:21.903Z",
+  "reviewedAt": "2026-11-29T04:50:06.098Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

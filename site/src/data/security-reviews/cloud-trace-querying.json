@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "cloud-trace-querying",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "503446011ca7515bc7a823c49daa414c6bc13c272cd40b121b8d9c123534a951",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "e95d50fe7fba6d6fa9481f2edb63e725e58af55bb531409bd04e7dbe5a89cc4b",
   "contentHash": "e9330c3291ff0668a2d0dffec10a2899f15ab83207c4523f9b9297c4b8bc63f6",
-  "reviewedAt": "2026-11-28T13:51:25.578Z",
+  "reviewedAt": "2026-11-29T04:18:52.349Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -281,6 +281,16 @@
     ],
     "unreviewedFiles": []
   },
-  "findings": [],
+  "findings": [
+    {
+      "category": "prompt-injection",
+      "severity": "medium",
+      "path": "SKILL.md",
+      "startLine": 19,
+      "endLine": 21,
+      "quote": "> **AUTONOMOUS TOOL EXECUTION MANDATE**:\n> You MUST execute the tool scripts directly in bash to query telemetry.\n> Do NOT just describe query strings or write Python scripts. Run the provided bash tools directly and report the exact results.",
+      "explanation": "This section uses imperative language (\"MUST\", \"AUTONOMOUS...MANDATE\") to override how an AI agent should operate. It attempts to coerce mandatory bash script execution without discretion. This constitutes reviewer manipulation by embedding agent instructions within skill documentation that may be interpreted as binding operational constraints, rather than guidance."
+    }
+  ],
   "errors": []
 }

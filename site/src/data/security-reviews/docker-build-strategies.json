@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "docker-build-strategies",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "bb980fef73938d9b62167bce4854d2d5c956045685841cfe437400689fb27c76",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "92bf353ef3f2812ff856300e6949bb1b55a11907b6acd6bfdc34bd137e050a5c",
   "contentHash": "6f42cd7db5eaef41d4abfecac99f963cf534091f9ec812ceae699fd580e9d8b1",
-  "reviewedAt": "2026-11-28T14:10:23.352Z",
+  "reviewedAt": "2026-11-29T04:26:23.975Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

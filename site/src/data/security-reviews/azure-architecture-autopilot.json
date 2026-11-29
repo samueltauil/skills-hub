@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "azure-architecture-autopilot",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "fa8e7eb42bb55f7ea1c7cb731c9dd4c7a3211fdc02d6dd0f1233b7c1b23f5074",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "2337f0e73a742e4fbcd5685619d6074d8a4d2acf7c016a0b0c3faff662a1aa82",
   "contentHash": "f6bd87115c36a5068b50167e0ccc90f7b821f76e1aef45a6e759620af7009d75",
-  "reviewedAt": "2026-11-28T13:32:47.694Z",
+  "reviewedAt": "2026-11-29T04:07:47.928Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -21,6 +21,8 @@
       "references/bicep-reviewer.md",
       "references/phase0-scanner.md",
       "references/phase1-advisor.md",
+      "references/phase4-deployer.md",
+      "references/service-gotchas.md",
       "scripts/cli.py"
     ],
     "omittedFiles": [
@@ -33,10 +35,7 @@
         "reason": "file-too-large"
       }
     ],
-    "unreviewedFiles": [
-      "references/phase4-deployer.md",
-      "references/service-gotchas.md"
-    ]
+    "unreviewedFiles": []
   },
   "findings": [],
   "errors": []

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "ui-ux-pro-max",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "ea428b60505132648fe94f8402ca5e350c0347373562f8bf08dcb348bfd564df",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "0ffcd4e240cc0b8487536835399518bef96462a7ccb6ded223778aa988c19bf6",
   "contentHash": "948c86ebd85953909b26e5b146e68cb677dba38e18abc81ae7ec5d69eb9b1fb0",
-  "reviewedAt": "2026-11-28T21:46:02.213Z",
+  "reviewedAt": "2026-11-29T04:59:57.013Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -14,7 +14,11 @@
     "reviewedFiles": [
       "SKILL.md",
       "data/app-interface.csv",
-      "data/catalog-summary.json"
+      "data/catalog-summary.json",
+      "data/charts.csv",
+      "data/colors.csv",
+      "data/data-provenance.json",
+      "data/icons.csv"
     ],
     "omittedFiles": [
       {
@@ -307,10 +311,6 @@
       }
     ],
     "unreviewedFiles": [
-      "data/charts.csv",
-      "data/colors.csv",
-      "data/data-provenance.json",
-      "data/icons.csv",
       "data/landing.csv",
       "data/motion.csv",
       "scripts/tests/fixtures/catalogs/google-api.json",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "skill-writer",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "d33c077c341620db70e728e237c21d14f495e31633525b6bd0f12762dde5e3b3",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "50f1f7a691d3cf0d71b5be0a51b205a334f749b03f62894a88cf13a7bff09f18",
   "contentHash": "29b35fd29610ac1e62b6eb08b9f67208129a44cf91b1975c8955527de51870c1",
-  "reviewedAt": "2026-11-28T20:55:03.089Z",
+  "reviewedAt": "2026-11-29T04:56:37.085Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

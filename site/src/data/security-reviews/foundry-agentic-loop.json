@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "foundry-agentic-loop",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "3ae882e37650be76641fb532c268116ca22d8da8f35efd2803e2121f2549344d",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "f1ae09bd9f7b3cb64426a99cb35d5ca0fb9908fb5926e9e7ec281f468c8cea32",
   "contentHash": "33e6d4a5b47fd0c716ab173c2e08d34f5b308542ba912d1e160f47785c952c8c",
-  "reviewedAt": "2026-11-28T15:45:19.497Z",
+  "reviewedAt": "2026-11-29T04:34:15.251Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

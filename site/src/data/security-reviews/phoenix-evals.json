@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "phoenix-evals",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "59490d6e2be107221a67dcd45ff90812fcda467791515a3d92fb478517abd4ea",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "ed86acc642bb2d008f4885d1c5570804cd409c6b446c268985209e9f5c381196",
   "contentHash": "c2ca8097f9ca02dcf7ea7b2a631358f049e9e156800254fc44af0aa26eac1fcd",
-  "reviewedAt": "2026-11-28T19:17:55.520Z",
+  "reviewedAt": "2026-11-29T04:48:38.785Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "azure-app-onboard",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "bf6d7c174271ae2d13a41e9da1b5147b5d85491ad7984745e53e95f6e8d38df8",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "2ec38c6791a325b174b3dffd7b3eecee858b32a25d510d546731c3be8b76929f",
   "contentHash": "a418213bb3c829ad74093c33ba19101d07f46f36b5f2709ee58e3026b0147596",
-  "reviewedAt": "2026-11-28T13:37:39.028Z",
+  "reviewedAt": "2026-11-29T04:07:40.133Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -39,7 +39,11 @@
       "prepare/references/service-mapping.md",
       "prepare/references/sku-matrix.md",
       "prepare/references/sku-quota-validation.md",
-      "prepare/references/subagent-pricing.md"
+      "prepare/references/subagent-pricing.md",
+      "prepare/references/subagent-quota.md",
+      "prepare/references/validation-rubric.md",
+      "references/approval-gates.md",
+      "references/azd-template-routing.md"
     ],
     "omittedFiles": [
       {
@@ -187,12 +191,7 @@
         "reason": "file-limit"
       }
     ],
-    "unreviewedFiles": [
-      "prepare/references/subagent-quota.md",
-      "prepare/references/validation-rubric.md",
-      "references/approval-gates.md",
-      "references/azd-template-routing.md"
-    ]
+    "unreviewedFiles": []
   },
   "findings": [],
   "errors": []

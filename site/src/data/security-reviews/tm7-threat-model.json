@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "tm7-threat-model",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "b3f177527a58b01329dc9410e2643da3f87026e78d5b499f27a070bc3ec67dcb",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "d58dd08ab1dbe1ee89112b6cec6bf93ac03111eee3259fb37c19d15f09911529",
   "contentHash": "bd4a0b398950ea55fff335b70658d1565b419ca19a32610ca5019c52e195805d",
-  "reviewedAt": "2026-11-28T21:35:11.756Z",
+  "reviewedAt": "2026-11-29T04:57:47.426Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

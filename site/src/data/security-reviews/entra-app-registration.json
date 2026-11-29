@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "entra-app-registration",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "39e1d6c98cb6ee45bff86fa23ba1a01bfc5b295c2a4e434eb6c23ace8305073d",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "4a93a9df14f75884697c4d59db7f365d44de625d0f944ea9623b039c5df8a9c0",
   "contentHash": "087e790cb192e61323fd8816d4c6906d6823edd06f25c7af6018c8ac41faaf40",
-  "reviewedAt": "2026-11-28T14:19:15.830Z",
+  "reviewedAt": "2026-11-29T04:32:14.758Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

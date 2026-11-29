@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "excalidraw-diagram-generator",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "8529497ec8f341273c89999eca2862082d92a20b30fcc26f6aa31030361d2426",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "76b8fb8a7db3eed830c6c9335a9998e77ea50bdb7b6655cdf6b06532da1d76bb",
   "contentHash": "e8036086b61a483578f69026c173e665eb912e2e2cb14334ef33f2c36881f50c",
-  "reviewedAt": "2026-11-28T14:19:26.929Z",
+  "reviewedAt": "2026-11-29T04:33:32.266Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -56,6 +56,16 @@
     ],
     "unreviewedFiles": []
   },
-  "findings": [],
+  "findings": [
+    {
+      "category": "supply-chain",
+      "severity": "high",
+      "path": "scripts/add-icon-to-diagram.py",
+      "startLine": 158,
+      "endLine": 177,
+      "quote": "def load_icon(icon_name: str, library_path: Path) -> List[Dict[str, Any]]:\n    \"\"\"\n    Load icon elements from library.\n    \n    Args:\n        icon_name: Name of the icon (e.g., \"EC2\", \"VPC\")\n        library_path: Path to the icon library directory\n    \n    Returns:\n        List of icon elements\n    \"\"\"\n    icon_file = library_path / \"icons\" / f\"{icon_name}.json\"\n    \n    if not icon_file.exists():\n        raise FileNotFoundError(f\"Icon file not found: {icon_file}\")\n    \n    with open(icon_file, 'r', encoding='utf-8') as f:\n        icon_data = json.load(f)\n    \n    return icon_data.get('elements', [])",
+      "explanation": "Path traversal vulnerability: The icon_name parameter is not validated and is directly interpolated into the file path. An attacker can pass icon_name values like '../../../etc/passwd' or '../../reference.md' to read arbitrary files from the system. The existence check with icon_file.exists() does not prevent traversal; it only validates the final resolved path. The function should sanitize icon_name to reject path traversal sequences such as '..' and '/', or validate that the resolved path is within the expected icons directory using resolve() and startswith()."
+    }
+  ],
   "errors": []
 }

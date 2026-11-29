@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "batch-files",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "42700a2b4d29833c9d816c8e0829e386ffa7ab11f061b43d640fe48b620fa5cd",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "ba3919c8aae5e4e95ebd812d473f16968a826bac96317df9701d02393dde6ecb",
   "contentHash": "5d720357375496c283eede4a734aaced8a4cb2493763b1421265db105440bf6f",
-  "reviewedAt": "2026-11-28T13:36:38.816Z",
+  "reviewedAt": "2026-11-29T04:14:18.165Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

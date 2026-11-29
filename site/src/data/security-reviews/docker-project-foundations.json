@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "docker-project-foundations",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "f6ace14a40ee2c10a5a0bbbb283949acc20aceaa6deba39e4f8343b32160bb8e",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "f2c44e230376cd7c17cf028d8b5d830949338f006bd1002d3e089cc163fd18ea",
   "contentHash": "d8c8a35e9e5eea16d2c428b44e86fccf6610b3dd3456bb544bb5487b2bebe8cc",
-  "reviewedAt": "2026-11-28T14:10:55.382Z",
+  "reviewedAt": "2026-11-29T04:28:17.287Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

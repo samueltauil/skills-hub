@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "elasticsearch-esql",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "f213f5ddc70a67afd046d6fb333cacf3d3cb511368107445e65a4b1a0c8aeb37",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "93626da6359a9d1c00cae9118bfe222359e5fa42ffc9ef706f977be110e68a98",
   "contentHash": "55f853c10d50b764c981d4893c5fcf52d2218ed192b88bbeb46e97f4998b47a7",
-  "reviewedAt": "2026-11-28T14:16:18.188Z",
+  "reviewedAt": "2026-11-29T04:29:46.194Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

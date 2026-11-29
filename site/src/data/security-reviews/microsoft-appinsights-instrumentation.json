@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "microsoft-appinsights-instrumentation",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "04a0a658a5d0ced28b8389a570ccd42b9e83583e8cfac85b36a721126796bf88",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "74fffd3fb62e6d855e30b1ba027930222fadfeb2abd15c0902cbb52f5da38fbe",
   "contentHash": "381519c04efe899894be897d0a25277f24fae7ea9537a9545ded8459d12d7e9d",
-  "reviewedAt": "2026-11-28T18:23:53.240Z",
+  "reviewedAt": "2026-11-29T04:44:41.165Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

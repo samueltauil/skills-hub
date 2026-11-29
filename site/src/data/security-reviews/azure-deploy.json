@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "azure-deploy",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "91a0faa9f455022bb8cb3222f9ba8a727244a06755b795ea0816714e4a67d396",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "076d72bb623998eb8ea28767497f6dd411c5cb796e4ae1edb96937a9fe343f3c",
   "contentHash": "cb2beb203b4774c581bf8e30126d9918322e21cf8d0419d18b282b89137dc8d9",
-  "reviewedAt": "2026-11-28T13:32:52.572Z",
+  "reviewedAt": "2026-11-29T04:10:40.520Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

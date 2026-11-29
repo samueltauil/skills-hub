@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "azure-enterprise-infra-planner",
-  "revision": "fb330b0dca7042db9e26415893d94ecdea7e5677",
-  "bundleHash": "da26dd15ffd89ff4473c47444eb53f803b059b151eaf3e1ac8e39e12a543ca93",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "8f4951d6fa0924731066a08e51851c37d46f9ba7401758df29042d455b2531bb",
   "contentHash": "d15db510b82defe46b2b8e8d2133fc9e4b16851cf7e2ce3800fd6148837a1cfe",
-  "reviewedAt": "2026-11-28T13:32:43.591Z",
+  "reviewedAt": "2026-11-29T04:11:21.016Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

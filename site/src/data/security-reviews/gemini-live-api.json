@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "gemini-live-api",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "e25a8777d31dc00f7757824e5644746137364fd9b3cc20e4a38159c5b8e3b771",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "917f5ce85a188845068683b810f28f5fa044b9936f5444559f397b6302fa1e6f",
   "contentHash": "1eb986c2fff6512513428308ee6cb8a8c93bf286b51a9f2e12989c96e3ecba6c",
-  "reviewedAt": "2026-11-28T15:56:19.975Z",
+  "reviewedAt": "2026-11-29T04:36:18.838Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "react-native-skills",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "c4bd75a05137df1a82d556ffc8e5e80b461ce2504e0d0bcb88bfe93a04a5b24f",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "96010e26c8a9f4da5132240e24fdce32df125c94dacf9c2776c21680952f34df",
   "contentHash": "5098bc6dccf9251407bf30b6724caf92507a18b54d6a7e795cf83991d0d0fd28",
-  "reviewedAt": "2026-11-28T20:06:55.267Z",
+  "reviewedAt": "2026-11-29T04:50:35.339Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

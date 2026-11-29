@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "litert-google-tensor",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "007dac42981f1aeb42681f61940eec4dc6052219f55a40d2616e38ba2b903577",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "a83b311e04a9c13ec549d07298969d01af0b0c24e1c41f25ac972be390ed1b7c",
   "contentHash": "e8ecbc5e81017451049379c2eef7e6d4b19c15fb1b5731a516c7d0c663a002f5",
-  "reviewedAt": "2026-11-28T18:04:53.520Z",
+  "reviewedAt": "2026-11-29T04:46:34.657Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,

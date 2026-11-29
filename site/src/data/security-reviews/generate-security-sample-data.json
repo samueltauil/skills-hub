@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "generate-security-sample-data",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "7149147ca00027fb99da19b38f00c07fd9d48721af4b0a072169a6a31ff5b456",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "8db5eb950e46566867e1077d19f120790a2e01f9c996dc41183367b95f25c8f0",
   "contentHash": "bdb461b570a096c3d5222340daeb9f7b6b32f1524ea51c0c7377e577368b2605",
-  "reviewedAt": "2026-11-28T15:58:52.879Z",
+  "reviewedAt": "2026-11-29T04:35:28.517Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -26,6 +26,25 @@
     ],
     "unreviewedFiles": []
   },
-  "findings": [],
+  "findings": [
+    {
+      "category": "unsafe-execution",
+      "severity": "high",
+      "path": "scripts/es-client.js",
+      "startLine": 44,
+      "endLine": 46,
+      "quote": "  if (insecure) {\n    config.tls = { rejectUnauthorized: false };\n  }",
+      "explanation": "The Elasticsearch client disables TLS certificate validation when ELASTICSEARCH_INSECURE=true is set. This allows man-in-the-middle attacks by accepting any TLS certificate, including self-signed or forged ones. While labeled as 'insecure', the environment variable can be set by users or deployment scripts, exposing the connection to network interception. This is not a testing utility but production-capable code that processes credentials and sensitive security data."
+    },
+    {
+      "category": "unsafe-execution",
+      "severity": "high",
+      "path": "scripts/kibana-client.js",
+      "startLine": 105,
+      "endLine": 107,
+      "quote": "  if (config.insecure) {\n    process.env.NODE_TLS_REJECT_UNAUTHORIZED = \"0\";\n  }",
+      "explanation": "The Kibana HTTP client disables TLS certificate validation process-wide by setting NODE_TLS_REJECT_UNAUTHORIZED to '0' when KIBANA_INSECURE=true. This permanently disables certificate verification for all subsequent fetch() calls in the Node.js process, creating a system-wide vulnerability to man-in-the-middle attacks. The environment variable can be externally configured, and the global process environment modification persists beyond this single connection, affecting all network communication in the skill."
+    }
+  ],
   "errors": []
 }

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "skillId": "stripe-best-practices",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "9eb65d2d088724970ff5800ecfc16744ecdf06cb5d2ca3980f15c36283d3c2a9",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "e6f8ac7dbc20db110d318fa93f6d842f1c9d6727f287e69c5eb4657fa9e39655",
   "contentHash": "e7fe5b6c206bbbb7b32c0a356e002b7f36be42bf6982939d927fac8da5c2a6dd",
-  "reviewedAt": "2026-11-28T21:10:11.049Z",
+  "reviewedAt": "2026-11-29T04:56:40.938Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
-  "status": "incomplete",
+  "status": "complete-no-findings",
   "coverage": {
     "scope": "catalog-files-only",
     "reviewedFiles": [
@@ -17,12 +17,11 @@
       "references/connect.md",
       "references/payments.md",
       "references/security.md",
-      "references/tax.md"
+      "references/tax.md",
+      "references/treasury.md"
     ],
     "omittedFiles": [],
-    "unreviewedFiles": [
-      "references/treasury.md"
-    ]
+    "unreviewedFiles": []
   },
   "findings": [],
   "errors": []

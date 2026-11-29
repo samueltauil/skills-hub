@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "skillId": "mcp-builder",
-  "revision": "604d8c7ab66e2117b860e7b025dedb7d8bb0caf0",
-  "bundleHash": "7cbeedebb192cfc587670793381fe798126497f7981eaa1040257e6c11c9b8c0",
+  "revision": "86c2f594a1d7ce0282b872a29ea39030a9d4d84e",
+  "bundleHash": "cab6466f8e92ac37f0e874ebb2d68de026603091a0cec5fe1a89502993ff8a16",
   "contentHash": "d7fc65b0b2e134ae0eabf4b7480f50a246c581309f220d1cbb87dfe90600b2f0",
-  "reviewedAt": "2026-11-28T18:16:55.366Z",
+  "reviewedAt": "2026-11-29T04:44:53.964Z",
   "model": "copilot/gpt-5.1-codex-mini",
   "rubricVersion": "1.0.0",
   "fixture": null,
@@ -12,6 +12,11 @@
   "coverage": {
     "scope": "catalog-files-only",
     "reviewedFiles": [
+      "scripts/connections.py",
+      "scripts/evaluation.py"
+    ],
+    "omittedFiles": [],
+    "unreviewedFiles": [
       "LICENSE.txt",
       "SKILL.md",
       "reference/evaluation.md",
@@ -19,15 +24,20 @@
       "reference/node_mcp_server.md",
       "reference/node_mcp_server_v2.md",
       "reference/python_mcp_server.md",
-      "scripts/connections.py",
-      "scripts/evaluation.py"
-    ],
-    "omittedFiles": [],
-    "unreviewedFiles": [
       "scripts/example_evaluation.xml",
       "scripts/requirements.txt"
     ]
   },
-  "findings": [],
+  "findings": [
+    {
+      "category": "other",
+      "severity": "medium",
+      "path": "scripts/evaluation.py",
+      "startLine": 115,
+      "endLine": 120,
+      "quote": "        try:\n            tool_result = await connection.call_tool(tool_name, tool_input)\n            tool_response = json.dumps(tool_result) if isinstance(tool_result, (dict, list)) else str(tool_result)\n        except Exception as e:\n            tool_response = f\"Error executing tool {tool_name}: {str(e)}\\n\"\n            tool_response += traceback.format_exc()",
+      "explanation": "The exception handler captures and includes the full Python traceback when a tool execution fails. This traceback is then sent to Claude as part of tool result messages in the agent loop. Full tracebacks can expose sensitive information including environment variables from stack frames, file paths revealing system structure, API error responses containing credentials, or internal system details. Consider filtering the traceback to only include essential error information without exposing the full stack context."
+    }
+  ],
   "errors": []
 }
