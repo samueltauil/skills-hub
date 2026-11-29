@@ -18,12 +18,12 @@
 
 - **Browse by Category** — Skills organized into 12 categories (Testing, DevOps, Documentation, etc.)
 - **Search & Filters** — Search by name, description, tag or source, then narrow by category or source. Filtered views are reflected in the URL so you can share them
-- **Skills Dashboard** — [Explore catalog totals, category/source distributions, and AI review coverage](https://skillshub.space/dashboard/). Counts come from the catalog and validated published reports, not activity estimates or security certifications
+- **Skills Dashboard** — [Find and compare skills for your task](https://skillshub.space/dashboard/). Build a shortlist by category, license, complexity, source, bundle footprint, and review state; compare up to three skills side by side. Counts come from the catalog and validated published reports, not popularity estimates or safety scores
 - **Agent Plugins** — Every publishable skill is packaged as an [Agent Plugin](https://agent-plugins.org) and listed in a plugin marketplace you can add to GitHub Copilot CLI or VS Code
 - **One-Click Install** — Copy commands to add skills to your project
 - **CLI Extension** — Install skills directly from the terminal with `gh skills-hub`
 - **Security Reviews** — Evidence-validated Agentic Workflow reviews with explicit findings, coverage gaps, and out-of-date states
-- **Skill Details** — See what each skill does, its triggers, and example usage
+- **Usage Examples** — Every skill page includes an illustrative use case and copyable prompt to help judge task fit before installing. Examples are not executed demonstrations or guarantees that a skill will activate
 
 ## Browse Skills
 
@@ -44,6 +44,8 @@ Skills are synced weekly from official upstream repositories (git submodules und
 Only skills under redistributable licenses (MIT, Apache-2.0, BSD, ISC, CC-BY-4.0) are published; skills with proprietary or unrecognized license files are skipped. When two sources publish a skill with the same name, the later source's ID is prefixed with its author (e.g. `anthropic-webapp-testing`).
 
 To add a source: `git submodule add <repo-url> sources/<name>`, then add an entry to `SOURCES` in [`scripts/aggregate-skills.js`](scripts/aggregate-skills.js) with the skill directory `paths` (`*` matches one directory level) and the repository's default license.
+
+When adding or changing a skill, maintain its site-local scenario and prompt in [`site/src/data/usage-example-overrides.js`](site/src/data/usage-example-overrides.js). Ground examples in the skill's actual scope and prerequisites; do not modify upstream skill instructions. The usage-example tests require an authored example for every catalog ID.
 
 ### Categories
 

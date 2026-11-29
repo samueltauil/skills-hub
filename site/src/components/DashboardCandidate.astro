@@ -1,0 +1,59 @@
+---
+import { formatFootprint } from '../data/dashboard-selection.js';
+import { getCategory } from '../data/categories';
+const { entry, comparison = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const href = `${base}skills/${encodeURIComponent(entry.id)}/`;
+---
+<article class="candidate" data-candidate={entry.id}>
+  <div class="candidate-top">
+    <span data-field="category">{getCategory(entry.category).name}</span>
+    <button type="button" data-compare={entry.id} aria-pressed={comparison ? 'true' : 'false'} aria-label={`${comparison ? 'Remove' : 'Compare'} ${entry.name}`} hidden>
+      {comparison ? 'Remove' : '+ Compare'}
+    </button>
+  </div>
+  <h3><a data-link="detail" href={href} data-field="name">{entry.name}</a></h3>
+  <p class="candidate-description" data-field="description">{entry.description}</p>
+  <p class="candidate-source">From <a data-link="source" href={`${base}skills/?${new URLSearchParams({ source: entry.source })}`} data-field="source">{entry.source === 'unknown' ? 'Not specified' : entry.source}</a></p>
+  <dl class="candidate-facts">
+    <div><dt>Bundle footprint</dt><dd data-field="footprint">{entry.fileCount === null ? 'Files not specified' : `${entry.fileCount} ${entry.fileCount === 1 ? 'file' : 'files'}`} · {formatFootprint(entry.byteCount)}</dd></div>
+    <div><dt>Script files</dt><dd data-field="scripts">{entry.scriptCount ?? 'Not specified'}</dd></div>
+    <div><dt>Complexity label</dt><dd data-field="complexity">{entry.complexity}</dd></div>
+    <div><dt>License</dt><dd data-field="license">{entry.license}</dd></div>
+  </dl>
+  <div class="candidate-review" data-state={entry.reviewStatus}>
+    <p data-field="reviewLabel">{entry.reviewLabel}</p>
+    <p class="review-context" data-field="reviewCoverage">{entry.reviewCoverage}</p>
+    <p class="review-context compare-context" data-field="reviewMessage">{entry.reviewMessage}</p>
+  </div>
+  <div class="candidate-actions">
+    <a data-link="detail" href={href}>Inspect skill <span aria-hidden="true">↗</span></a>
+    <a data-link="example" href={`${href}#usage-example`}>Usage example</a>
+  </div>
+</article>
+
+<style>
+  .candidate { background: var(--color-bg); border: 1px solid var(--color-border); border-radius: 12px; padding: 1.1rem; display: flex; flex-direction: column; min-width: 0; height: 100%; }
+  .candidate-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .9rem; }
+  .candidate-top > span { font-size: .7rem; color: var(--color-text-secondary); }
+  button { flex-shrink: 0; border: 1px solid var(--color-border); border-radius: 6px; padding: .35rem .5rem; background: var(--color-bg-secondary); color: var(--color-text); font: inherit; font-size: .7rem; cursor: pointer; }
+  button[aria-pressed="true"] { border-color: var(--color-accent); color: var(--color-accent); }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  h3 { font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; margin-bottom: .6rem; }
+  h3 a { color: var(--color-text); }
+  .candidate-description { font-size: .8125rem; line-height: 1.65; color: var(--color-text-secondary); margin-bottom: .85rem; overflow-wrap: anywhere; }
+  .candidate-source { font-size: .7rem; color: var(--color-text-secondary); overflow-wrap: anywhere; margin-top: auto; margin-bottom: 1rem; }
+  .candidate-facts { display: grid; grid-template-columns: 1.4fr 1fr; gap: .7rem .8rem; padding-top: .85rem; border-top: 1px solid var(--color-border); }
+  dt { color: var(--color-text-secondary); font-size: .65rem; margin-bottom: .2rem; }
+  dd { font-size: .75rem; margin: 0; overflow-wrap: anywhere; }
+  .candidate-review { border-left: 2px solid var(--color-border); padding-left: .6rem; margin: 1rem 0; font-size: .7rem; }
+  .candidate-review[data-state="complete-no-findings"] { border-color: #58a6ff; }
+  .candidate-review[data-state="complete-with-findings"] { border-color: #bc8cff; }
+  .candidate-review[data-state="stale"], .candidate-review[data-state="incomplete"] { border-color: #d29922; }
+  .candidate-review[data-state="error"] { border-color: #f85149; }
+  .review-context { color: var(--color-text-secondary); margin-top: .2rem; }
+  .compare-context { display: none; }
+  :global(#comparison-list) .compare-context { display: block; }
+  .candidate-actions { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; border-top: 1px solid var(--color-border); padding-top: .8rem; font-size: .75rem; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+</style>

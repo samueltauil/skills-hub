@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-import { aggregateDashboard } from '../src/data/dashboard.js';
+import { aggregateDashboard, buildDecisionCatalog } from '../src/data/dashboard.js';
+import { selectCandidates, formatFootprint } from '../src/data/dashboard-selection.js';
 import config from '../astro.config.mjs';
 
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
@@ -65,4 +66,39 @@ test('dashboard is linked in shared navigation and SEO discovery with its own me
   for (const path of ['llms.txt', 'llms-full.txt']) {
     assert.ok(read(`../dist/${path}`).includes(`[Skills dashboard](<${canonical}>)`), path);
   }
+});
+
+test('decision workspace renders real candidates, task drilldowns and a safe compact client index', () => {
+  const entries = buildDecisionCatalog(skills, reports);
+  const payload = html.match(/<script type="application\/json" id="decision-data"[^>]*>(.*?)<\/script>/s)?.[1];
+  assert.ok(payload, 'decision index is included');
+  const parsed = JSON.parse(payload);
+  assert.deepEqual(parsed.entries, entries);
+  assert.equal(parsed.base, base);
+  assert.ok(parsed.entries.every(entry => !Object.hasOwn(entry, 'files') && !Object.hasOwn(entry, 'licenseNotice')), 'does not ship file contents or license notices');
+  const candidates = html.match(/<div id="candidate-list"[^>]*>(.*?)<p id="candidate-empty"/s)?.[1];
+  assert.ok(candidates);
+  assert.equal((candidates.match(/<article /g) || []).length, Math.min(6, entries.length));
+  const escape = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  for (const entry of selectCandidates(entries).slice(0, 6)) {
+    assert.ok(candidates.includes(`data-candidate="${escape(entry.id)}"`));
+    assert.ok(candidates.includes(`href="${base}skills/${encodeURIComponent(entry.id)}/#usage-example"`));
+    assert.ok(candidates.includes(escape(formatFootprint(entry.byteCount))));
+    assert.ok(candidates.includes(escape(entry.license)));
+    assert.ok(candidates.includes(escape(entry.complexity)));
+    assert.ok(candidates.includes(escape(entry.reviewLabel)));
+  }
+  for (const id of ['testing', 'documentation', 'frontend-ui', 'devops-cicd', 'api-backend', 'code-quality']) {
+    if (data.categories.some(row => row.id === id)) {
+      assert.ok(html.includes(`data-task="${id}"`));
+      assert.ok(html.includes(`href="${base}skills/?category=${id}"`), 'task works without JavaScript');
+    }
+  }
+  assert.match(html, /id="decision-filters" hidden aria-label="Find skills for your task"/);
+  assert.match(html, /id="candidate-count" role="status"/);
+  assert.match(html, /id="comparison-status" role="status"/);
+  assert.match(html, /id="reset-candidates"/);
+  assert.match(html, /id="candidate-empty" hidden/);
+  assert.match(html, /Ordered by fewest bundled files, then name/);
+  assert.match(html, /<noscript>/);
 });

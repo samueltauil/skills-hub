@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import SecurityReview from '../../components/SecurityReview.astro';
+import UsageExample from '../../components/UsageExample.astro';
 import CategoryLogo from '../../components/CategoryLogo.astro';
 import skillsData from '../../data/skills.json';
 import { categoryMeta } from '../../data/categories';
@@ -203,6 +204,7 @@ const allFilesJson = JSON.stringify(skill.files.map(f => ({
       <div class="skill-content">
         <div class="main-content">
           <SecurityReview skill={skill} />
+          <UsageExample skill={skill} />
 
           <!-- Installation Section -->
           <section class="content-section installation-section">

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { aggregateDashboard } from '../site/src/data/dashboard.js';
+import { aggregateDashboard, buildDecisionCatalog } from '../site/src/data/dashboard.js';
+import { selectCandidates, toggleComparison, formatFootprint, focusComparisonFallback } from '../site/src/data/dashboard-selection.js';
 import { collectSkill, errorReport, validateResponse } from './skill-review.js';
 
 function skill(id, metadata = {}) {
@@ -70,6 +71,104 @@ test('validates all report states and counts only complete, current reviews towa
   assert.equal(data.completePercentage, 2 / 7 * 100);
   assert.equal(Object.values(data.reviews).reduce((a, b) => a + b, 0), 7);
   assert.deepEqual(reports, before);
+  const decisions = buildDecisionCatalog(skills, reports);
+  assert.deepEqual(decisions.map(entry => entry.reviewStatus), [
+    'complete-no-findings', 'complete-with-findings', 'incomplete', 'stale', 'error', 'invalid', 'not-reviewed',
+  ]);
+  for (const entry of decisions) {
+    assert.equal(selectCandidates(decisions, { reviewStatus: entry.reviewStatus }).length, 1);
+  }
+});
+
+test('decision index exposes real UTF-8 footprint and keeps absent metadata unknown', () => {
+  const input = [
+    skill('known', {
+      description: 'Find café tests', tags: ['playwright'], source: { repoName: 'org/tests' },
+      files: [{ path: 'SKILL.md', content: 'café' }, { path: 'scripts/check.PS1', content: 'ok' }],
+    }),
+    { id: 'missing', name: 'Missing' },
+    skill('missing-content', { files: [{ path: 'SKILL.md' }] }),
+    skill('empty', { files: [] }),
+  ];
+  const before = structuredClone(input);
+  const [known, missing, partial, empty] = buildDecisionCatalog(input);
+  assert.equal(known.byteCount, 7);
+  assert.equal(known.fileCount, 2);
+  assert.equal(known.scriptCount, 1);
+  assert.match(known.search, /playwright/);
+  assert.equal(known.source, 'org/tests');
+  assert.equal(missing.source, 'unknown');
+  assert.equal(missing.license, 'Not specified');
+  assert.equal(missing.complexity, 'Not specified');
+  assert.equal(missing.category, 'general');
+  assert.equal(missing.fileCount, null);
+  assert.equal(missing.byteCount, null);
+  assert.equal(missing.scriptCount, null);
+  assert.equal(partial.byteCount, null);
+  assert.equal(empty.fileCount, 0);
+  assert.equal(empty.byteCount, 0);
+  assert.equal(formatFootprint(null), 'Size not specified');
+  assert.equal(formatFootprint(1536), '1.5 KiB');
+  assert.deepEqual(input, before);
+});
+
+test('candidate interactions combine filters, surface no matches and reset without losing comparison', () => {
+  const entries = buildDecisionCatalog([
+    skill('zeta', { description: 'Browser testing', tags: ['playwright'], category: 'testing', license: 'MIT', complexity: 'beginner', source: { repoName: 'org/tests' } }),
+    skill('alpha', { description: 'Browser testing', category: 'testing', license: 'Apache-2.0', files: [{ path: 'SKILL.md', content: 'A' }, { path: 'a.py', content: '' }] }),
+    skill('beta', { description: 'Build documentation', category: 'documentation', license: 'MIT' }),
+  ]);
+  let selected = toggleComparison([], 'alpha');
+  const all = selectCandidates(entries);
+  assert.deepEqual(all.map(entry => entry.id), ['beta', 'zeta', 'alpha']);
+  const filters = { q: ' BROWSER  Playwright ', category: 'testing', license: 'MIT', complexity: 'beginner', source: 'org/tests', footprint: 'single', reviewStatus: 'not-reviewed' };
+  assert.deepEqual(selectCandidates(entries, filters).map(entry => entry.id), ['zeta']);
+  assert.deepEqual(selectCandidates(entries, { ...filters, license: 'Apache-2.0' }), []);
+  assert.deepEqual(selectCandidates(entries, { q: 'no-such-task' }), []);
+  assert.deepEqual(selectCandidates(entries, {}), all, 'clearing the filters restores the initial shortlist');
+  assert.deepEqual(selected, ['alpha'], 'comparison survives filtering and reset');
+  selected = toggleComparison(selected, 'zeta');
+  selected = toggleComparison(selected, 'beta');
+  assert.deepEqual(toggleComparison(selected, 'fourth'), selected, 'the comparison is bounded to three');
+  assert.deepEqual(toggleComparison(selected, 'zeta'), ['alpha', 'beta'], 'remove frees a slot');
+  assert.deepEqual(entries.map(entry => entry.id), ['zeta', 'alpha', 'beta'], 'sorting does not mutate the catalog');
+});
+
+test('footprint sorting is deterministic with ties, unknown values and alternate sorts', () => {
+  const entries = buildDecisionCatalog([
+    { id: 'a-unknown', name: 'A unknown' },
+    skill('z-single', { files: [{ path: 'SKILL.md', content: 'A' }] }),
+    skill('a-single', { files: [{ path: 'SKILL.md', content: 'ABC' }] }),
+    skill('b-six', { files: Array.from({ length: 6 }, (_, i) => ({ path: `${i}.md`, content: '' })) }),
+  ]);
+  assert.deepEqual(selectCandidates(entries).map(entry => entry.id), ['a-single', 'z-single', 'b-six', 'a-unknown']);
+  assert.deepEqual(selectCandidates(entries, { sort: 'bytes' }).map(entry => entry.id), ['b-six', 'z-single', 'a-single', 'a-unknown']);
+  assert.deepEqual(selectCandidates(entries, { sort: 'name' }).map(entry => entry.id), ['a-unknown', 'a-single', 'b-six', 'z-single']);
+  assert.deepEqual(selectCandidates(entries, { footprint: 'small' }).map(entry => entry.id), ['a-single', 'z-single']);
+  assert.deepEqual(selectCandidates(entries, { footprint: 'large' }).map(entry => entry.id), ['b-six']);
+  assert.deepEqual(selectCandidates([], { q: 'anything' }), []);
+});
+
+test('removing a bookmarked comparison outside the shortlist restores visible focus, including with no matches', () => {
+  let focused = '';
+  const control = (id, options = {}) => ({
+    hidden: false, disabled: false, ...options,
+    focus() { focused = id; },
+  });
+  const search = control('search');
+  const candidate = control('first visible candidate');
+  const hiddenReset = control('hidden reset', { hidden: true });
+  // The last comparison was restored from the URL, not from one of the six shown cards.
+  focusComparisonFallback([null, undefined, candidate], search);
+  assert.equal(focused, 'first visible candidate');
+  focusComparisonFallback([null, undefined, hiddenReset], search);
+  assert.equal(focused, 'search', 'a no-match view never sends focus to hidden controls');
+  const disabled = control('disabled candidate', { disabled: true });
+  focusComparisonFallback([disabled], search);
+  assert.equal(focused, 'search');
+  const remaining = control('remaining comparison');
+  focusComparisonFallback([remaining, candidate], search);
+  assert.equal(focused, 'remaining comparison');
 });
 
 test('report validation catches forged evidence and unfinished file coverage', t => {

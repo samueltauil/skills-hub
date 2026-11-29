@@ -1,8 +1,52 @@
-import { getSecurityReview } from './security-reviews.js';
+import { getSecurityReview, summarizeSecurityReview } from './security-reviews.js';
+
+export const reviewLabels = {
+  'complete-no-findings': ['Complete · no findings observed', 'Current files reviewed; no concerns reported.'],
+  'complete-with-findings': ['Complete · findings to assess', 'Current files reviewed; inspect the reported concerns.'],
+  incomplete: ['Incomplete', 'Review or file coverage is unfinished.'],
+  stale: ['Out of date', 'Catalog content changed since the review.'],
+  error: ['Failed', 'The review could not finish because of an error.'],
+  invalid: ['Report unavailable', 'Published data did not pass report validation.'],
+  'not-reviewed': ['Not reviewed', 'No published report for this skill.'],
+};
+
+/**
+ * A compact decision index, not file contents or an inferred recommendation score.
+ * Unknown footprints stay unknown, rather than sorting as zero-cost bundles.
+ * @param {DashboardSkill[]} skills
+ * @param {Record<string, unknown>} [reports]
+ */
+export function buildDecisionCatalog(skills, reports = {}) {
+  return skills.map(skill => {
+    const review = getSecurityReview(Object.hasOwn(reports, skill.id) ? reports[skill.id] : undefined, skill);
+    const summary = summarizeSecurityReview(review);
+    const files = Array.isArray(skill.files) ? skill.files : null;
+    const description = skill.description || skill.shortDescription || 'No description provided.';
+    return {
+      id: skill.id,
+      name: skill.name || skill.id,
+      description: description.length > 240 ? `${description.slice(0, 237).trimEnd()}…` : description,
+      search: [skill.name, skill.id, description, ...(skill.tags || [])].filter(Boolean).join(' ').toLowerCase(),
+      category: skill.category || 'general',
+      source: skill.source?.repoName || 'unknown',
+      license: skill.license || 'Not specified',
+      complexity: skill.complexity || 'Not specified',
+      fileCount: files?.length ?? null,
+      byteCount: files && files.every(file => typeof file.content === 'string')
+        ? files.reduce((total, file) => total + new TextEncoder().encode(file.content).length, 0) : null,
+      scriptCount: files ? files.filter(file => /\.(?:sh|bash|ps1|py|js|mjs|cjs|ts|bat|cmd)$/i.test(file.path)).length : null,
+      reviewStatus: review.status,
+      reviewLabel: reviewLabels[review.status][0],
+      reviewCoverage: summary.coverage,
+      reviewMessage: review.message,
+    };
+  });
+}
 
 /**
  * @typedef {import('./security-reviews.js').ReviewSkill & {
- * category?: string, license?: string, complexity?: string
+ * category?: string, license?: string, complexity?: string,
+ * description?: string, shortDescription?: string, tags?: string[]
  * }} DashboardSkill
  */
 

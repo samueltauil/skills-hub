@@ -1,0 +1,67 @@
+---
+import { getUsageExample } from '../data/usage-examples.js';
+
+interface Props {
+  skill: { id: string; description: string };
+}
+
+const { skill } = Astro.props;
+const example = getUsageExample(skill);
+---
+
+<section id="usage-example" class="usage-example" aria-labelledby="usage-example-heading" data-example-origin={example.origin}>
+  <h2 id="usage-example-heading"><a href="#usage-example">Usage example</a></h2>
+  <p class="usage-scenario">{example.scenario}</p>
+  <div class="prompt-heading">
+    <h3 id="usage-prompt-label">Try a prompt like this</h3>
+    <button type="button" class="btn btn-secondary btn-sm" data-copy-usage aria-describedby="usage-copy-status" hidden>Copy prompt</button>
+  </div>
+  <p id="usage-prompt" class="usage-prompt" aria-labelledby="usage-prompt-label" tabindex="0">{example.prompt}</p>
+  <p id="usage-copy-status" class="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+  <p class="usage-note">Illustrative request, not an executed example or a guarantee of activation or results. Adapt it to your task after reviewing the skill’s instructions, prerequisites, and security review. Tool access and permissions depend on your setup.</p>
+</section>
+
+<script>
+  import { copyUsagePrompt } from './usage-example-copy.js';
+
+  const section = document.getElementById('usage-example');
+  const button = section?.querySelector<HTMLButtonElement>('[data-copy-usage]');
+  const prompt = section?.querySelector<HTMLElement>('#usage-prompt');
+  const status = section?.querySelector<HTMLElement>('#usage-copy-status');
+  if (button && prompt && status) {
+    button.hidden = false;
+    button.addEventListener('click', () => copyUsagePrompt(button, prompt, status));
+  }
+</script>
+
+<style>
+  .usage-example {
+    min-width: 0;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    scroll-margin-top: 6rem;
+    overflow-wrap: anywhere;
+  }
+  h2 { margin-bottom: 0.75rem; font-size: 1.25rem; }
+  h2 a { color: var(--color-text); }
+  .usage-scenario { margin-bottom: 1rem; }
+  .prompt-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; justify-content: space-between; margin-bottom: 0.75rem; }
+  h3 { font-size: 1rem; }
+  button { min-height: 44px; flex-shrink: 0; }
+  .usage-prompt {
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    user-select: text;
+  }
+  :is(button, a, .usage-prompt):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  .copy-status { min-height: 1.6em; margin-top: 0.4rem; font-size: 0.875rem; }
+  .usage-note { color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem; }
+  @media (max-width: 480px) { .usage-example { padding: 1rem; } }
+</style>

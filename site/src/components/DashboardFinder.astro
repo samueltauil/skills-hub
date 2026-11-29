@@ -1,0 +1,284 @@
+---
+import DashboardCandidate from './DashboardCandidate.astro';
+import { getCategory } from '../data/categories';
+import { reviewLabels } from '../data/dashboard.js';
+import { selectCandidates } from '../data/dashboard-selection.js';
+
+const { entries, dashboard } = Astro.props;
+const initial = selectCandidates(entries).slice(0, 6);
+const base = import.meta.env.BASE_URL;
+const categories = dashboard.categories.map(row => ({ ...row, ...getCategory(row.id) })).sort((a, b) => a.name.localeCompare(b.name));
+const tasks = [
+  ['testing', 'Write better tests', '01'],
+  ['documentation', 'Explain a codebase', '02'],
+  ['frontend-ui', 'Build an interface', '03'],
+  ['devops-cicd', 'Ship & automate', '04'],
+  ['api-backend', 'Build an API', '05'],
+  ['code-quality', 'Refactor code', '06'],
+].flatMap(([id, title, index]) => {
+  const row = categories.find(category => category.id === id);
+  return row ? [{ ...row, title, index }] : [];
+});
+const blank = { id: '', name: '', category: 'general', source: 'unknown', license: 'Not specified', complexity: 'Not specified', fileCount: null, byteCount: null, scriptCount: null, reviewStatus: 'not-reviewed', reviewLabel: '', reviewCoverage: '', reviewMessage: '', description: '' };
+const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u003c');
+---
+
+<section class="finder" id="find-a-skill" aria-labelledby="finder-heading">
+  <div class="finder-heading">
+    <div><p class="eyebrow">01 / Find your fit</p><h2 id="finder-heading">What do you want to get done?</h2><p>Start with a task. Narrow the options. Compare what you’ll actually install.</p></div>
+    <a href="#categories-heading">Explore all {categories.length} categories <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="task-grid" aria-label="Task starting points">
+    {tasks.map(task => (
+      <a href={`${base}skills/?${new URLSearchParams({ category: task.id })}`} data-task={task.id} class="task-link">
+        <span class="task-index" aria-hidden="true">{task.index}</span>
+        <span><strong>{task.title}</strong><small>{task.count.toLocaleString('en-US')} skills in {task.name}</small></span>
+        <span class="task-arrow" aria-hidden="true">↗</span>
+      </a>
+    ))}
+  </div>
+
+  <form id="decision-filters" hidden aria-label="Find skills for your task">
+    <div class="primary-filters">
+      <label class="search-field"><span>Describe your task</span><input type="search" name="q" placeholder="Try “playwright”, “API” or “documentation”" /></label>
+      <label><span>Category</span><select name="category"><option value="">All categories</option>{categories.map(row => <option value={row.id}>{row.name} ({row.count})</option>)}</select></label>
+      <label><span>Sort candidates</span><select name="sort"><option value="files">Fewest bundled files</option><option value="bytes">Smallest text footprint</option><option value="name">Name (A–Z)</option></select></label>
+    </div>
+    <details class="refine">
+      <summary>Refine by license, complexity, source or review</summary>
+      <div class="advanced-filters">
+        <label><span>License</span><select name="license"><option value="">All licenses</option>{dashboard.licenses.map(row => <option value={row.id}>{row.id} ({row.count})</option>)}</select></label>
+        <label><span>Complexity label</span><select name="complexity"><option value="">All labels</option>{dashboard.complexities.map(row => <option value={row.id}>{row.id} ({row.count})</option>)}</select></label>
+        <label><span>Source repository</span><select name="source"><option value="">All sources</option>{dashboard.sources.map(row => <option value={row.id}>{row.id === 'unknown' ? 'Not specified' : row.id} ({row.count})</option>)}</select></label>
+        <label><span>Bundle size</span><select name="footprint"><option value="">Any file count</option><option value="single">Exactly 1 file</option><option value="small">1–5 files</option><option value="large">More than 5 files</option></select></label>
+        <label><span>Validated review state</span><select name="reviewStatus"><option value="">All review states</option>{Object.entries(reviewLabels).map(([id, [label]]) => <option value={id}>{label} ({dashboard.reviews[id]})</option>)}</select></label>
+      </div>
+      <p class="filter-note">Counts in filters cover the whole catalog, not the current matches. Complexity is a catalog label, not measured difficulty; a complete review is not a safety guarantee.</p>
+    </details>
+  </form>
+  <noscript><p class="fallback">Enable JavaScript for live filtering and comparison. Task links, category links, and skill details work without it.</p></noscript>
+
+  <div class="shortlist-heading">
+    <div><h3>Candidate shortlist</h3><p id="candidate-count" role="status">Showing {initial.length} of {entries.length.toLocaleString('en-US')} matching skills</p></div>
+    <button id="reset-candidates" type="button" hidden>Reset filters</button>
+  </div>
+  <p class="selection-note" id="selection-note">Ordered by fewest bundled files, then name. A smaller bundle is not a quality or safety recommendation.</p>
+  <div id="candidate-list" class="candidate-grid">{initial.map(entry => <DashboardCandidate entry={entry} />)}</div>
+  <p id="candidate-empty" hidden>No skills match these filters. Try fewer search terms or reset your filters.</p>
+  <button type="button" id="more-candidates" class="btn btn-secondary" hidden>Show 6 more candidates</button>
+
+  <section class="comparison" aria-labelledby="comparison-heading" id="compare-skills">
+    <div class="comparison-heading">
+      <div><p class="eyebrow">02 / Make the call</p><h3 id="comparison-heading">Compare before you commit</h3></div>
+      <button id="clear-comparison" type="button" hidden>Clear comparison</button>
+    </div>
+    <p id="comparison-status" role="status">Choose up to 3 candidates to compare their bundle, license and review context side by side.</p>
+    <div id="comparison-list" class="candidate-grid"></div>
+    <p class="comparison-note">Check task fit in the usage example, then inspect the files and license. Script counts identify common script extensions, not whether a skill executes them. Text footprint is UTF-8 catalog content, not download size or token usage.</p>
+  </section>
+  <template id="candidate-template"><DashboardCandidate entry={blank} /></template>
+  <script type="application/json" id="decision-data" set:html={payload} />
+</section>
+
+<script>
+  import { selectCandidates, toggleComparison, formatFootprint, focusComparisonFallback } from '../data/dashboard-selection.js';
+  import type { DecisionEntry, DecisionFilters } from '../data/dashboard-selection.js';
+  type DecisionCategory = ReturnType<typeof import('../data/categories').getCategory> & { count: number; percentage: number };
+  interface DecisionPayload {
+    entries: DecisionEntry[];
+    categories: DecisionCategory[];
+    base: string;
+  }
+  const { entries, categories, base }: DecisionPayload = JSON.parse(document.getElementById('decision-data')!.textContent!);
+  const form = document.getElementById('decision-filters') as HTMLFormElement;
+  const searchInput = form.elements.namedItem('q') as HTMLInputElement;
+  const list = document.getElementById('candidate-list')!;
+  const compareList = document.getElementById('comparison-list')!;
+  const template = document.getElementById('candidate-template') as HTMLTemplateElement;
+  const more = document.getElementById('more-candidates') as HTMLButtonElement;
+  const reset = document.getElementById('reset-candidates') as HTMLButtonElement;
+  const clear = document.getElementById('clear-comparison') as HTMLButtonElement;
+  const status = document.getElementById('comparison-status')!;
+  const byId = new Map(entries.map(entry => [entry.id, entry]));
+  let selected: string[] = [];
+  let limit = 6;
+  const controls = Array.from(form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select'));
+  const params = new URLSearchParams(location.search);
+  for (const control of controls) {
+    const value = params.get(control.name);
+    if (value && (control instanceof HTMLInputElement || Array.from(control.options).some(option => option.value === value))) control.value = value;
+  }
+  selected = [...new Set(params.getAll('compare'))].filter(id => byId.has(id)).slice(0, 3);
+  if (controls.some(control => control.closest('details') && control.value)) form.querySelector('details')!.open = true;
+  form.hidden = false;
+  function filters(): DecisionFilters { return Object.fromEntries(controls.map(control => [control.name, control.value])); }
+  function syncUrl() {
+    const query = new URLSearchParams();
+    for (const [key, value] of Object.entries(filters())) if (value && !(key === 'sort' && value === 'files')) query.set(key, String(value));
+    for (const id of selected) query.append('compare', id);
+    history.replaceState(null, '', `${location.pathname}${query.size ? `?${query}` : ''}${location.hash}`);
+  }
+  function card(entry: DecisionEntry, comparison = false) {
+    const element = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    element.dataset.candidate = entry.id;
+    const fields = {
+      name: entry.name,
+      description: entry.description,
+      license: entry.license,
+      complexity: entry.complexity,
+      reviewLabel: entry.reviewLabel,
+      reviewCoverage: entry.reviewCoverage,
+      reviewMessage: entry.reviewMessage,
+      category: categories.find(category => category.id === entry.category)?.name || entry.category,
+      source: entry.source === 'unknown' ? 'Not specified' : entry.source,
+      footprint: `${entry.fileCount === null ? 'Files not specified' : `${entry.fileCount} ${entry.fileCount === 1 ? 'file' : 'files'}`} · ${formatFootprint(entry.byteCount)}`,
+      scripts: String(entry.scriptCount ?? 'Not specified'),
+    } satisfies Record<string, string>;
+    for (const [name, value] of Object.entries(fields)) {
+      element.querySelector<HTMLElement>(`[data-field="${name}"]`)!.textContent = value;
+    }
+    const href = `${base}skills/${encodeURIComponent(entry.id)}/`;
+    for (const link of element.querySelectorAll<HTMLAnchorElement>('[data-link]')) {
+      link.href = link.dataset.link === 'source' ? `${base}skills/?${new URLSearchParams({ source: entry.source })}` : href + (link.dataset.link === 'example' ? '#usage-example' : '');
+    }
+    element.querySelector<HTMLElement>('.candidate-review')!.dataset.state = entry.reviewStatus;
+    const button = element.querySelector<HTMLButtonElement>('[data-compare]')!;
+    button.hidden = false;
+    button.dataset.compare = entry.id;
+    const active = selected.includes(entry.id);
+    button.setAttribute('aria-pressed', String(active));
+    button.setAttribute('aria-label', `${active ? 'Remove' : 'Compare'} ${entry.name}`);
+    button.textContent = active ? (comparison ? 'Remove' : '✓ Selected') : '+ Compare';
+    button.disabled = !active && selected.length === 3;
+    return element;
+  }
+  function renderComparisons() {
+    compareList.replaceChildren(...selected.flatMap(id => {
+      const entry = byId.get(id);
+      return entry ? [card(entry, true)] : [];
+    }));
+    status.textContent = selected.length
+      ? `${selected.length} of 3 comparison slots filled. ${selected.length === 3 ? 'Remove a skill to choose another.' : 'Add another candidate to compare.'} Selections stay when you change filters.`
+      : 'Choose up to 3 candidates to compare their bundle, license and review context side by side.';
+    clear.hidden = selected.length === 0;
+    for (const button of list.querySelectorAll<HTMLButtonElement>('[data-compare]')) {
+      const active = selected.includes(button.dataset.compare!);
+      button.setAttribute('aria-pressed', String(active));
+      const entry = byId.get(button.dataset.compare!);
+      if (entry) button.setAttribute('aria-label', `${active ? 'Remove' : 'Compare'} ${entry.name}`);
+      button.textContent = active ? '✓ Selected' : '+ Compare';
+      button.disabled = !active && selected.length === 3;
+    }
+  }
+  function render() {
+    const state = filters();
+    const matches = selectCandidates(entries, state);
+    const shown = matches.slice(0, limit);
+    list.replaceChildren(...shown.map(entry => card(entry)));
+    document.getElementById('candidate-count')!.textContent = `Showing ${shown.length.toLocaleString('en-US')} of ${matches.length.toLocaleString('en-US')} matching skills (${entries.length.toLocaleString('en-US')} in catalog)`;
+    document.getElementById('candidate-empty')!.hidden = matches.length !== 0;
+    document.getElementById('selection-note')!.textContent = state.sort === 'name'
+      ? 'Ordered alphabetically by name, not by popularity or quality.'
+      : `Ordered by ${state.sort === 'bytes' ? 'smallest UTF-8 text footprint' : 'fewest bundled files'}, then name. Unknown footprints sort last. A smaller bundle is not a quality or safety recommendation.`;
+    more.hidden = matches.length <= limit;
+    more.textContent = `Show ${Math.min(6, matches.length - shown.length)} more candidates`;
+    reset.hidden = !controls.some(control => control.value && !(control.name === 'sort' && control.value === 'files'));
+    for (const task of document.querySelectorAll<HTMLAnchorElement>('[data-task]')) {
+      if (task.dataset.task === state.category) task.setAttribute('aria-current', 'true');
+      else task.removeAttribute('aria-current');
+    }
+    renderComparisons();
+    syncUrl();
+  }
+  form.addEventListener('submit', event => event.preventDefault());
+  form.addEventListener('input', () => { limit = 6; render(); });
+  reset.addEventListener('click', () => { form.reset(); limit = 6; render(); searchInput.focus(); });
+  more.addEventListener('click', () => {
+    const previous = limit;
+    limit += 6;
+    render();
+    list.children[previous]?.querySelector<HTMLAnchorElement>('h3 a')?.focus();
+  });
+  clear.addEventListener('click', () => {
+    selected = []; renderComparisons(); syncUrl();
+    focusComparisonFallback(Array.from(list.querySelectorAll<HTMLButtonElement>('[data-compare]')), searchInput);
+  });
+  for (const target of [list, compareList]) target.addEventListener('click', event => {
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-compare]');
+    if (!button) return;
+    const id = button.dataset.compare!;
+    const fromComparison = target === compareList;
+    selected = toggleComparison(selected, id);
+    renderComparisons(); syncUrl();
+    if (fromComparison) {
+      const remaining = compareList.querySelector<HTMLButtonElement>('[data-compare]');
+      const candidates = Array.from(list.querySelectorAll<HTMLButtonElement>('[data-compare]'));
+      const original = candidates.find(item => item.dataset.compare === id);
+      focusComparisonFallback([remaining, original, ...candidates], searchInput);
+    }
+  });
+  for (const task of document.querySelectorAll<HTMLAnchorElement>('[data-task]')) task.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    form.reset();
+    (form.elements.namedItem('category') as HTMLSelectElement).value = task.dataset.task!;
+    limit = 6; render();
+    searchInput.focus();
+  });
+  render();
+</script>
+
+<style>
+  .finder { scroll-margin-top: 6rem; margin-bottom: 3rem; }
+  .finder-heading { display: flex; justify-content: space-between; gap: 1.5rem; align-items: end; margin-bottom: 1.5rem; }
+  .eyebrow { color: var(--color-accent); font-size: .7rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; margin-bottom: .5rem; }
+  h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.25; letter-spacing: -.03em; margin-bottom: .7rem; }
+  .finder-heading p:not(.eyebrow), .finder-heading > a { font-size: .8125rem; }
+  .finder-heading p:not(.eyebrow) { color: var(--color-text-secondary); }
+  .finder-heading > a { flex-shrink: 0; }
+  .task-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; margin-bottom: 1.5rem; }
+  .task-link { padding: 1rem; border: 1px solid var(--color-border); border-radius: 10px; display: flex; align-items: center; gap: .8rem; background: var(--color-bg-secondary); color: var(--color-text); text-decoration: none; }
+  .task-link:hover, .task-link[aria-current] { border-color: var(--color-accent); background: rgba(88,166,255,.06); }
+  .task-index { color: var(--color-accent); font-family: monospace; font-size: .75rem; }
+  .task-link strong { display: block; font-size: .875rem; font-weight: 550; }
+  .task-link small { display: block; color: var(--color-text-secondary); font-size: .65rem; margin-top: .25rem; }
+  .task-arrow { margin-left: auto; color: var(--color-text-secondary); }
+  form { padding: 1.25rem; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-secondary); }
+  .primary-filters { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: .8rem; }
+  label { display: flex; flex-direction: column; gap: .45rem; min-width: 0; font-size: .7rem; color: var(--color-text-secondary); }
+  input, select { width: 100%; min-width: 0; height: 42px; padding: .6rem .7rem; font: inherit; font-size: .8125rem; background: var(--color-bg); color: var(--color-text); border: 1px solid var(--color-border); border-radius: 6px; }
+  input::placeholder { color: var(--color-text-secondary); opacity: 1; }
+  .refine { margin-top: 1rem; }
+  summary { width: fit-content; cursor: pointer; font-size: .75rem; color: var(--color-accent); }
+  .advanced-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin: 1rem 0; }
+  .filter-note, .selection-note, .comparison-note, .fallback { font-size: .75rem; color: var(--color-text-secondary); line-height: 1.7; }
+  .shortlist-heading, .comparison-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.75rem; margin-bottom: .65rem; }
+  h3 { font-size: 1rem; margin-bottom: .3rem; }
+  #candidate-count, #comparison-status { color: var(--color-text-secondary); font-size: .75rem; }
+  .selection-note { margin-bottom: 1rem; }
+  .candidate-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
+  #more-candidates { margin: 1.25rem auto 0; }
+  #more-candidates:not([hidden]) { display: block; }
+  #reset-candidates, #clear-comparison { color: var(--color-accent); border: 0; background: transparent; font: inherit; font-size: .75rem; cursor: pointer; }
+  #candidate-empty { padding: 2rem 1rem; border: 1px dashed var(--color-border); border-radius: 10px; font-size: .875rem; color: var(--color-text-secondary); }
+  .comparison { border: 1px solid var(--color-border); border-top: 2px solid var(--color-accent); border-radius: 12px; background: var(--color-bg-secondary); padding: 1.25rem; margin-top: 2rem; scroll-margin-top: 6rem; }
+  .comparison-heading { margin-top: 0; }
+  .comparison h3 { font-size: 1.25rem; }
+  #comparison-list:not(:empty) { margin: 1.25rem 0; }
+  .comparison-note { margin-top: 1rem; max-width: 85ch; }
+  input:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  @media (max-width: 960px) {
+    .task-grid, .candidate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .finder-heading { align-items: start; flex-direction: column; gap: .75rem; }
+    .primary-filters, .advanced-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .search-field { grid-column: 1 / -1; }
+  }
+  @media (max-width: 600px) {
+    .task-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+    .task-link { padding: .8rem; gap: .5rem; align-items: start; }
+    .task-index, .task-arrow { display: none; }
+    .task-link strong { font-size: .8rem; }
+    .candidate-grid, .advanced-filters { grid-template-columns: 1fr; }
+    form, .comparison { padding: 1rem; }
+  }
+</style>
