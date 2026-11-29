@@ -23,7 +23,7 @@
 #
 # Manual, evidence-based review of one inert skill bundle; artifacts by default and an opt-in report-only PR.
 #
-# frontmatter-hash: 0f2f4f95f6e46700b9be5a785c35aef3f87bbbc651ceecf5be0cf8df909a91bc
+# frontmatter-hash: 44283a4374bbe3353faac84f44f9e8eec612dbb812971c025193cf4e6b294613
 
 name: "Skill security review pilot"
 "on":
@@ -120,7 +120,7 @@ jobs:
         name: Collect one bundle and remove all repository instruction discovery
         uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
         with:
-          script: "const fs = require(\"node:fs\");\nconst path = require(\"node:path\");\nconst root = process.env.GITHUB_WORKSPACE;\nconst data = path.join(root, \".review-data\");\nfs.mkdirSync(data, { recursive: true });\nconst workflowPath = \".github/workflows/skill-security-review.md\";\nconst workflow = fs.readFileSync(path.join(root, workflowPath));\ntry {\n  const skill = process.env.SKILL_ID || \"\";\n  const fixture = process.env.FIXTURE_ID || \"\";\n  if (Boolean(skill) === Boolean(fixture)) throw new Error(\"Set exactly one skill ID or fixture ID\");\n  if (fixture && process.env.PUBLISH === \"true\") throw new Error(\"Fixtures cannot publish\");\n  require(\"node:child_process\").execFileSync(process.execPath, [\n    \"scripts/skill-review.js\", \"collect\", skill ? \"--skill\" : \"--fixture\",\n    skill || fixture, \"--output\", path.join(data, \"input.json\")\n  ], { cwd: root, timeout: 60000, maxBuffer: 1048576 });\n} finally {\n  // Retain only Git metadata needed by gh-aw and the explicit trusted\n  // workflow runtime import. Remove every possible instruction/skill/\n  // hook/plugin discovery location rather than relying on a denylist.\n  for (const entry of fs.readdirSync(root))\n    if (![\".git\", \".review-data\"].includes(entry))\n      fs.rmSync(path.join(root, entry), { recursive: true, force: true });\n  fs.mkdirSync(path.join(root, \".github/workflows\"), { recursive: true });\n  fs.writeFileSync(path.join(root, workflowPath), workflow);\n}\n"
+          script: "const fs = require(\"node:fs\");\nconst path = require(\"node:path\");\nconst root = process.env.GITHUB_WORKSPACE;\nconst data = path.join(root, \".review-data\");\nfs.mkdirSync(data, { recursive: true });\nconst workflowPath = \".github/workflows/skill-security-review.md\";\nconst workflow = fs.readFileSync(path.join(root, workflowPath));\nconst validator = fs.readFileSync(path.join(root, \"scripts/skill-review.js\"));\ntry {\n  const skill = process.env.SKILL_ID || \"\";\n  const fixture = process.env.FIXTURE_ID || \"\";\n  if (Boolean(skill) === Boolean(fixture)) throw new Error(\"Set exactly one skill ID or fixture ID\");\n  if (fixture && process.env.PUBLISH === \"true\") throw new Error(\"Fixtures cannot publish\");\n  require(\"node:child_process\").execFileSync(process.execPath, [\n    \"scripts/skill-review.js\", \"collect\", skill ? \"--skill\" : \"--fixture\",\n    skill || fixture, \"--output\", path.join(data, \"input.json\")\n  ], { cwd: root, timeout: 60000, maxBuffer: 1048576 });\n} finally {\n  // Retain only Git metadata needed by gh-aw and the explicit trusted\n  // workflow runtime import. Remove every possible instruction/skill/\n  // hook/plugin discovery location rather than relying on a denylist.\n  for (const entry of fs.readdirSync(root))\n    if (![\".git\", \".review-data\"].includes(entry))\n      fs.rmSync(path.join(root, entry), { recursive: true, force: true });\n  fs.mkdirSync(path.join(root, \".github/workflows\"), { recursive: true });\n  fs.writeFileSync(path.join(root, workflowPath), workflow);\n  // Trusted checkout bytes, not downloaded/model-supplied executable code.\n  // Read tools cannot access this file; transport uploads exclude it.\n  fs.writeFileSync(path.join(data, \"validator.mjs\"), validator);\n}\n"
 
       - name: Configure Git credentials
         env:
@@ -283,7 +283,7 @@ jobs:
               },
               {
                 "name": "submit_review",
-                "description": "Submit exactly one bounded JSON response for later deterministic validation. This does not publish or certify anything.",
+                "description": "Preflight a bounded JSON response against the trusted manifest. Rejections persist nothing and may be corrected; only one successful submission is recorded for independent validation.",
                 "inputSchema": {
                   "properties": {
                     "response": {
@@ -479,7 +479,7 @@ jobs:
           cat > /opt/gh-aw/safe-inputs/submit_review.py << 'GH_AW_SAFE_INPUTS_PY_SUBMIT_REVIEW_EOF'
           #!/usr/bin/env python3
           # Auto-generated safe-input tool: submit_review
-          # Submit exactly one bounded JSON response for later deterministic validation. This does not publish or certify anything.
+          # Preflight a bounded JSON response against the trusted manifest. Rejections persist nothing and may be corrected; only one successful submission is recorded for independent validation.
           
           import json
           import os
@@ -496,16 +496,66 @@ jobs:
           
           # User code:
           from pathlib import Path
-          response = inputs["response"]
+          import subprocess
+          def reject(error):
+              # Validation errors are bounded data, never replacement quotes or code.
+              encoded = json.dumps({"accepted": False, "persisted": False,
+                                    "error": str(error)[:256]}, ensure_ascii=True)
+              for char in "<>&":
+                  encoded = encoded.replace(char, "\\u%04x" % ord(char))
+              print(encoded)
+              sys.exit(0)
+          file = Path(os.environ["GITHUB_WORKSPACE"]) / ".review-data" / "response.json"
+          if file.exists():
+              reject("A successful response is already recorded; further submissions are refused")
+          response = inputs.get("response")
+          if type(response) is not str:
+              reject("Response must be a JSON string")
           data = response.encode("utf-8")
           if len(data) > 1048576:
-              raise ValueError("Response exceeds limit")
-          json.loads(response)
-          file = Path(os.environ["GITHUB_WORKSPACE"]) / ".review-data" / "response.json"
-          fd = os.open(file, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+              reject("Response exceeds limit")
+          # Static trusted code and fixed manifest/module paths. Caller data travels
+          # only on stdin, never in code, command arguments, or filesystem paths.
+          preflight = r"""
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import { pathToFileURL } from 'node:url';
+          try {
+            const directory = path.join(process.env.GITHUB_WORKSPACE, '.review-data');
+            const { validateResponse } = await import(pathToFileURL(path.join(directory, 'validator.mjs')).href);
+            const input = fs.readFileSync(path.join(directory, 'input.json'));
+            if (input.length > 262144) throw new Error('Review input exceeds limit');
+            const response = fs.readFileSync(0);
+            if (response.length > 1048576) throw new Error('Response exceeds limit');
+            validateResponse(JSON.parse(input.toString('utf8')), JSON.parse(response.toString('utf8')));
+            process.stdout.write(JSON.stringify({ valid: true }));
+          } catch (error) {
+            process.stdout.write(JSON.stringify({ valid: false, error: String(error.message).slice(0, 256) }));
+          }
+          """
+          try:
+              result = subprocess.run(["node", "--input-type=module", "-e", preflight],
+                                      input=data, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                      timeout=10, check=False)
+              if result.returncode != 0:
+                  reject("Trusted validation subprocess failed; nothing was recorded")
+              validation = json.loads(result.stdout)
+          except subprocess.TimeoutExpired:
+              reject("Trusted validation exceeded 10 seconds; nothing was recorded")
+          except (OSError, ValueError):
+              reject("Trusted validation unavailable; nothing was recorded")
+          if validation.get("valid") is not True:
+              reject(validation.get("error", "Trusted validation failed"))
+          # Persist the original response bytes only after validation; never rewrite
+          # quotes/findings. O_EXCL also prevents concurrent successful overwrites.
+          try:
+              fd = os.open(file, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+          except FileExistsError:
+              reject("A successful response is already recorded; further submissions are refused")
           with os.fdopen(fd, "wb") as output:
               output.write(data)
-          print(json.dumps("Recorded for validation; not a safety verdict."))
+          print(json.dumps({"accepted": True, "persisted": True,
+                            "message": "Recorded for independent validation; not a safety verdict."}))
           
           
           GH_AW_SAFE_INPUTS_PY_SUBMIT_REVIEW_EOF
