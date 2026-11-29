@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "google-cloud-networking-observability",
-  "version": "1.0.0",
-  "description": "Investigates Google Cloud networking issues by analyzing GCP logs, metrics, and diagnostics. Use when investigating dropped network traffic, packet drops, drop reasons, VPC Flow Logs (including Private Service Connect / PSC, serverless / App Engine Direct VPC, and cost estimation), Cloud NAT, firewall or threat logs, VPN metrics/tunnels, or Connectivity Tests for path diagnostics. Don't use for generic VM management or non-observability tasks.",
+  "version": "1.0.1",
+  "description": "Investigates Google Cloud networking issues by analyzing GCP logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, VPC Flow Logs (traffic analysis, packet drops, Private Service Connect, serverless egress, or cost estimation), Firewall Rules Logging, Cloud NAT, Cloud IDS and Firewall Threat Logs, network latency/RTT and Cloud VPN metrics, or Network Management Connectivity Tests. Don't use for generic VM administration or non-networking tasks.",
   "author": {
     "name": "google",
     "url": "https://github.com/google"
@@ -26,7 +26,7 @@
         "path": "skills/cloud/google-cloud-networking-observability",
         "branch": "main"
       },
-      "contentHash": "sha256:9e3c99611242c7a680b46a70a2cc201b85456bf82cadb096edfb5ad4f227cdcb"
+      "contentHash": "sha256:2f9cca5d06ccc3e2114c5d5da94f9b699f3d163b9965f0f76c0aac87a0936f79"
     }
   }
 }
