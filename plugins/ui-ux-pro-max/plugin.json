@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ui-ux-pro-max",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
   "author": {
     "name": "nextlevelbuilder",
@@ -25,7 +25,7 @@
         "path": ".claude/skills/ui-ux-pro-max",
         "branch": "main"
       },
-      "contentHash": "sha256:eb2a72cdc8ed5e512955b8074327b1b4f8ebc1d36a11c0975297c206e628fb21"
+      "contentHash": "sha256:7eec126b85408a5384552791f210451097dc86270e3a429a171c58aa886c0dd5"
     }
   }
 }

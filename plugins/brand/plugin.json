@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "brand",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
   "author": {
     "name": "nextlevelbuilder",
@@ -22,7 +22,7 @@
         "path": ".claude/skills/brand",
         "branch": "main"
       },
-      "contentHash": "sha256:07178f37ad4a877de1a8a0dc9b6ad72ad2da2dc737990ec69158ad476068b203"
+      "contentHash": "sha256:5e699fc659bbbf7c7ad3f4f23b9b0f4b9e81879667a6ccc70b9a59531bfac2c5"
     }
   }
 }
