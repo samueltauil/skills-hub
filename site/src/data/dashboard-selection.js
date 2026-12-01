@@ -39,6 +39,25 @@ export function formatFootprint(bytes) {
   return `${new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 }).format(bytes / 1024)} KiB`;
 }
 
+/** @param {DecisionEntry[]} entries @param {{ id: string, name: string }[]} categories */
+export function comparisonRows(entries, categories) {
+  /** @type {{ label: string, read: (entry: DecisionEntry) => string }[]} */
+  const fields = [
+    { label: 'Task', read: entry => entry.description },
+    { label: 'Category', read: entry => categories.find(category => category.id === entry.category)?.name || entry.category },
+    { label: 'Source', read: entry => entry.source === 'unknown' ? 'Not specified' : entry.source },
+    { label: 'Bundled files', read: entry => String(entry.fileCount ?? 'Not specified') },
+    { label: 'Text footprint', read: entry => formatFootprint(entry.byteCount) },
+    { label: 'Script files', read: entry => String(entry.scriptCount ?? 'Not specified') },
+    { label: 'License', read: entry => entry.license },
+    { label: 'Complexity label', read: entry => entry.complexity },
+    { label: 'Review state', read: entry => entry.reviewLabel },
+    { label: 'Review coverage', read: entry => entry.reviewCoverage },
+    { label: 'Review context', read: entry => entry.reviewMessage },
+  ];
+  return fields.map(({ label, read }) => ({ label, values: entries.map(read) }));
+}
+
 /**
  * Removal can eliminate the focused card without its original shortlist card
  * being visible (for example, a comparison restored from a bookmarked URL).

@@ -27,10 +27,10 @@ const reviewRows = Object.entries(dashboard.reviews).map(([status, count]) => ({
   label: reviewLabels[status][0], description: reviewLabels[status][1],
 }));
 const metrics = [
-  { id: 'skills', label: 'Skills to discover', value: dashboard.skillCount, note: 'Search by the work you need to do', href: '#find-a-skill' },
-  { id: 'categories', label: 'Task categories', value: dashboard.categoryCount, note: 'From first draft to deployment', href: '#categories-heading' },
-  { id: 'sources', label: 'Source repositories', value: dashboard.sourceCount, note: dashboard.unknownSourceCount ? `${number.format(dashboard.unknownSourceCount)} skills have no source label` : 'Distinct catalog repository labels', href: '#sources' },
-  { id: 'files', label: 'Bundled files', value: dashboard.fileCount, note: 'Instructions, scripts and supporting files', href: '#about-data' },
+  { id: 'skills', label: 'Skills', value: dashboard.skillCount, href: '#find-a-skill' },
+  { id: 'categories', label: 'Categories', value: dashboard.categoryCount, href: '#categories-heading' },
+  { id: 'sources', label: 'Sources', value: dashboard.sourceCount, href: '#sources' },
+  { id: 'files', label: 'Bundled files', value: dashboard.fileCount, href: '#about-data' },
 ];
 ---
 
@@ -39,37 +39,34 @@ const metrics = [
   description="Find a Copilot skill for your task. Filter and compare real bundle footprints, licenses, source repositories, complexity labels and validated AI review context."
   pageType="CollectionPage"
 >
-  <section class="dashboard-hero">
-    <div class="container hero-content">
-      <div>
-        <p class="eyebrow"><span class="hero-mark" aria-hidden="true">◇</span> Skills dashboard / Your decision workspace</p>
-        <h1>Less searching.<br /><span>More getting it done.</span></h1>
-        <p class="intro">Find the right skill for the job—not just another name in a catalog. Explore by task and compare the details that matter before you install.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#find-a-skill">Find my next skill <span aria-hidden="true">↓</span></a><a href={`${baseUrl}skills/`}>Browse the full catalog <span aria-hidden="true">↗</span></a></div>
-        <p class="snapshot">Catalog snapshot {snapshotDate ? <time datetime={updated.toISOString()}>{snapshotDate} UTC</time> : 'date unavailable'} · No popularity scores. No safety rankings.</p>
-      </div>
-      <aside class="decision-guide" aria-label="A better way to choose">
-        <p class="guide-title">A better way to choose</p>
-        <ol>
-          <li><span aria-hidden="true">01</span><div><strong>Start with the task</strong><p>Search the work, not the tool.</p></div></li>
-          <li><span aria-hidden="true">02</span><div><strong>Compare the trade-offs</strong><p>Bundle size, source, license and review.</p></div></li>
-          <li><span aria-hidden="true">03</span><div><strong>See it in action</strong><p>Read a usage example. Inspect the files.</p></div></li>
-        </ol>
-        <p class="guide-footnote">Real catalog metadata.<br />You make the final call.</p>
-      </aside>
-    </div>
-  </section>
-
   <div class="container dashboard">
+    <header class="dashboard-header">
+      <div>
+        <p class="breadcrumb"><a href={baseUrl}>Skills Hub</a><span aria-hidden="true">/</span>Dashboard</p>
+        <h1>Skills dashboard</h1>
+        <p class="intro">Search, shortlist, and compare what you’ll install.</p>
+      </div>
+      <div class="header-meta">
+        <p class="snapshot">Snapshot {snapshotDate ? <time datetime={updated.toISOString()}>{snapshotDate} UTC</time> : 'date unavailable'}</p>
+        <a href={`${baseUrl}skills/`}>Open full catalog <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
     <dl class="metrics" aria-label="Catalog totals">
       {metrics.map(metric => (
         <div class="metric" data-metric={metric.id} data-count={metric.value}>
           <dt><a href={metric.href}>{metric.label}</a></dt>
           <dd>{number.format(metric.value)}</dd>
-          <dd class="metric-note">{metric.note}</dd>
         </div>
       ))}
     </dl>
+
+    <nav class="section-nav" aria-label="Dashboard sections">
+      <a href="#find-a-skill">Explore skills</a>
+      <a href="#review-heading">Review coverage</a>
+      <a href="#categories-heading">Catalog profile</a>
+      <a href="#about-data">Data notes</a>
+    </nav>
 
     {dashboard.skillCount === 0 && <p class="empty-state">No skills are published yet. Catalog distributions and review coverage will appear here as skills are added.</p>}
 
@@ -78,8 +75,7 @@ const metrics = [
     <section class="panel review-panel" aria-labelledby="review-heading">
       <div class="panel-heading">
         <div>
-          <p class="eyebrow">03 / Know what’s been reviewed</p>
-          <h2 id="review-heading">Review coverage, not a safety score</h2>
+          <h2 id="review-heading">Review coverage</h2>
           <p>Validated GitHub Agentic Workflow reports, matched to the current catalog files.</p>
         </div>
         <div class="coverage-stat" data-metric="complete-reviews" data-count={dashboard.completeCount}>
@@ -91,7 +87,7 @@ const metrics = [
         {reviewRows.map(row => <span class={row.status} style={`width: ${row.percentage}%`}></span>)}
       </div>
       <details class="review-breakdown">
-      <summary>Inspect all seven review states</summary>
+      <summary>View breakdown by review state</summary>
       <ul class="review-grid">
         {reviewRows.map(row => (
           <li data-review-status={row.status} data-count={row.count}>
@@ -108,7 +104,7 @@ const metrics = [
     <div class="distribution-grid">
       <section class="panel" aria-labelledby="categories-heading">
         <div class="panel-heading">
-          <div><p class="eyebrow">Explore the landscape</p><h2 id="categories-heading">Find your area of work</h2><p>Each skill belongs to one category. Counts are catalog coverage, not demand.</p></div>
+          <div><h2 id="categories-heading">Catalog by category</h2><p>Each skill belongs to one category. Counts describe coverage, not demand.</p></div>
         </div>
         <ul class="category-list">
           {dashboard.categories.map(row => (
@@ -129,13 +125,13 @@ const metrics = [
 
       <div class="side-panels">
         <section class="panel" id="sources" aria-labelledby="sources-heading">
-          <div class="panel-heading"><div><h2 id="sources-heading">Where skills come from</h2><p>Browse skills by their source repository.</p></div></div>
+          <div class="panel-heading"><div><h2 id="sources-heading">Source repositories</h2><p>Browse skills from each source.</p></div></div>
           <DashboardDistribution rows={sources.slice(0, 8)} />
           {sources.length > 8 && <details class="more-sources"><summary>Show {number.format(sources.length - 8)} more sources</summary><DashboardDistribution rows={sources.slice(8)} /></details>}
           {sources.length === 0 && <p class="muted">No sources to display.</p>}
         </section>
         <section class="panel" aria-labelledby="metadata-heading">
-          <div class="panel-heading"><div><h2 id="metadata-heading">What the labels tell you</h2><p>As recorded in each skill’s catalog entry. Use the shortlist filters to narrow by these labels.</p></div></div>
+          <div class="panel-heading"><div><h2 id="metadata-heading">License and complexity</h2><p>Labels recorded in the catalog.</p></div></div>
           <h3 class="mix-heading">License mix</h3>
           <DashboardDistribution rows={dashboard.licenses} />
           <h3 class="mix-heading complexity-heading">Complexity labels</h3>
@@ -147,53 +143,43 @@ const metrics = [
       </div>
     </div>
 
-    <section class="data-note" id="about-data" aria-labelledby="data-heading">
-      <h2 id="data-heading">About these numbers</h2>
+    <details class="data-note" id="about-data">
+      <summary>About the data and comparison methods</summary>
       <p>This is a snapshot of the catalog and published reports included in this site build, not live activity. Every distribution percentage uses all {number.format(dashboard.skillCount)} catalog skills as its denominator and is rounded to one decimal place; totals may differ slightly from 100%. Shortlist matching counts reflect your active filters; option counts always cover the full catalog.</p>
       <p>File counts include each skill’s bundled file entries, not all files in upstream repositories. Categories without skills are excluded; uncategorized skills use General. Missing source, license, or complexity metadata is shown as “Not specified.” Out-of-date, incomplete, failed, unavailable, and missing reports do not count as complete reviews.</p>
       <p>The shortlist sorts by fewest files by default, breaking ties by name and ID; it does not rank task suitability, quality, popularity, or safety. Text footprint counts UTF-8 bytes of catalog file contents (1 KiB = 1,024 bytes). Missing file lists or contents stay unknown and sort last. Script-file counts use common filename extensions, not execution analysis. Comparisons and filters are stored only in the page URL so you can bookmark your decision.</p>
-    </section>
+    </details>
   </div>
 </Layout>
 
 <style>
-  .dashboard-hero { padding: 4rem 0 3.5rem; background: radial-gradient(ellipse at 80% 10%, rgba(88,166,255,.14), transparent 55%), radial-gradient(ellipse at 10% 100%, rgba(188,140,255,.07), transparent 55%), var(--color-bg-secondary); border-bottom: 1px solid var(--color-border); }
-  .hero-content { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-  h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.045em; margin: 1.2rem 0; }
-  h1 > span { color: var(--color-accent); }
-  .eyebrow { font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--color-accent); margin-bottom: .6rem; }
-  .intro { max-width: 600px; color: var(--color-text-secondary); font-size: .9375rem; line-height: 1.8; }
-  .hero-mark { margin-right: .3rem; }
-  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.4rem; margin-top: 1.75rem; }
-  .hero-actions > a:last-child { font-size: .8125rem; }
-  .snapshot { font-size: .65rem; color: var(--color-text-secondary); margin-top: 1.25rem; }
-  .decision-guide { width: 300px; flex-shrink: 0; padding: 1.5rem; background: rgba(13,17,23,.5); border: 1px solid var(--color-border); border-radius: 14px; transform: rotate(1deg); }
-  .guide-title { text-transform: uppercase; letter-spacing: .1em; font-size: .65rem; color: var(--color-text-secondary); padding-bottom: 1rem; border-bottom: 1px solid var(--color-border); }
-  .decision-guide ol { list-style: none; display: grid; gap: 1.4rem; margin: 1.3rem 0; }
-  .decision-guide li { display: flex; gap: .85rem; }
-  .decision-guide li > span { font-size: .75rem; color: var(--color-accent); font-family: monospace; }
-  .decision-guide strong { font-size: .8125rem; font-weight: 550; }
-  .decision-guide li p { font-size: .6875rem; color: var(--color-text-secondary); margin-top: .15rem; }
-  .guide-footnote { font-size: .7rem; border-top: 1px solid var(--color-border); padding-top: 1rem; color: var(--color-text-secondary); }
-  .hero-content > a { flex-shrink: 0; }
   .dashboard { padding-top: 2rem; }
-  .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-bottom: 3rem; }
-  .metric, .panel { background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
-  .metric { padding: 1.25rem; }
-  .metric dt { font-size: .875rem; font-weight: 500; }
+  .dashboard-header { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; margin-bottom: 1.75rem; }
+  .breadcrumb { display: flex; align-items: center; gap: .6rem; font-size: .75rem; color: var(--color-text-secondary); margin-bottom: 1rem; }
+  .breadcrumb a { color: inherit; }
+  h1 { font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.2; letter-spacing: -.035em; font-weight: 600; margin-bottom: .5rem; }
+  .intro { color: var(--color-text-secondary); font-size: .875rem; }
+  .header-meta { text-align: right; font-size: .75rem; }
+  .snapshot { color: var(--color-text-secondary); margin-bottom: .4rem; font-variant-numeric: tabular-nums; }
+  .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--color-border); padding: 1rem 0; }
+  .metric { display: flex; flex-direction: column-reverse; gap: .2rem; padding: 0 1.5rem; border-left: 1px solid var(--color-border); }
+  .metric:first-child { padding-left: 0; border-left: 0; }
+  .metric dt { font-size: .75rem; font-weight: 400; }
   .metric dt a { color: var(--color-text-secondary); }
-  .metric dd { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.3; font-weight: 650; letter-spacing: -.04em; margin: .6rem 0 .3rem; font-variant-numeric: tabular-nums; }
-  .metric dd.metric-note { font-size: .75rem; color: var(--color-text-secondary); font-weight: 400; line-height: 1.6; letter-spacing: normal; margin: 0; }
-  .panel { padding: 1.5rem; min-width: 0; }
+  .metric dd { font-size: 1.5rem; line-height: 1.3; font-weight: 550; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+  .section-nav { display: flex; gap: 1.5rem; flex-wrap: wrap; padding: 1rem 0; margin-bottom: 1.5rem; font-size: .8125rem; }
+  .section-nav a { color: var(--color-text-secondary); }
+  .section-nav a:first-child { color: var(--color-text); }
+  .panel { padding: 1.5rem 0; min-width: 0; border-top: 1px solid var(--color-border); }
   .panel-heading { display: flex; justify-content: space-between; align-items: start; gap: 2rem; margin-bottom: 1.5rem; }
   h2 { font-size: 1.2rem; line-height: 1.4; margin-bottom: .4rem; }
   .panel-heading p:not(.eyebrow), .muted { color: var(--color-text-secondary); font-size: .875rem; }
   .review-panel { margin-bottom: 1.5rem; }
   .coverage-stat { max-width: 240px; flex-shrink: 0; text-align: right; }
-  .coverage-stat strong { display: block; font-size: 2.5rem; line-height: 1.2; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .coverage-stat strong { display: block; font-size: 2rem; line-height: 1.2; font-weight: 550; font-variant-numeric: tabular-nums; }
   .coverage-stat strong span { font-size: 1.25rem; margin-left: .15rem; }
   .coverage-stat > span { display: block; font-size: .75rem; color: var(--color-text-secondary); margin-top: .4rem; }
-  .coverage-bar { height: 10px; display: flex; background: var(--color-bg-tertiary); border-radius: 8px; overflow: hidden; margin-bottom: 1.5rem; }
+  .coverage-bar { height: 6px; display: flex; background: var(--color-bg-tertiary); overflow: hidden; margin-bottom: 1.5rem; }
   .complete-no-findings { background: #58a6ff; }
   .complete-with-findings { background: #bc8cff; }
   .incomplete { background: #d29922; }
@@ -209,7 +195,7 @@ const metrics = [
   .review-value span { color: var(--color-text-secondary); font-size: .8125rem; font-weight: 400; }
   .review-description { font-size: .75rem; color: var(--color-text-secondary); }
   .review-note { border-top: 1px solid var(--color-border); margin-top: 1.5rem; padding-top: 1rem; font-size: .8125rem; color: var(--color-text-secondary); }
-  .distribution-grid { display: grid; grid-template-columns: 1.1fr 1fr; align-items: start; gap: 1.5rem; }
+  .distribution-grid { display: grid; grid-template-columns: 1.1fr 1fr; align-items: start; gap: 3rem; }
   .side-panels { display: grid; gap: 1.5rem; min-width: 0; }
   .category-list { display: grid; gap: 1.2rem; list-style: none; }
   .category-list a { display: flex; align-items: center; gap: .85rem; }
@@ -231,21 +217,20 @@ const metrics = [
   .metadata-insight { margin-top: 1rem; font-size: .75rem; padding: .8rem; border-left: 2px solid var(--color-accent); background: var(--color-bg); color: var(--color-text-secondary); }
   .review-breakdown summary { margin-bottom: 0; }
   .review-breakdown[open] summary { margin-bottom: 1.5rem; }
-  .data-note { margin-top: 2rem; max-width: 920px; }
-  .data-note h2 { font-size: 1rem; }
+  .data-note { margin-top: 2rem; border-top: 1px solid var(--color-border); padding-top: 1.25rem; }
   .data-note p { font-size: .8125rem; color: var(--color-text-secondary); margin-top: .5rem; }
   .empty-state { margin-bottom: 1.5rem; padding: 1rem; border: 1px dashed var(--color-border); border-radius: var(--radius-md); }
-  #sources, #about-data, #categories-heading { scroll-margin-top: 6rem; }
+  #sources, #about-data, #categories-heading, #review-heading { scroll-margin-top: 6rem; }
   @media (max-width: 960px) {
-    .metrics, .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .distribution-grid { grid-template-columns: 1fr; }
-    .hero-content { align-items: start; flex-direction: column; gap: 1.25rem; }
-    .decision-guide { display: none; }
   }
-  @media (max-width: 480px) {
-    .dashboard-hero { padding: 2rem 0; }
-    .panel { padding: 1rem; }
-    .metric { padding: 1rem; }
+  @media (max-width: 600px) {
+    .dashboard-header { align-items: start; flex-direction: column; gap: 1rem; }
+    .header-meta { text-align: left; }
+    .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 0; }
+    .metric:nth-child(odd) { padding-left: 0; border-left: 0; }
+    .section-nav { gap: .6rem 1.25rem; }
     .panel-heading { flex-direction: column; gap: 1rem; }
     .coverage-stat { text-align: left; max-width: none; }
     .category-label { flex-wrap: wrap; gap: .1rem .6rem; }

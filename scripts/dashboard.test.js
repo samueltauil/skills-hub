@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { aggregateDashboard, buildDecisionCatalog } from '../site/src/data/dashboard.js';
-import { selectCandidates, toggleComparison, formatFootprint, focusComparisonFallback } from '../site/src/data/dashboard-selection.js';
+import { selectCandidates, toggleComparison, formatFootprint, comparisonRows, focusComparisonFallback } from '../site/src/data/dashboard-selection.js';
 import { collectSkill, errorReport, validateResponse } from './skill-review.js';
 
 function skill(id, metadata = {}) {
@@ -169,6 +169,28 @@ test('removing a bookmarked comparison outside the shortlist restores visible fo
   const remaining = control('remaining comparison');
   focusComparisonFallback([remaining, candidate], search);
   assert.equal(focused, 'remaining comparison');
+});
+
+test('comparison rows keep selection order and distinguish unknown metadata from zero-sized bundles', () => {
+  const known = skill('known', { category: 'testing', source: { repoName: 'org/tests' }, license: 'MIT' });
+  const entries = buildDecisionCatalog([
+    { id: 'unknown', name: 'Unknown' },
+    known,
+    skill('empty', { files: [] }),
+  ], { known: report(known) });
+  const before = structuredClone(entries);
+  const rows = new Map(comparisonRows(entries, [{ id: 'testing', name: 'Testing' }]).map(row => [row.label, row.values]));
+  assert.deepEqual(rows.get('Bundled files'), ['Not specified', '1', '0']);
+  assert.deepEqual(rows.get('Text footprint'), ['Size not specified', '20 B', '0 B']);
+  assert.deepEqual(rows.get('Script files'), ['Not specified', '0', '0']);
+  assert.deepEqual(rows.get('Source'), ['Not specified', 'org/tests', 'Not specified']);
+  assert.deepEqual(rows.get('Category'), ['general', 'Testing', 'general']);
+  assert.deepEqual(rows.get('License'), ['Not specified', 'MIT', 'Not specified']);
+  assert.match(rows.get('Review state')[0], /Not reviewed/);
+  assert.match(rows.get('Review state')[1], /no findings/i);
+  assert.deepEqual(rows.get('Review context'), entries.map(entry => entry.reviewMessage));
+  assert.ok(comparisonRows([], []).every(row => row.values.length === 0));
+  assert.deepEqual(entries, before);
 });
 
 test('report validation catches forged evidence and unfinished file coverage', t => {

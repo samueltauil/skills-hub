@@ -9,15 +9,10 @@ const initial = selectCandidates(entries).slice(0, 6);
 const base = import.meta.env.BASE_URL;
 const categories = dashboard.categories.map(row => ({ ...row, ...getCategory(row.id) })).sort((a, b) => a.name.localeCompare(b.name));
 const tasks = [
-  ['testing', 'Write better tests', '01'],
-  ['documentation', 'Explain a codebase', '02'],
-  ['frontend-ui', 'Build an interface', '03'],
-  ['devops-cicd', 'Ship & automate', '04'],
-  ['api-backend', 'Build an API', '05'],
-  ['code-quality', 'Refactor code', '06'],
-].flatMap(([id, title, index]) => {
+  'testing', 'documentation', 'frontend-ui', 'devops-cicd', 'api-backend', 'code-quality',
+].flatMap(id => {
   const row = categories.find(category => category.id === id);
-  return row ? [{ ...row, title, index }] : [];
+  return row ? [row] : [];
 });
 const blank = { id: '', name: '', category: 'general', source: 'unknown', license: 'Not specified', complexity: 'Not specified', fileCount: null, byteCount: null, scriptCount: null, reviewStatus: 'not-reviewed', reviewLabel: '', reviewCoverage: '', reviewMessage: '', description: '' };
 const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u003c');
@@ -25,27 +20,25 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
 
 <section class="finder" id="find-a-skill" aria-labelledby="finder-heading">
   <div class="finder-heading">
-    <div><p class="eyebrow">01 / Find your fit</p><h2 id="finder-heading">What do you want to get done?</h2><p>Start with a task. Narrow the options. Compare what you’ll actually install.</p></div>
-    <a href="#categories-heading">Explore all {categories.length} categories <span aria-hidden="true">↓</span></a>
+    <h2 id="finder-heading">Explore skills</h2>
+    <a href="#categories-heading">Category overview</a>
   </div>
   <div class="task-grid" aria-label="Task starting points">
     {tasks.map(task => (
       <a href={`${base}skills/?${new URLSearchParams({ category: task.id })}`} data-task={task.id} class="task-link">
-        <span class="task-index" aria-hidden="true">{task.index}</span>
-        <span><strong>{task.title}</strong><small>{task.count.toLocaleString('en-US')} skills in {task.name}</small></span>
-        <span class="task-arrow" aria-hidden="true">↗</span>
+        <span>{task.name}</span><span class="task-count">{task.count.toLocaleString('en-US')}</span>
       </a>
     ))}
   </div>
 
   <form id="decision-filters" hidden aria-label="Find skills for your task">
     <div class="primary-filters">
-      <label class="search-field"><span>Describe your task</span><input type="search" name="q" placeholder="Try “playwright”, “API” or “documentation”" /></label>
+      <label class="search-field"><span>Search skills</span><input type="search" name="q" placeholder="Name, tool, or task" /></label>
       <label><span>Category</span><select name="category"><option value="">All categories</option>{categories.map(row => <option value={row.id}>{row.name} ({row.count})</option>)}</select></label>
-      <label><span>Sort candidates</span><select name="sort"><option value="files">Fewest bundled files</option><option value="bytes">Smallest text footprint</option><option value="name">Name (A–Z)</option></select></label>
+      <label><span>Sort by</span><select name="sort"><option value="files">Fewest bundled files</option><option value="bytes">Smallest text footprint</option><option value="name">Name (A–Z)</option></select></label>
     </div>
     <details class="refine">
-      <summary>Refine by license, complexity, source or review</summary>
+      <summary>More filters</summary>
       <div class="advanced-filters">
         <label><span>License</span><select name="license"><option value="">All licenses</option>{dashboard.licenses.map(row => <option value={row.id}>{row.id} ({row.count})</option>)}</select></label>
         <label><span>Complexity label</span><select name="complexity"><option value="">All labels</option>{dashboard.complexities.map(row => <option value={row.id}>{row.id} ({row.count})</option>)}</select></label>
@@ -59,21 +52,25 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
   <noscript><p class="fallback">Enable JavaScript for live filtering and comparison. Task links, category links, and skill details work without it.</p></noscript>
 
   <div class="shortlist-heading">
-    <div><h3>Candidate shortlist</h3><p id="candidate-count" role="status">Showing {initial.length} of {entries.length.toLocaleString('en-US')} matching skills</p></div>
+    <p id="candidate-count" role="status">Showing {initial.length} of {entries.length.toLocaleString('en-US')} matching skills</p>
     <button id="reset-candidates" type="button" hidden>Reset filters</button>
   </div>
   <p class="selection-note" id="selection-note">Ordered by fewest bundled files, then name. A smaller bundle is not a quality or safety recommendation.</p>
-  <div id="candidate-list" class="candidate-grid">{initial.map(entry => <DashboardCandidate entry={entry} />)}</div>
+  <div class="selection-toolbar" id="selection-toolbar">
+    <p id="comparison-status" role="status">Select up to 3 skills to compare.</p>
+    <div><a id="comparison-jump" href="#compare-skills" hidden>Compare selected</a><button id="clear-comparison" type="button" hidden>Clear</button></div>
+  </div>
+  <div id="candidate-list" class="candidate-list">{initial.map(entry => <DashboardCandidate entry={entry} />)}</div>
   <p id="candidate-empty" hidden>No skills match these filters. Try fewer search terms or reset your filters.</p>
   <button type="button" id="more-candidates" class="btn btn-secondary" hidden>Show 6 more candidates</button>
 
-  <section class="comparison" aria-labelledby="comparison-heading" id="compare-skills">
+  <section class="comparison" aria-labelledby="comparison-heading" id="compare-skills" hidden>
     <div class="comparison-heading">
-      <div><p class="eyebrow">02 / Make the call</p><h3 id="comparison-heading">Compare before you commit</h3></div>
-      <button id="clear-comparison" type="button" hidden>Clear comparison</button>
+      <h3 id="comparison-heading">Skill comparison</h3>
+      <a href="#decision-filters">Back to search</a>
     </div>
-    <p id="comparison-status" role="status">Choose up to 3 candidates to compare their bundle, license and review context side by side.</p>
-    <div id="comparison-list" class="candidate-grid"></div>
+    <p class="comparison-help" id="comparison-help">The same fields, side by side. Scroll the table horizontally on smaller screens.</p>
+    <div id="comparison-list" class="comparison-scroll" role="region" aria-labelledby="comparison-heading" aria-describedby="comparison-help" tabindex="0"></div>
     <p class="comparison-note">Check task fit in the usage example, then inspect the files and license. Script counts identify common script extensions, not whether a skill executes them. Text footprint is UTF-8 catalog content, not download size or token usage.</p>
   </section>
   <template id="candidate-template"><DashboardCandidate entry={blank} /></template>
@@ -81,7 +78,7 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
 </section>
 
 <script>
-  import { selectCandidates, toggleComparison, formatFootprint, focusComparisonFallback } from '../data/dashboard-selection.js';
+  import { selectCandidates, toggleComparison, formatFootprint, comparisonRows, focusComparisonFallback } from '../data/dashboard-selection.js';
   import type { DecisionEntry, DecisionFilters } from '../data/dashboard-selection.js';
   type DecisionCategory = ReturnType<typeof import('../data/categories').getCategory> & { count: number; percentage: number };
   interface DecisionPayload {
@@ -99,6 +96,9 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
   const reset = document.getElementById('reset-candidates') as HTMLButtonElement;
   const clear = document.getElementById('clear-comparison') as HTMLButtonElement;
   const status = document.getElementById('comparison-status')!;
+  const comparison = document.getElementById('compare-skills')!;
+  const comparisonJump = document.getElementById('comparison-jump')!;
+  const selectionToolbar = document.getElementById('selection-toolbar')!;
   const byId = new Map(entries.map(entry => [entry.id, entry]));
   let selected: string[] = [];
   let limit = 6;
@@ -118,7 +118,7 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
     for (const id of selected) query.append('compare', id);
     history.replaceState(null, '', `${location.pathname}${query.size ? `?${query}` : ''}${location.hash}`);
   }
-  function card(entry: DecisionEntry, comparison = false) {
+  function card(entry: DecisionEntry) {
     const element = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
     element.dataset.candidate = entry.id;
     const fields = {
@@ -148,25 +148,66 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
     const active = selected.includes(entry.id);
     button.setAttribute('aria-pressed', String(active));
     button.setAttribute('aria-label', `${active ? 'Remove' : 'Compare'} ${entry.name}`);
-    button.textContent = active ? (comparison ? 'Remove' : '✓ Selected') : '+ Compare';
+    button.textContent = active ? 'Selected' : 'Compare';
     button.disabled = !active && selected.length === 3;
     return element;
   }
   function renderComparisons() {
-    compareList.replaceChildren(...selected.flatMap(id => {
+    const compared = selected.flatMap(id => {
       const entry = byId.get(id);
-      return entry ? [card(entry, true)] : [];
-    }));
+      return entry ? [entry] : [];
+    });
+    const table = document.createElement('table');
+    table.style.minWidth = `${9.5 + compared.length * 11}rem`;
+    const caption = table.createCaption();
+    caption.textContent = 'Selected skill details';
+    const header = table.createTHead().insertRow();
+    const corner = document.createElement('th');
+    corner.scope = 'col';
+    corner.textContent = 'Attribute';
+    header.append(corner);
+    for (const entry of compared) {
+      const cell = document.createElement('th');
+      cell.scope = 'col';
+      const name = document.createElement('a');
+      name.href = `${base}skills/${encodeURIComponent(entry.id)}/`;
+      name.textContent = entry.name;
+      const example = document.createElement('a');
+      example.href = `${name.getAttribute('href')}#usage-example`;
+      example.textContent = 'Usage example';
+      example.className = 'comparison-example';
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.dataset.compare = entry.id;
+      remove.setAttribute('aria-label', `Remove ${entry.name} from comparison`);
+      remove.textContent = 'Remove';
+      cell.append(name, example, remove);
+      header.append(cell);
+    }
+    const body = table.createTBody();
+    for (const { label, values } of comparisonRows(compared, categories)) {
+      const row = body.insertRow();
+      const heading = document.createElement('th');
+      heading.scope = 'row';
+      heading.textContent = label;
+      row.append(heading);
+      for (const value of values) row.insertCell().textContent = value;
+    }
+    compareList.replaceChildren(...(compared.length ? [table] : []));
+    comparison.hidden = compared.length === 0;
+    comparisonJump.hidden = compared.length === 0;
+    comparisonJump.textContent = `Compare selected (${compared.length})`;
+    selectionToolbar.dataset.active = String(compared.length > 0);
     status.textContent = selected.length
-      ? `${selected.length} of 3 comparison slots filled. ${selected.length === 3 ? 'Remove a skill to choose another.' : 'Add another candidate to compare.'} Selections stay when you change filters.`
-      : 'Choose up to 3 candidates to compare their bundle, license and review context side by side.';
+      ? `${selected.length} of 3 selected. ${selected.length === 3 ? 'Remove a skill to add another.' : 'Selections stay when you change filters.'}`
+      : 'Select up to 3 skills to compare.';
     clear.hidden = selected.length === 0;
     for (const button of list.querySelectorAll<HTMLButtonElement>('[data-compare]')) {
       const active = selected.includes(button.dataset.compare!);
       button.setAttribute('aria-pressed', String(active));
       const entry = byId.get(button.dataset.compare!);
       if (entry) button.setAttribute('aria-label', `${active ? 'Remove' : 'Compare'} ${entry.name}`);
-      button.textContent = active ? '✓ Selected' : '+ Compare';
+      button.textContent = active ? 'Selected' : 'Compare';
       button.disabled = !active && selected.length === 3;
     }
   }
@@ -230,55 +271,68 @@ const payload = JSON.stringify({ entries, categories, base }).replace(/</g, '\\u
 
 <style>
   .finder { scroll-margin-top: 6rem; margin-bottom: 3rem; }
-  .finder-heading { display: flex; justify-content: space-between; gap: 1.5rem; align-items: end; margin-bottom: 1.5rem; }
-  .eyebrow { color: var(--color-accent); font-size: .7rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; margin-bottom: .5rem; }
-  h2 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.25; letter-spacing: -.03em; margin-bottom: .7rem; }
-  .finder-heading p:not(.eyebrow), .finder-heading > a { font-size: .8125rem; }
-  .finder-heading p:not(.eyebrow) { color: var(--color-text-secondary); }
-  .finder-heading > a { flex-shrink: 0; }
-  .task-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; margin-bottom: 1.5rem; }
-  .task-link { padding: 1rem; border: 1px solid var(--color-border); border-radius: 10px; display: flex; align-items: center; gap: .8rem; background: var(--color-bg-secondary); color: var(--color-text); text-decoration: none; }
-  .task-link:hover, .task-link[aria-current] { border-color: var(--color-accent); background: rgba(88,166,255,.06); }
-  .task-index { color: var(--color-accent); font-family: monospace; font-size: .75rem; }
-  .task-link strong { display: block; font-size: .875rem; font-weight: 550; }
-  .task-link small { display: block; color: var(--color-text-secondary); font-size: .65rem; margin-top: .25rem; }
-  .task-arrow { margin-left: auto; color: var(--color-text-secondary); }
-  form { padding: 1.25rem; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-secondary); }
-  .primary-filters { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: .8rem; }
-  label { display: flex; flex-direction: column; gap: .45rem; min-width: 0; font-size: .7rem; color: var(--color-text-secondary); }
-  input, select { width: 100%; min-width: 0; height: 42px; padding: .6rem .7rem; font: inherit; font-size: .8125rem; background: var(--color-bg); color: var(--color-text); border: 1px solid var(--color-border); border-radius: 6px; }
+  .finder-heading, .shortlist-heading, .comparison-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+  .finder-heading { margin-bottom: 1rem; }
+  h2, h3 { font-size: 1.125rem; font-weight: 550; letter-spacing: -.015em; }
+  .finder-heading > a, .comparison-heading > a { font-size: .75rem; }
+  .task-grid { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+  .task-link { padding: .4rem .65rem; border: 1px solid var(--color-border); border-radius: 4px; display: flex; align-items: center; gap: .65rem; color: var(--color-text-secondary); text-decoration: none; font-size: .75rem; }
+  .task-link:hover, .task-link[aria-current] { border-color: var(--color-accent); color: var(--color-text); }
+  .task-count { font-size: .6875rem; font-variant-numeric: tabular-nums; opacity: .8; }
+  form { padding: 1rem; background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-radius: 4px; }
+  #decision-filters { scroll-margin-top: 6rem; }
+  .primary-filters { display: grid; grid-template-columns: 1.8fr 1fr 1fr; gap: .8rem; }
+  label { display: flex; flex-direction: column; gap: .4rem; min-width: 0; font-size: .75rem; color: var(--color-text-secondary); }
+  input, select { width: 100%; min-width: 0; min-height: 44px; padding: .6rem .7rem; font: inherit; font-size: .8125rem; background: var(--color-bg); color: var(--color-text); border: 1px solid var(--color-border); border-radius: 4px; }
   input::placeholder { color: var(--color-text-secondary); opacity: 1; }
-  .refine { margin-top: 1rem; }
-  summary { width: fit-content; cursor: pointer; font-size: .75rem; color: var(--color-accent); }
+  .refine { margin-top: .75rem; }
+  summary { width: fit-content; cursor: pointer; font-size: .75rem; color: var(--color-text-secondary); }
   .advanced-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin: 1rem 0; }
-  .filter-note, .selection-note, .comparison-note, .fallback { font-size: .75rem; color: var(--color-text-secondary); line-height: 1.7; }
-  .shortlist-heading, .comparison-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.75rem; margin-bottom: .65rem; }
-  h3 { font-size: 1rem; margin-bottom: .3rem; }
-  #candidate-count, #comparison-status { color: var(--color-text-secondary); font-size: .75rem; }
-  .selection-note { margin-bottom: 1rem; }
-  .candidate-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
-  #more-candidates { margin: 1.25rem auto 0; }
+  .filter-note, .selection-note, .comparison-note, .comparison-help, .fallback { font-size: .75rem; color: var(--color-text-secondary); line-height: 1.6; }
+  .shortlist-heading { margin-top: 1.25rem; margin-bottom: .35rem; }
+  #candidate-count { font-size: .8125rem; font-variant-numeric: tabular-nums; }
+  #comparison-status { font-size: .75rem; color: var(--color-text-secondary); }
+  .selection-note { margin-bottom: .75rem; }
+  .selection-toolbar { display: flex; justify-content: space-between; align-items: center; gap: .5rem 1rem; flex-wrap: wrap; padding: .75rem 0; border-bottom: 1px solid var(--color-border); }
+  .selection-toolbar[data-active="true"] { position: sticky; top: 4.5rem; z-index: 5; padding: .75rem 1rem; background: var(--color-bg-secondary); border: 1px solid var(--color-border); border-left: 2px solid var(--color-accent); }
+  .selection-toolbar > div { display: flex; gap: 1rem; align-items: center; }
+  #comparison-jump { font-size: .8125rem; font-weight: 550; }
+  .candidate-list { min-width: 0; }
+  #more-candidates { margin: 1rem auto 0; }
   #more-candidates:not([hidden]) { display: block; }
-  #reset-candidates, #clear-comparison { color: var(--color-accent); border: 0; background: transparent; font: inherit; font-size: .75rem; cursor: pointer; }
-  #candidate-empty { padding: 2rem 1rem; border: 1px dashed var(--color-border); border-radius: 10px; font-size: .875rem; color: var(--color-text-secondary); }
-  .comparison { border: 1px solid var(--color-border); border-top: 2px solid var(--color-accent); border-radius: 12px; background: var(--color-bg-secondary); padding: 1.25rem; margin-top: 2rem; scroll-margin-top: 6rem; }
-  .comparison-heading { margin-top: 0; }
-  .comparison h3 { font-size: 1.25rem; }
-  #comparison-list:not(:empty) { margin: 1.25rem 0; }
-  .comparison-note { margin-top: 1rem; max-width: 85ch; }
-  input:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
-  @media (max-width: 960px) {
-    .task-grid, .candidate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .finder-heading { align-items: start; flex-direction: column; gap: .75rem; }
+  #reset-candidates, #clear-comparison { min-height: 2rem; color: var(--color-text-secondary); border: 0; background: transparent; font: inherit; font-size: .75rem; cursor: pointer; }
+  #candidate-empty { padding: 2rem 1rem; border-bottom: 1px solid var(--color-border); font-size: .875rem; color: var(--color-text-secondary); }
+  .comparison { margin-top: 2.5rem; scroll-margin-top: 8rem; min-width: 0; }
+  .comparison-heading { margin-bottom: .5rem; }
+  .comparison-help { margin-bottom: 1rem; }
+  .comparison-scroll { overflow: auto; max-height: 70vh; border: 1px solid var(--color-border); }
+  .comparison-scroll :global(table) { border-collapse: separate; border-spacing: 0; width: 100%; table-layout: fixed; font-size: .8125rem; }
+  .comparison-scroll :global(caption) { text-align: left; padding: .75rem 1rem; color: var(--color-text-secondary); font-size: .75rem; }
+  .comparison-scroll :global(th), .comparison-scroll :global(td) { padding: .85rem 1rem; text-align: left; vertical-align: top; border-top: 1px solid var(--color-border); border-right: 1px solid var(--color-border); overflow-wrap: anywhere; }
+  .comparison-scroll :global(tr > :last-child) { border-right: 0; }
+  .comparison-scroll :global(th) { font-weight: 500; background: var(--color-bg-secondary); }
+  .comparison-scroll :global(th:first-child) { width: 9.5rem; position: sticky; left: 0; z-index: 1; }
+  .comparison-scroll :global(thead th) { position: sticky; top: 0; z-index: 2; }
+  .comparison-scroll :global(thead th:first-child) { z-index: 3; }
+  .comparison-scroll :global(tbody th) { color: var(--color-text-secondary); font-size: .75rem; }
+  .comparison-scroll :global(thead a) { display: block; color: var(--color-text); }
+  .comparison-scroll :global(.comparison-example) { font-size: .75rem; color: var(--color-accent); font-weight: 400; margin-top: .5rem; }
+  .comparison-scroll :global(button) { display: block; min-height: 2rem; border: 0; padding: 0; margin-top: .4rem; background: transparent; color: var(--color-text-secondary); font: inherit; font-size: .75rem; cursor: pointer; }
+  .comparison-note { margin-top: 1rem; max-width: 90ch; }
+  input:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible, summary:focus-visible, .comparison-scroll:focus-visible, .comparison-scroll :global(a:focus-visible), .comparison-scroll :global(button:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+  @media (max-width: 800px) {
     .primary-filters, .advanced-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .search-field { grid-column: 1 / -1; }
+    .selection-toolbar[data-active="true"] { position: static; }
+    .comparison { scroll-margin-top: 6rem; }
   }
-  @media (max-width: 600px) {
-    .task-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
-    .task-link { padding: .8rem; gap: .5rem; align-items: start; }
-    .task-index, .task-arrow { display: none; }
-    .task-link strong { font-size: .8rem; }
-    .candidate-grid, .advanced-filters { grid-template-columns: 1fr; }
-    form, .comparison { padding: 1rem; }
+  @media (max-width: 480px) {
+    .primary-filters, .advanced-filters { grid-template-columns: 1fr; }
+    .finder-heading { align-items: start; }
+    .task-grid { gap: .4rem; }
+    .task-link { font-size: .6875rem; }
+  }
+  @media (max-height: 500px) {
+    .comparison-scroll { max-height: none; }
   }
 </style>

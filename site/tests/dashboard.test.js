@@ -102,3 +102,15 @@ test('decision workspace renders real candidates, task drilldowns and a safe com
   assert.match(html, /Ordered by fewest bundled files, then name/);
   assert.match(html, /<noscript>/);
 });
+
+test('workspace keeps results primary and comparison progressively disclosed with accessible navigation', () => {
+  assert.equal((html.match(/<h1\b/g) || []).length, 1);
+  assert.match(html, /<nav[^>]*aria-label="Dashboard sections"/);
+  assert.ok(html.indexOf('id="find-a-skill"') < html.indexOf('aria-labelledby="review-heading"'));
+  assert.match(html, /id="candidate-list" class="candidate-list"/);
+  assert.match(html, /class="candidate-review"[^>]*data-state=/);
+  assert.match(html, /<section[^>]*id="compare-skills" hidden/);
+  assert.match(html, /id="comparison-jump" href="#compare-skills" hidden/);
+  assert.match(html, /id="comparison-list"[^>]*role="region"[^>]*aria-labelledby="comparison-heading"[^>]*tabindex="0"/);
+  assert.match(html, /<details[^>]*id="about-data"/);
+});
