@@ -38,51 +38,81 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
   description={`Explore ${skillsData.skills.length} curated Agent Skills for GitHub Copilot. Browse categories, inspect source files, and install skills as Agent Plugins in your terminal or editor.`}
 >
   <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-bg">
-      <div class="hero-glow hero-glow-1"></div>
-      <div class="hero-glow hero-glow-2"></div>
-    </div>
+  <section class="hero" aria-labelledby="hero-heading">
     <div class="container hero-content">
-      <h1 class="hero-title">
-        <span class="title-line">Skills <span class="title-accent">Hub</span></span>
-      </h1>
-      <p class="hero-subtitle">
-        Explore {skillsData.skills.length} curated Agent Skills, packaged individually as Agent Plugins for GitHub Copilot.
-      </p>
-      <div class="hero-search">
-        <SearchBar placeholder="Search for skills..." id="hero-search" />
-      </div>
-      <div class="hero-stats">
-        <div class="stat-card">
-          <span class="stat-value">{skillsData.skills.length}</span>
-          <span class="stat-label">Skills</span>
+      <div class="hero-intro">
+        <p class="hero-eyebrow">Skills Hub <span aria-hidden="true">/</span> The agent skills catalog</p>
+        <h1 class="hero-title" id="hero-heading">
+          Agent Skills for <span>GitHub Copilot.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Find reusable instructions for the work ahead. Explore skills, inspect their source files,
+          and install what fits your workflow—as individual Agent Plugins.
+        </p>
+        <div class="hero-search" role="search" aria-label="Search the skills catalog">
+          <label for="hero-search">What are you working on?</label>
+          <div class="hero-search-controls">
+            <SearchBar placeholder="Search skills, tools, or tasks" id="hero-search" />
+            <button type="button" class="hero-search-button" id="hero-search-button" hidden>Search</button>
+          </div>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-card">
-          <span class="stat-value">{categories.length}</span>
-          <span class="stat-label">Categories</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-card">
-          <span class="stat-value">{sourceCount}</span>
-          <span class="stat-label">Sources</span>
+        <div class="hero-actions">
+          <a href={`${import.meta.env.BASE_URL}skills/`} class="btn hero-browse">Browse all skills <span aria-hidden="true">→</span></a>
+          <a href={`${import.meta.env.BASE_URL}dashboard/`} class="hero-compare">Compare skills <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
+      <aside class="catalog-panel" aria-labelledby="catalog-heading">
+        <div class="catalog-heading">
+          <p class="hero-eyebrow">Inside the catalog</p>
+          <h2 id="catalog-heading">Start with your kind of work.</h2>
+        </div>
+        <dl class="hero-stats">
+          <div class="stat-card" data-catalog-metric="skills" data-count={skillsData.skills.length}>
+            <dt>Skills</dt>
+            <dd>{skillsData.skills.length}</dd>
+          </div>
+          <div class="stat-card" data-catalog-metric="categories" data-count={categories.length}>
+            <dt>Categories</dt>
+            <dd>{categories.length}</dd>
+          </div>
+          <div class="stat-card" data-catalog-metric="sources" data-count={sourceCount}>
+            <dt>Source repos</dt>
+            <dd>{sourceCount}</dd>
+          </div>
+        </dl>
+        <ul class="catalog-categories" aria-label="Largest categories by skill count">
+          {categories.slice(0, 4).map(category => (
+            <li>
+              <a href={`${import.meta.env.BASE_URL}categories/${encodeURIComponent(category.id)}/`}>
+                <span>{category.name}</span>
+                <span class="category-count">{category.count} skills <span aria-hidden="true">↗</span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a class="catalog-all" href={`${import.meta.env.BASE_URL}categories/`}>Explore all categories <span aria-hidden="true">→</span></a>
+      </aside>
+
       <div class="hero-cli">
-        <p class="cli-label">Install a skill with GitHub Copilot CLI</p>
+        <div class="cli-intro">
+          <p class="cli-label">From discovery to your workflow</p>
+          <p>Install with GitHub Copilot CLI</p>
+          <a class="cli-vscode-link" href={vscodeAddMarketplace}>Or set up in VS Code <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="cli-example">
         <div class="cli-command">
           <pre><code>{pluginInstallCommands}</code></pre>
-          <button class="cli-copy-btn" id="cli-copy-btn" title="Copy install commands" aria-label="Copy plugin install commands">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <button type="button" class="cli-copy-btn" id="cli-copy-btn" title="Copy install commands" aria-label="Copy plugin install commands" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
               <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
             </svg>
           </button>
         </div>
-        <p class="cli-hint">Replace <code>&lt;skill-id&gt;</code> with the ID on any skill page.</p>
-        <a class="cli-vscode-link" href={vscodeAddMarketplace}>Set up the marketplace in VS Code</a>
+        <p class="cli-hint">Replace <code>&lt;skill-id&gt;</code> with an ID from the catalog. <a href="#install-heading">Installation guide</a></p>
+        <p id="hero-copy-status" class="copy-status" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </div>
   </section>
@@ -178,184 +208,153 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
 
 <style>
   .hero {
-    position: relative;
-    text-align: center;
-    padding: 5rem 0 4rem;
-    overflow: hidden;
+    padding: 4.5rem 0 2rem;
     border-bottom: 1px solid var(--color-border);
   }
 
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, var(--color-bg-secondary) 0%, var(--color-bg) 100%);
-    z-index: 0;
-  }
-
-  .hero-glow {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(100px);
-    opacity: 0.4;
-    animation: pulse 8s ease-in-out infinite;
-  }
-
-  .hero-glow-1 {
-    width: 400px;
-    height: 400px;
-    background: var(--color-accent);
-    top: -150px;
-    left: 20%;
-    animation-delay: 0s;
-  }
-
-  .hero-glow-2 {
-    width: 300px;
-    height: 300px;
-    background: #a855f7;
-    bottom: -100px;
-    right: 20%;
-    animation-delay: 4s;
-  }
-
-  @keyframes pulse {
-    0%, 100% {
-      transform: scale(1);
-      opacity: 0.3;
-    }
-    50% {
-      transform: scale(1.1);
-      opacity: 0.5;
-    }
-  }
-
   .hero-content {
-    position: relative;
-    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 3rem;
+    align-items: start;
   }
+
+  .hero-intro, .cli-example { min-width: 0; }
+
+  .hero-eyebrow {
+    color: var(--color-text-secondary);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .hero-eyebrow > span { margin: 0 0.5rem; color: var(--color-accent); }
 
   .hero-title {
-    font-size: 4rem;
-    font-weight: 800;
-    line-height: 1.1;
-    margin-bottom: 1.5rem;
-    letter-spacing: -0.02em;
-    animation: fadeInUp 0.6s ease-out 0.1s both;
+    font-size: clamp(2.5rem, 4.8vw, 3.75rem);
+    font-weight: 650;
+    line-height: 1.08;
+    margin: 1.25rem 0 1.5rem;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
   }
 
-  .title-line {
-    color: var(--color-text);
-  }
-
-  .title-accent {
-    background: linear-gradient(135deg, var(--color-accent) 0%, #a855f7 50%, var(--color-accent) 100%);
-    background-size: 200% auto;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    animation: shimmer 3s linear infinite;
-  }
-
-  @keyframes shimmer {
-    0% {
-      background-position: 0% center;
-    }
-    100% {
-      background-position: 200% center;
-    }
-  }
-
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
+  .hero-title > span { display: block; color: var(--color-accent); }
 
   .hero-subtitle {
-    font-size: 1.25rem;
+    font-size: 1.0625rem;
     color: var(--color-text-secondary);
-    max-width: 600px;
-    margin: 0 auto 2.5rem;
-    line-height: 1.6;
-    animation: fadeInUp 0.6s ease-out 0.2s both;
+    max-width: 34rem;
+    line-height: 1.75;
+    margin-bottom: 2rem;
   }
 
-  .hero-search {
+  .hero-search label {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-search-controls {
     display: flex;
-    justify-content: center;
-    margin-bottom: 2rem;
-    animation: fadeInUp 0.6s ease-out 0.3s both;
+    gap: 0.5rem;
+  }
+
+  .hero-search :global(.search-container) { flex: 1; min-width: 0; max-width: none; }
+  .hero-search :global(.search-input) { min-height: 3rem; }
+
+  .hero-search-button {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-tertiary);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .hero-search-button:hover { border-color: var(--color-text-secondary); }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-top: 1rem; }
+  .hero-browse { min-height: 2.75rem; background: var(--color-text); color: var(--color-bg); font-weight: 600; }
+  .hero-browse:hover { background: #fff; color: var(--color-bg); text-decoration: none; }
+  .hero-compare { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; font-size: 0.875rem; color: var(--color-text); }
+  .hero a:focus-visible, .hero button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+
+  .catalog-panel {
+    min-width: 0;
+    margin-top: 0.25rem;
+    padding: 1.5rem;
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+  }
+
+  .catalog-heading h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    margin-top: 0.625rem;
   }
 
   .hero-stats {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1.5rem;
-    animation: fadeInUp 0.6s ease-out 0.4s both;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 1.5rem 0;
   }
 
   .stat-card {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.25rem;
+    flex-direction: column-reverse;
+    gap: 0.125rem;
   }
 
-  .stat-value {
-    font-size: 1.75rem;
-    font-weight: 700;
-    color: var(--color-text);
-  }
+  .stat-card + .stat-card { border-left: 1px solid var(--color-border); padding-left: 0.75rem; }
 
-  .stat-label {
-    font-size: 0.75rem;
-    color: var(--color-text-secondary);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
+  .stat-card dd { font-size: 1.75rem; font-weight: 600; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .stat-card dt { font-size: 0.6875rem; color: var(--color-text-secondary); }
 
-  .stat-divider {
-    width: 1px;
-    height: 2.5rem;
-    background: linear-gradient(180deg, transparent, var(--color-border), transparent);
-  }
+  .catalog-categories { list-style: none; border-top: 1px solid var(--color-border); }
+  .catalog-categories li { border-bottom: 1px solid var(--color-border); }
+  .catalog-categories a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.875rem 0; color: var(--color-text); font-size: 0.8125rem; }
+  .catalog-categories a > span:first-child { overflow-wrap: anywhere; }
+  .category-count { flex-shrink: 0; color: var(--color-text-secondary); font-size: 0.6875rem; font-variant-numeric: tabular-nums; }
+  .category-count > span { margin-left: 0.5rem; }
+  .catalog-all { display: inline-block; padding: 1rem 0 0.25rem; font-size: 0.8125rem; }
 
   .hero-cli {
-    display: flex;
-    flex-direction: column;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
     align-items: center;
-    gap: 0.5rem;
-    margin-top: 2rem;
-    animation: fadeInUp 0.6s ease-out 0.5s both;
+    gap: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border);
   }
 
   .cli-label {
-    font-size: 0.75rem;
+    font-size: 0.6875rem;
     color: var(--color-text-secondary);
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    margin-bottom: 0.375rem;
   }
 
+  .cli-intro > p + p { font-size: 0.9375rem; font-weight: 500; margin-bottom: 0.25rem; }
+
   .cli-command {
-    display: inline-flex;
+    display: flex;
     align-items: center;
     gap: 0.75rem;
-    width: 100%;
-    max-width: 34rem;
-    padding: 0.625rem 1rem;
+    padding: 0.75rem 1rem;
     background: var(--color-bg-secondary);
     border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    font-family: var(--font-mono);
-    font-size: 0.875rem;
-    color: var(--color-accent);
-    transition: border-color var(--transition-fast, 0.15s ease);
+    border-radius: var(--radius-md);
   }
 
   .cli-command pre {
@@ -365,7 +364,8 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
     padding: 0;
     border: 0;
     background: transparent;
-    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
     overflow-x: auto;
   }
 
@@ -374,24 +374,22 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
     background: transparent;
     color: inherit;
     font-size: 0.75rem;
-    white-space: pre;
-  }
-
-  .cli-command:hover {
-    border-color: var(--color-accent);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
   }
 
   .cli-copy-btn {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 0.25rem;
+    flex-shrink: 0;
+    width: 2.75rem;
+    height: 2.75rem;
     background: transparent;
     border: none;
     color: var(--color-text-secondary);
     cursor: pointer;
     border-radius: var(--radius-sm);
-    transition: all var(--transition-fast, 0.15s ease);
   }
 
   .cli-copy-btn:hover {
@@ -406,6 +404,7 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
   .cli-hint {
     font-size: 0.75rem;
     color: var(--color-text-secondary);
+    margin-top: 0.5rem;
   }
 
   .cli-copy-btn.copied {
@@ -518,27 +517,15 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
 
   @media (max-width: 768px) {
     .hero {
-      padding: 3rem 0 2.5rem;
+      padding: 2.5rem 0 2rem;
     }
 
-    .hero-title {
-      font-size: 2.5rem;
-    }
+    .hero-content { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .hero-title { max-width: 36rem; }
+    .hero-cli { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 
     .hero-subtitle {
       font-size: 1rem;
-    }
-
-    .hero-stats {
-      gap: 1rem;
-    }
-
-    .stat-value {
-      font-size: 1.25rem;
-    }
-
-    .stat-divider {
-      height: 2rem;
     }
 
     .install-steps {
@@ -546,46 +533,54 @@ const sourceCount = new Set(skillsData.skills.map(s => s.source?.repoName).filte
     }
   }
 
+  @media (max-width: 420px) {
+    .hero-search-controls { flex-direction: column; }
+    .hero-search-button { width: 100%; }
+    .catalog-panel { padding: 1rem; }
+    .hero-title { font-size: 2.25rem; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
-    .hero-glow {
-      animation: none;
-    }
-
-    .hero-title,
-    .hero-subtitle,
-    .hero-search,
-    .hero-stats,
-    .hero-cli {
-      animation: none;
-    }
-
-    .title-accent {
-      animation: none;
-    }
+    .hero :global(*) { transition: none; }
   }
 </style>
 
 <script define:vars={{ baseUrl: import.meta.env.BASE_URL, pluginInstallCommands }}>
   const heroSearch = document.getElementById('hero-search');
+  const searchSkills = () => {
+    const query = heroSearch.value.trim();
+    window.location.href = query
+      ? `${baseUrl}skills/?q=${encodeURIComponent(query)}`
+      : `${baseUrl}skills/`;
+  };
   heroSearch?.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      const query = heroSearch.value.trim();
-      if (query) {
-        window.location.href = `${baseUrl}skills/?q=${encodeURIComponent(query)}`;
-      } else {
-        window.location.href = `${baseUrl}skills/`;
-      }
+    if (e.key === 'Enter' && !e.isComposing) {
+      e.preventDefault();
+      searchSkills();
     }
   });
+  const heroSearchButton = document.getElementById('hero-search-button');
+  if (heroSearchButton) {
+    heroSearchButton.hidden = false;
+    heroSearchButton.addEventListener('click', searchSkills);
+  }
 
   // CLI copy button
   const cliCopyBtn = document.getElementById('cli-copy-btn');
-  cliCopyBtn?.addEventListener('click', () => {
-    navigator.clipboard.writeText(pluginInstallCommands).then(() => {
-      cliCopyBtn.classList.add('copied');
-      setTimeout(() => cliCopyBtn.classList.remove('copied'), 2000);
+  const heroCopyStatus = document.getElementById('hero-copy-status');
+  if (cliCopyBtn) {
+    cliCopyBtn.hidden = false;
+    cliCopyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(pluginInstallCommands);
+        cliCopyBtn.classList.add('copied');
+        heroCopyStatus.textContent = 'Install commands copied to clipboard.';
+        setTimeout(() => cliCopyBtn.classList.remove('copied'), 2000);
+      } catch {
+        heroCopyStatus.textContent = 'Could not copy. Select the command text and copy it manually.';
+      }
     });
-  });
+  }
 
   const installCopyStatus = document.getElementById('install-copy-status');
   document.querySelectorAll('.install-copy').forEach(button => {
