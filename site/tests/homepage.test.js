@@ -99,6 +99,8 @@ test('rendered search handles Enter, form submission, empty input, encoding, and
   input.value = 'testing';
   input.handlers.keydown({ key: 'Enter', isComposing: true, preventDefault() { assert.fail('Let the IME handle its confirmation'); } });
   assert.equal(window.location.href, `${base}skills/`);
+  input.handlers.keydown({ key: 'Enter', defaultPrevented: true, preventDefault() { assert.fail('Autocomplete already handled this Enter'); } });
+  assert.equal(window.location.href, `${base}skills/`);
   form.handlers.submit({ preventDefault() {} });
   assert.equal(window.location.href, `${base}skills/?q=testing`);
 });
