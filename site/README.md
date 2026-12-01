@@ -27,14 +27,15 @@ runs the repository's Node.js test suite, including focused analytics tests.
 
 ## Optional traffic measurement
 
-Traffic measurement is **off by default**: an unset or blank measurement ID renders
-no Google scripts and makes no analytics requests. To opt in, create a GA4 property
-and web data stream for `https://skillshub.space`, then copy its actual measurement
-ID. No account or ID is created by this repository.
+Traffic measurement is **off by default**: when both analytics IDs are unset or
+blank, no Google scripts or analytics requests are added. Choose either a direct
+GA4 web stream measurement ID or a Google Tag Manager web container ID.
+No account or ID is created by this repository.
 
 | Build-time variable | Value |
 | --- | --- |
 | `PUBLIC_GA_MEASUREMENT_ID` | Your GA4 measurement ID: `G-` followed by 10 uppercase letters/digits |
+| `PUBLIC_GTM_CONTAINER_ID` | Your Google Tag Manager web container ID, beginning with `GTM-` |
 | `PUBLIC_GOOGLE_SITE_VERIFICATION` | Only the `content` token of Google's verification meta tag |
 | `PUBLIC_BING_SITE_VERIFICATION` | Only the 32-character hexadecimal `content` token of Bing's verification meta tag |
 
@@ -46,13 +47,22 @@ Astro build, not the deploy job. These are public identifiers embedded in genera
 HTML, not secrets. Invalid nonblank values fail the build with the variable name.
 Verification is independent of analytics and never enables tracking.
 
+Set **only one** analytics ID; setting both fails the build to prevent duplicate
+tracking. GTM uses Google's current [web container installation snippet](https://support.google.com/tagmanager/answer/14847097)
+immediately after every page's opening `<head>`. It loads `gtm.js` asynchronously and initializes
+`dataLayer`/`gtag` once. The container owns tag destinations, triggers, and settings:
+to collect Google Analytics data, configure and publish a Google tag with your GA4
+destination inside GTM. Installing the container alone does not create that tag
+or prove that analytics events are being received. The direct-GA4 settings below
+do not apply to tags managed inside GTM.
+
 After changing or removing variables, run **Deploy to GitHub Pages** via
 `workflow_dispatch` (or push to `main`). GitHub Pages serves static files: changing
-a variable alone does not change the deployed site. Clear the measurement variable
-and redeploy to disable tracking.
+a variable alone does not change the deployed site. Clear both analytics ID
+variables and redeploy to disable tracking.
 
-`src/components/Analytics.astro` belongs once in the shared layout's `<head>`.
-It loads Google's tag only when configured and requests the standard pageview on
+`src/components/Analytics.astro` belongs once immediately after the shared layout's
+opening `<head>`. In **direct GA4 mode**, it requests the standard pageview on
 each full page load. It adds no click, copy, search, or other custom events and no
 user IDs. Page locations and referrers omit queries/fragments. To preserve campaign
 acquisition attribution, the tag reads only `utm_source`, `utm_medium`,

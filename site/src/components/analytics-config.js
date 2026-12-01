@@ -7,11 +7,24 @@ function optionalValue(env, name, pattern, expected) {
 }
 
 export function getAnalyticsConfig(env = {}) {
-  return {
+  const config = {
     measurementId: optionalValue(env, 'PUBLIC_GA_MEASUREMENT_ID', /^G-[A-Z0-9]{10}$/, 'a GA4 measurement ID (G- followed by 10 uppercase letters or digits)'),
+    containerId: optionalValue(env, 'PUBLIC_GTM_CONTAINER_ID', /^GTM-[A-Z0-9]+$/, 'a Google Tag Manager container ID (GTM- followed by uppercase letters or digits)'),
     googleVerification: optionalValue(env, 'PUBLIC_GOOGLE_SITE_VERIFICATION', /^[A-Za-z0-9_-]+={0,2}$/, 'the Google verification content token, not an HTML tag'),
     bingVerification: optionalValue(env, 'PUBLIC_BING_SITE_VERIFICATION', /^[A-Fa-f0-9]{32}$/, 'the 32-character hexadecimal Bing verification content token, not an HTML tag'),
   };
+  if (config.measurementId && config.containerId) {
+    throw new Error('Set only one of PUBLIC_GA_MEASUREMENT_ID or PUBLIC_GTM_CONTAINER_ID to avoid duplicate tracking.');
+  }
+  return config;
+}
+
+export function getTagInitializationScript() {
+  return `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+`;
 }
 
 export function getAnalyticsScript(measurementId, pageUrl) {
@@ -23,10 +36,7 @@ export function getAnalyticsScript(measurementId, pageUrl) {
   location.hash = '';
   // Inline script data must not be able to close its containing HTML element.
   const literal = value => JSON.stringify(value).replace(/</g, '\\u003c');
-  return `
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
+  return `${getTagInitializationScript()}
 let pageReferrer = '';
 if (document.referrer) {
   const referrer = new URL(document.referrer);

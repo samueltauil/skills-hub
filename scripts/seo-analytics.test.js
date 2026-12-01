@@ -1,16 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
-import { getAnalyticsConfig, getAnalyticsScript } from '../site/src/components/analytics-config.js';
+import { getAnalyticsConfig, getAnalyticsScript, getTagInitializationScript } from '../site/src/components/analytics-config.js';
 
 // Synthetic IDs are used only in isolated tests, never in deployed configuration.
 const measurementId = `G-${'A'.repeat(10)}`;
+const containerId = `GTM-${'A'.repeat(8)}`;
 
 test('analytics and verification default off, including blank configuration', () => {
   assert.deepEqual(getAnalyticsConfig(), {
-    measurementId: '', googleVerification: '', bingVerification: '',
+    measurementId: '', containerId: '', googleVerification: '', bingVerification: '',
   });
   assert.equal(getAnalyticsConfig({ PUBLIC_GA_MEASUREMENT_ID: ' \n ' }).measurementId, '');
+  assert.equal(getAnalyticsConfig({ PUBLIC_GTM_CONTAINER_ID: ' \n ' }).containerId, '');
   assert.equal(getAnalyticsScript('', 'https://skillshub.space/'), '');
 });
 
@@ -20,10 +22,34 @@ test('valid verification tokens work independently of analytics', () => {
     PUBLIC_BING_SITE_VERIFICATION: 'aB'.repeat(16),
   }), {
     measurementId: '',
+    containerId: '',
     googleVerification: 'google_token-1',
     bingVerification: 'aB'.repeat(16),
   });
   assert.equal(getAnalyticsConfig({ PUBLIC_GA_MEASUREMENT_ID: ` ${measurementId} ` }).measurementId, measurementId);
+});
+
+test('GTM accepts container IDs and rejects mixed loaders or malformed IDs', () => {
+  assert.equal(getAnalyticsConfig({ PUBLIC_GTM_CONTAINER_ID: ` ${containerId} ` }).containerId, containerId);
+  for (const value of [measurementId, 'GTM-', 'GTM-lowercase', `${containerId}"><script>`, 'placeholder']) {
+    assert.throws(() => getAnalyticsConfig({ PUBLIC_GTM_CONTAINER_ID: value }), /PUBLIC_GTM_CONTAINER_ID.*unset/);
+  }
+  assert.throws(() => getAnalyticsConfig({
+    PUBLIC_GTM_CONTAINER_ID: containerId,
+    PUBLIC_GA_MEASUREMENT_ID: measurementId,
+  }), /only one.*duplicate tracking/);
+});
+
+test('GTM initialization preserves queued data and does not invent a GA4 destination', () => {
+  const existing = { event: 'existing-event' };
+  const context = { dataLayer: [existing] };
+  context.window = context;
+  vm.runInNewContext(getTagInitializationScript(), context);
+  assert.equal(context.dataLayer[0], existing);
+  assert.equal(context.dataLayer.length, 2);
+  assert.equal(context.dataLayer[1][0], 'js');
+  assert.equal(Object.prototype.toString.call(context.dataLayer[1][1]), '[object Date]');
+  assert.equal(typeof context.gtag, 'function');
 });
 
 test('invalid IDs and pasted verification tags fail with actionable variable names', () => {

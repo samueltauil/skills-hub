@@ -1,15 +1,21 @@
 ---
-import { getAnalyticsConfig, getAnalyticsScript } from './analytics-config.js';
+import { getAnalyticsConfig, getAnalyticsScript, getTagInitializationScript } from './analytics-config.js';
 
-const { measurementId, googleVerification, bingVerification } = getAnalyticsConfig(import.meta.env);
+const { measurementId, containerId, googleVerification, bingVerification } = getAnalyticsConfig(import.meta.env);
 const pageUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
 ---
 
-{googleVerification && <meta name="google-site-verification" content={googleVerification} />}
-{bingVerification && <meta name="msvalidate.01" content={bingVerification} />}
+{containerId && (
+  <>
+    <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${containerId}`}></script>
+    <script is:inline set:html={getTagInitializationScript()}></script>
+  </>
+)}
 {measurementId && (
   <>
     <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}></script>
     <script is:inline set:html={getAnalyticsScript(measurementId, pageUrl)}></script>
   </>
 )}
+{googleVerification && <meta name="google-site-verification" content={googleVerification} />}
+{bingVerification && <meta name="msvalidate.01" content={bingVerification} />}

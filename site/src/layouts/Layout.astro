@@ -23,6 +23,7 @@ const metadata = createMetadata({
 <!doctype html>
 <html lang="en">
   <head>
+    <Analytics />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={metadata.description} />
@@ -47,7 +48,6 @@ const metadata = createMetadata({
     <script type="application/ld+json" set:html={serializeJsonLd(metadata.jsonLd)} />
     <link rel="icon" type="image/svg+xml" href={`${baseUrl}favicon.svg`} />
     <title>{metadata.title}</title>
-    <Analytics />
   </head>
   <body>
     <header class="header">

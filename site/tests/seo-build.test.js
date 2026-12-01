@@ -87,6 +87,7 @@ test('crawler and LLM discovery files are available at the public root', () => {
 
 test('analytics and verification match the build configuration', () => {
   const measurementId = process.env.PUBLIC_GA_MEASUREMENT_ID?.trim();
+  const containerId = process.env.PUBLIC_GTM_CONTAINER_ID?.trim();
   for (const { url, html } of pages) {
     if (measurementId) {
       const tags = [...html.matchAll(/<script\b[^>]*src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=([^"]+)"[^>]*>/g)];
@@ -95,6 +96,16 @@ test('analytics and verification match the build configuration', () => {
       assert.ok(html.includes(`gtag('config', "${measurementId}"`), `${url}: missing analytics configuration`);
     } else {
       assert.doesNotMatch(html, /https:\/\/www\.googletagmanager\.com\/gtag\/js/, url);
+    }
+    const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/)?.[1] || '';
+    const containerTags = [...html.matchAll(/<script\b[^>]*src="https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=([^"]+)"[^>]*>/g)];
+    assert.equal(containerTags.length, containerId ? 1 : 0, `${url}: GTM loader count`);
+    if (containerId) {
+      assert.equal(containerTags[0][1], containerId);
+      assert.match(containerTags[0][0], /\basync(?:\s|>)/);
+      assert.ok(head.trimStart().startsWith(containerTags[0][0]), `${url}: GTM must immediately follow the opening head`);
+      assert.equal([...head.matchAll(/gtag\('js', new Date\(\)\)/g)].length, 1, `${url}: initialization count`);
+      assert.doesNotMatch(head, /gtag\('config'/, `${url}: GTM owns destination configuration`);
     }
     const meta = metadata(html);
     for (const [variable, name] of [
