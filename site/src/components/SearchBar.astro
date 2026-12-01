@@ -4,9 +4,10 @@ interface Props {
   id?: string;
   label?: string;
   value?: string;
+  name?: string;
 }
 
-const { placeholder = 'Search skills...', id = 'search', label = 'Search skills', value } = Astro.props;
+const { placeholder = 'Search skills...', id = 'search', label = 'Search skills', value, name } = Astro.props;
 ---
 
 <div class="search-container">
@@ -17,6 +18,7 @@ const { placeholder = 'Search skills...', id = 'search', label = 'Search skills'
   <input 
     type="search" 
     id={id}
+    name={name}
     class="search-input" 
     placeholder={placeholder}
     aria-label={label}
