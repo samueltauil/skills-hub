@@ -54,5 +54,6 @@ node_modules/
 # Scan reports (generated artifacts)
 scan-report.json
 
-# Generated plugins mirror upstream skill files verbatim, so nothing in them is ignored
+# Generated plugins mirror upstream skill files verbatim, except local Gradle caches
 !plugins/**
+plugins/**/.gradle/
