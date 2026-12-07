@@ -25,6 +25,20 @@ it is not required for website-only changes. The output is `site/dist/`.
 deployment runs this same command before uploading the site. The root `npm test`
 runs the repository's Node.js test suite, including focused analytics tests.
 
+## Missing pages
+
+`src/pages/404.astro` builds to `dist/404.html`, which GitHub Pages serves for
+unknown URLs with HTTP status 404. It uses the shared site design and provides
+skill search, home, catalog, and category links without redirecting visitors.
+The page has `noindex, follow`, no canonical tag, and is excluded from the sitemap.
+Root-relative links and assets also work at nested missing URLs.
+
+After deployment, check a nonexistent nested URL (for example,
+`https://skillshub.space/skills/missing-skill/`) for the custom page and HTTP 404.
+A custom error page does not repair broken links or remove Search Console reports:
+inspect reported URLs, fix links to existing pages, and restore or redirect moved
+content only when a genuine replacement exists. Removed pages should remain 404.
+
 ## Optional traffic measurement
 
 Traffic measurement is **off by default**: when both analytics IDs are unset or

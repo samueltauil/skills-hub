@@ -20,6 +20,7 @@ const pages = findPages(dist).map((path) => ({
   url: new URL(relative(dist, path).split(sep).join('/').replace(/index\.html$/, ''), origin).href,
   html: readFileSync(path, 'utf8'),
 }));
+const indexablePages = pages.filter(({ path }) => relative(dist, path) !== '404.html');
 
 function attributes(tag) {
   return Object.fromEntries(
@@ -36,7 +37,7 @@ function metadata(html) {
   );
 }
 
-test('the sitemap lists every generated HTML page exactly once', () => {
+test('the sitemap lists every indexable HTML page exactly once', () => {
   const sitemap = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
   assert.match(sitemap, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
   const locations = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].map(([, url]) =>
@@ -44,17 +45,18 @@ test('the sitemap lists every generated HTML page exactly once', () => {
   );
   assert.ok(pages.length > 0);
   assert.equal(locations.length, new Set(locations).size, 'duplicate sitemap URLs');
-  assert.deepEqual(locations.sort(), pages.map(({ url }) => url).sort());
+  assert.deepEqual(locations.sort(), indexablePages.map(({ url }) => url).sort());
 });
 
-test('all pages have consistent canonical and share metadata', () => {
-  for (const { url, html } of pages) {
+test('all indexable pages have consistent canonical and share metadata', () => {
+  for (const { url, html } of indexablePages) {
     const canonical = [...html.matchAll(/<link\b[^>]*>/g)]
       .map(([tag]) => attributes(tag))
       .filter((attrs) => attrs.rel === 'canonical');
     assert.equal(canonical.length, 1, url);
     assert.equal(canonical[0].href, url);
     const meta = metadata(html);
+    assert.doesNotMatch(meta.robots || '', /noindex/i, url);
     assert.ok(meta.description?.trim(), `${url}: missing description`);
     assert.ok(meta['og:title']?.trim(), `${url}: missing Open Graph title`);
     assert.equal(meta['og:url'], url);
@@ -70,6 +72,32 @@ test('all pages have consistent canonical and share metadata', () => {
     }
   }
   assert.match(pages.find(({ url }) => url === origin.href).html, /type="application\/ld\+json"/);
+});
+
+test('the custom 404 provides root-relative recovery without being indexed or redirected', () => {
+  const html = readFileSync(join(dist, '404.html'), 'utf8');
+  assert.match(html, /<h1\b[^>]*>This page is off the map\.<\/h1>/);
+  assert.equal(metadata(html).robots, 'noindex, follow');
+  assert.doesNotMatch(html, /<link\b[^>]*rel="canonical"/);
+  assert.doesNotMatch(html, /http-equiv="refresh"/i);
+  const form = [...html.matchAll(/<form\b[^>]*>/g)].map(([tag]) => attributes(tag))
+    .find((attrs) => attrs.role === 'search');
+  assert.equal(form?.action, '/skills/');
+  assert.equal(form?.method, 'get');
+  assert.match(html, /<label\b[^>]*for="not-found-search"/);
+  const input = [...html.matchAll(/<input\b[^>]*>/g)].map(([tag]) => attributes(tag))
+    .find((attrs) => attrs.id === 'not-found-search');
+  assert.equal(input?.name, 'q');
+  assert.equal(input?.type, 'search');
+  const links = [...html.matchAll(/<a\b[^>]*>/g)].map(([tag]) => attributes(tag).href);
+  for (const href of ['/', '/skills/', '/categories/']) {
+    assert.ok(links.includes(href), `missing recovery link: ${href}`);
+  }
+  for (const [, tag] of html.matchAll(/(<(?:a|link|script)\b[^>]*>)/g)) {
+    const { href, src } = attributes(tag);
+    const target = href || src;
+    if (target) assert.match(target, /^(?:\/|https:\/\/)/, `relative URL breaks on nested missing paths: ${target}`);
+  }
 });
 
 test('crawler and LLM discovery files are available at the public root', () => {
