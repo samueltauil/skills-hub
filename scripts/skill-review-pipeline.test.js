@@ -50,6 +50,19 @@ test('legacy write-back is rejected before scanning and leaves catalog bytes int
   }
 });
 
+test('sync validates authored usage examples after aggregation and before building or publishing', () => {
+  const steps = workflow('sync-skills.yml').jobs['sync-skills'].steps;
+  const aggregationIndex = steps.findIndex(step => step.run?.includes('node scripts/aggregate-skills.js'));
+  const examplesIndex = steps.findIndex(step => step.run === 'node --test scripts/usage-examples.test.js');
+  assert.ok(aggregationIndex >= 0);
+  assert.ok(examplesIndex > aggregationIndex);
+  assert.equal(steps[examplesIndex].if, steps[aggregationIndex].if);
+  assert.notEqual(steps[examplesIndex]['continue-on-error'], true);
+  for (const name of ['Build and validate plugins', 'Build site', 'Commit and push changes']) {
+    assert.ok(steps.findIndex(step => step.name === name) > examplesIndex, name);
+  }
+});
+
 test('changed ordinary workflows retain LF line endings', () => {
   for (const file of ['enrich-skills.yml', 'sync-skills.yml', 'validate-skill-reviews.yml']) {
     assert.ok(!read(`.github/workflows/${file}`).includes('\r'), file);

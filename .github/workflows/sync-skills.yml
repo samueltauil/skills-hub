@@ -88,6 +88,10 @@ jobs:
         run: |
           node scripts/aggregate-skills.js
 
+      - name: Validate usage examples
+        if: steps.check-submodules.outputs.changes == 'true'
+        run: node --test scripts/usage-examples.test.js
+
       - name: Build and validate plugins
         if: steps.check-submodules.outputs.changes == 'true'
         run: |

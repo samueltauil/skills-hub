@@ -45,7 +45,7 @@ Only skills under redistributable licenses (MIT, Apache-2.0, BSD, ISC, CC-BY-4.0
 
 To add a source: `git submodule add <repo-url> sources/<name>`, then add an entry to `SOURCES` in [`scripts/aggregate-skills.js`](scripts/aggregate-skills.js) with the skill directory `paths` (`*` matches one directory level) and the repository's default license.
 
-When adding or changing a skill, maintain its site-local scenario and prompt in [`site/src/data/usage-example-overrides.js`](site/src/data/usage-example-overrides.js). Ground examples in the skill's actual scope and prerequisites; do not modify upstream skill instructions. The usage-example tests require an authored example for every catalog ID.
+When adding or changing a skill, maintain its site-local scenario and prompt in [`site/src/data/usage-example-overrides.js`](site/src/data/usage-example-overrides.js). Ground examples in the skill's actual scope and prerequisites; do not modify upstream skill instructions. The usage-example tests require an authored example for every catalog ID. The Sync Skills workflow runs these tests immediately after aggregation, before building plugins or the site and publishing changes, so missing or stale examples fail in a dedicated validation step.
 
 ### Categories
 
