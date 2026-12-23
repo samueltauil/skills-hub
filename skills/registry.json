@@ -1958,6 +1958,43 @@
         "repo": "https://github.com/kitedotnew/kite-agent-plugins",
         "path": "plugins/kite/skills/kite/SKILL.md"
       }
+    },
+    {
+      "id": "health-vietnam-medical-qa",
+      "name": "Health Vietnam Medical Q&A",
+      "description": "Evidence-based clinical Q&A, 60 validated clinical calculators, 52 specialty health quizzes, herb-drug safety checks, and Vietnam medical facility lookups across 8 languages via Health Vietnam's zero-auth Remote MCP server (Zero-PHI, educational reference only).",
+      "shortDescription": "Zero-PHI clinical Q&A, 60 calculators, and MCP medical workflows",
+      "category": "mcp-development",
+      "author": "healthvietnam",
+      "license": "CC-BY-4.0",
+      "triggers": [
+        "clinical calculator",
+        "medical qa",
+        "herb drug interaction",
+        "health quiz",
+        "bhyt vietnam",
+        "healthvietnam mcp"
+      ],
+      "complexity": "beginner",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "source": {
+        "repo": "https://github.com/healthvietnam/healthvietnam.com",
+        "repoName": "healthvietnam/healthvietnam.com",
+        "path": "skills/medical-qa-research/SKILL.md",
+        "branch": "main"
+      },
+      "tags": [
+        "health",
+        "clinical-calculators",
+        "mcp",
+        "multilingual",
+        "zero-phi",
+        "medical-reference"
+      ]
     }
   ]
 }
