@@ -1958,6 +1958,21 @@
         "repo": "https://github.com/kitedotnew/kite-agent-plugins",
         "path": "plugins/kite/skills/kite/SKILL.md"
       }
+    },
+    {
+      "id": "taskade-api",
+      "name": "Taskade API",
+      "description": "Write code that calls the Taskade API: REST API v1, Action API v2, OAuth 2.0 with PKCE and signed webhooks. The skill reads the live specs first, uses only the calls that they list, and keeps the token out of the code.",
+      "shortDescription": "Write code for the Taskade API from its live specs",
+      "category": "api-backend",
+      "author": "taskade",
+      "license": "MIT",
+      "triggers": ["taskade api", "taskade oauth", "taskade webhook", "taskade script", "project management api"],
+      "complexity": "intermediate",
+      "source": {
+        "repo": "https://github.com/taskade/skills",
+        "path": "plugins/taskade/skills/taskade-api/SKILL.md"
+      }
     }
   ]
 }
